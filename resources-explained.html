@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dawn of War 4 Resources Explained — Requisition, Power, Waaagh &amp; Dominion</title>
+<meta name="description" content="How Dawn of War 4 resources work: Requisition, Power, Waaagh!, Dominion, supply cost and population. Includes exact income and upgrade cost tables.">
+<link rel="canonical" href="https://dow4-guide.376880724.workers.dev/resources-explained.html">
+<link rel="stylesheet" href="assets/style.css?v=3">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"What are the resources in Dawn of War 4?","acceptedAnswer":{"@type":"Answer","text":"Requisition and Power are the two base resources for Space Marines, Orks and Adeptus Mechanicus. Orks also use Waaagh!, Necrons use Dominion instead of Requisition and Power, and every faction has a Supply Cost that drains income each minute."}},
+{"@type":"Question","name":"What is Supply Cost in Dawn of War 4?","acceptedAnswer":{"@type":"Answer","text":"Supply Cost is a per-minute charge for every unit you field. It is shown as a red number in brackets next to your Requisition income. A large army can push your spendable income close to zero."}},
+{"@type":"Question","name":"How do I get more Power in Dawn of War 4?","acceptedAnswer":{"@type":"Answer","text":"Capture and hold Power Nodes with infantry, then build the faction's generator upgrade on them: Power Generator (Space Marines), Generata (Orks), Thermic Plasma Regulator (Adeptus Mechanicus) or Power Crucible (Necrons)."}},
+{"@type":"Question","name":"Do Necrons use Requisition and Power?","acceptedAnswer":{"@type":"Answer","text":"No. Necrons use Dominion for all units, buildings and upgrades. Capturing and upgrading Protocol Relays increases Dominion gain, and each tier also cuts unit production time."}},
+{"@type":"Question","name":"How do Orks earn Waaagh?","acceptedAnswer":{"@type":"Answer","text":"Orks build Waaagh! by dealing damage and by building Waaagh! Banners (70 Requisition, 1,200 HP). At maximum Waaagh!, Shoota Boyz and Slugga Boyz are free."}}
+]}
+</script>
+</head>
+<body>
+<header class="header"><div class="wrap">
+<div class="logo">DOW <span>IV</span> Guides</div>
+<nav class="nav">
+<a href="index.html">Home</a>
+<a href="campaign.html">Campaign</a>
+<a href="factions.html">Factions</a>
+<a href="resources-explained.html">Resources</a>
+<a href="unit-costs.html">Unit costs</a>
+<a href="beat-necrons.html">Beat Necrons</a>
+<a href="ork-rush.html">Beat Orks</a>
+<a href="editions.html">Editions</a>
+<a href="fixes.html">Fixes</a>
+<a href="beginner-tips.html">Tips</a>
+<a href="faq.html">FAQ</a>
+</nav>
+</div></header>
+
+<main class="wrap"><div class="layout">
+<div><article>
+<nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span class="chev">›</span><span>Guides</span><span class="chev">›</span><span>Resources explained</span></nav>
+<h1>Dawn of War 4 resources, explained with real numbers</h1>
+<p class="lede">Requisition, Power, Waaagh!, Dominion, Supply Cost and population — what each one does, how fast it comes in and what the upgrades actually cost.</p>
+
+
+<div class="byline"><span>Last verified: <b>Dec 5, 2026</b></span><span class="sep">|</span><span><b>7 min read</b></span><span class="sep">|</span><span class="pill">Launch version  Dec 2026</span></div><h2 id="quick">Quick answer</h2>
+<div class="card"><p><strong>Use infantry to capture Resource Points (Requisition) and Power Nodes (Power), then upgrade each point.</strong> Every unit on the field drains your income through Supply Cost each minute — or Dominion if you play Necrons. Research costs no resources, only time.</p></div>
+
+<table>
+<tr><th>Resource</th><th>Used by</th><th>How you get it</th><th>What it pays for</th></tr>
+<tr><td>Requisition</td><td>Space Marines, Orks, Adeptus Mechanicus</td><td>Requisition Points you hold</td><td>Units, buildings, wargear, reinforcements, point upgrades</td></tr>
+<tr><td>Power</td><td>Space Marines, Orks, Adeptus Mechanicus</td><td>Power Nodes you hold</td><td>Advanced units, vehicles, upgrades, wargear</td></tr>
+<tr><td>Waaagh!</td><td>Orks</td><td>Dealing damage, building Waaagh! Banners</td><td>Unlocks units, structures, research, Stratagems</td></tr>
+<tr><td>Dominion</td><td>Necrons</td><td>Resource points the Necrons hold</td><td>All Necron production and upgrades</td></tr>
+<tr><td>Supply Cost</td><td>All factions</td><td>Every unit you field</td><td>Taken from income every minute</td></tr>
+</table>
+
+<h2 id="bar">How to read the resource bar</h2>
+<p>Look at the top left of the screen. For each resource you see your stored amount followed by a <strong>green number</strong> — your income per minute after upkeep. Requisition also has a <strong>red figure in brackets</strong>: that is your army's total Supply Cost each minute.</p>
+<p>A concrete example from the Orks mission <em>Da Beastboss</em> on Normal: 930 Requisition, <strong>+182 (129)</strong>, Power 40, +35. Add the two Requisition figures (182 + 129 = 311) to get income before supply; upkeep takes 129 of it. On Easy the same point shows +260 — the 25% income bonus raises 311 to about 389, then the same 129 supply cost is subtracted.</p>
+<ul>
+<li>An Ork army of about 20 squads: +60 Requisition with <strong>(502)</strong> supply.</li>
+<li>A Space Marine Skirmish army at 166/200 population: +50 with <strong>(260)</strong>.</li>
+<li>An Ork army that had taken no points: +54 with (257) — jumping to <strong>+224</strong> once points were captured.</li>
+</ul>
+<p class="note">Numbers reflect the Advance Access build before the Day 1 Patch (December 3, 2026). Minor values may shift in later patches.</p>
+
+<h2 id="supply">Supply Cost and population</h2>
+<p>Supply Cost is a running per-minute charge for every unit. Each unit's production tooltip lists it — Beast Snagga Boyz, for example, show "28 Requisition" per minute. The total for your whole army is the red number in the bar.</p>
+<table>
+<tr><th>Unit</th><th>Faction</th><th>Supply Cost per minute</th></tr>
+<tr><td>Gretchin</td><td>Orks</td><td>2 Requisition</td></tr>
+<tr><td>Infiltrator Squad</td><td>Space Marines</td><td>24 Requisition</td></tr>
+<tr><td>Beast Snagga Boyz</td><td>Orks</td><td>28 Requisition</td></tr>
+<tr><td>Squighog Boyz</td><td>Orks</td><td>30 Requisition</td></tr>
+<tr><td>Intercessor Squad</td><td>Space Marines</td><td>32 Requisition</td></tr>
+<tr><td>Company Master Astoran</td><td>Space Marines</td><td>40 Requisition</td></tr>
+<tr><td>Knight Castellan</td><td>Adeptus Mechanicus</td><td>75 Requisition</td></tr>
+<tr><td>Necron Warriors</td><td>Necrons</td><td>1 Dominion</td></tr>
+<tr><td>Chronomancer (Thothmek)</td><td>Necrons</td><td>4 Dominion</td></tr>
+</table>
+<p>With a big army the green Requisition number can fall close to zero. Spend what you have banked on reinforcements (T) and wargear (U) instead of letting it sit. Keep production buildings queued — an empty queue is income you are not using.</p>
+<p><strong>Population is a separate limit.</strong> Every unit counts against it and the default cap is 200 (180 in six-player Skirmish). Research and upgrades do not consume population.</p>
+
+<h2 id="capture">Capturing and upgrading points</h2>
+<p>Send infantry near a point and hold position until its colour changes to yours. Capturing a Requisition Point shows a floating <strong>+65</strong> (65 Requisition per minute, +81 on Easy). Taking a Power Node adds <strong>+15</strong> Power per minute. Some campaign missions also let you capture scrap piles for Requisition.</p>
+<p>An un-upgraded Requisition Point is indestructible (1000000 / 1000000 HP) but can still change hands. If your army leaves, enemies can take it back — so leave a squad at distant points or upgrade them. Lose a Power Node and anything needing Power will show "Insufficient Power: Capture more Power Nodes".</p>
+<p>To upgrade: capture the point first → click the <strong>floating icon above it</strong> (clicking the ground pad will not open the panel) → press the upgrade button in the bottom-left panel → pay the cost. The upgrade builds in a few seconds (the Ork Generata takes 5 seconds). A Requisition Point has three tiers and gains a weapon at tiers II and III.</p>
+
+<h2 id="upgrade">Upgrade costs by faction</h2>
+<h3>Requisition Point upgrades</h3>
+<table>
+<tr><th>Upgrade</th><th>Cost</th><th>Weapon / effect</th><th>HP</th></tr>
+<tr><td>Auspex Shrine I (Space Marines)</td><td>50 Req, 15 Power</td><td>Prevents enemy capture</td><td>2,000</td></tr>
+<tr><td>Auspex Shrine II</td><td>70 Req, 30 Power</td><td>Twin Heavy Onslaught Gatling Cannon</td><td>3,700</td></tr>
+<tr><td>Auspex Shrine III</td><td>100 Req, 40 Power</td><td>Twin Las-Talon</td><td>6,000</td></tr>
+<tr><td>Listenin' Shack I (Orks)</td><td>100 Req, 10 Power</td><td>Prevents capture; Big Shoota</td><td>3,000</td></tr>
+<tr><td>Listenin' Shack II</td><td>200 Req, 10 Power, 10 Waaagh!</td><td>Rokkit Launcha</td><td>5,000</td></tr>
+<tr><td>Listenin' Shack III</td><td>300 Req, 30 Power, 28 Waaagh!</td><td>Kustom Mega-kannon</td><td>8,000</td></tr>
+<tr><td>Sensorium I (Adeptus Mechanicus)</td><td>150 Req, 10 Power</td><td>Prevents capture; strengthens Noosphere</td><td>2,100</td></tr>
+<tr><td>Sensorium II</td><td>150 Req, 20 Power</td><td>Heavy Stubber</td><td>3,200</td></tr>
+<tr><td>Sensorium III</td><td>150 Req, 30 Power</td><td>Phosphor Blaster</td><td>5,700</td></tr>
+<tr><td>Protocol Relay I (Necrons)</td><td>10 Dominion</td><td>Prevents enemy capture</td><td>2,000</td></tr>
+<tr><td>Protocol Relay II</td><td>15 Dominion</td><td>Tesla Cannon</td><td>3,700</td></tr>
+<tr><td>Protocol Relay III</td><td>15 Dominion</td><td>Gauss Cannon</td><td>6,000</td></tr>
+</table>
+<p>Every tier increases income. For Necrons it increases Dominion instead, and each Protocol Relay tier also cuts unit production time. You cannot capture an upgraded point, but you can destroy it — a plain attack order on an enemy upgraded point (2,100 HP) makes it capturable again.</p>
+
+<h3>Power Node upgrades</h3>
+<table>
+<tr><th>Faction</th><th>Upgrade</th><th>Cost</th><th>Effect</th></tr>
+<tr><td>Space Marines</td><td>Power Generator</td><td>150 Requisition</td><td>Increases Power gain; low durability</td></tr>
+<tr><td>Orks</td><td>Generata</td><td>150 Requisition (5 s)</td><td>Increases Power gain; low durability</td></tr>
+<tr><td>Adeptus Mechanicus</td><td>Thermic Plasma Regulator</td><td>150 Requisition</td><td>Increases Power gain; strengthens Noosphere</td></tr>
+<tr><td>Necrons</td><td>Power Crucible</td><td>10 Dominion</td><td>Reduces production and build costs</td></tr>
+</table>
+
+<h2 id="faction">Faction-specific mechanics</h2>
+<h3>Waaagh! (Orks)</h3>
+<p>Orks gain Waaagh! by dealing damage and building Waaagh! Banners. A Banner costs 70 Requisition, has 1,200 HP, carries a Big Shoota, and raises Waaagh! when built. Higher-tier items show "needs Waaagh!" until you reach the required level — Wurrboy, Beast Snagga Teef and Monster Hunterz research all work this way. Some items spend Waaagh! on top of Requisition and Power:</p>
+<ul>
+<li>Warboss Gorgutz: 400 Req, 30 Power, <strong>18 Waaagh!</strong></li>
+<li>Beastboss Guzcutta on foot: 375 Req, 20 Power, <strong>10 Waaagh!</strong></li>
+<li>Rebuild Mega Bossbunka HQ: 300 Req, 20 Power, <strong>18 Waaagh!</strong></li>
+</ul>
+<p>At maximum Waaagh!, Shoota Boyz and Slugga Boyz are <strong>free</strong>. The Unleash da Waaagh! Stratagem makes every Ork deal much more damage for a while. Note: Waaagh! does not receive the Story or Easy income bonus — that bonus only covers Requisition, Power and Dominion.</p>
+
+<h3>Dominion and the Power Matrix (Necrons)</h3>
+<p>Dominion pays for every Necron unit, commander and upgrade. Necron Warriors cost 12 Dominion, a Chronomancer 45, a Canoptek Foundry 20. Structures extend the Power Matrix, and most must be built on it — the Foundry, Destroyer Crypt, Gauss Pylon, Resurrection Gallery and Convergence of Dominion. The Tomb Pylon extends the Matrix and doubles as a reserve deployment point.</p>
+<p>Units on the Matrix get bonuses: Cynosure of Eradication increases their damage, and Reanimation Prioritisation research lets them regain HP faster. See <a href="beat-necrons.html">how to beat Necrons</a> for the counter-play.</p>
+
+<h3>Noosphere Network (Adeptus Mechanicus)</h3>
+<p>The Noosphere rewards holding and upgrading territory. Sensorium upgrades strengthen it, and the Thermic Plasma Regulator on Power Nodes does the same. Research such as Acquisition At Any Cost (faster capture, 120 s) and Autosermon of Deployment (lower Supply Cost, 180 s) is free but takes time.</p>
+
+<h2 id="settings">Difficulty and Skirmish settings</h2>
+<p>In the campaign, the difficulty you pick changes income:</p>
+<ul>
+<li><strong>Story:</strong> +50% Requisition, Power and Dominion; units take 50% less damage.</li>
+<li><strong>Easy:</strong> +25% income; units take 25% less damage.</li>
+<li><strong>Normal / Hard / Insane:</strong> no income change. On Hard and Insane, enemies start at higher veterancy.</li>
+</ul>
+<p>In Skirmish, economy settings sit under Skirmish Settings → EXPAND. Defaults: Starting Requisition Medium, Requisition Income Medium, Starting Power None, Power Income Medium, Starting Waaagh! None, Waaagh! Growth Medium, Starting Dominion Low, Dominion Income Medium, Population Cap Medium, Unit Supply Cost Medium, Unit Lost Refund High, Capture Speed Medium, Research Speed Medium.</p>
+
+<div class="faq-block">
+<h2>Frequently asked questions</h2>
+<div class="faq-item"><h3>What is Supply Cost in Dawn of War 4?</h3><p>A per-minute charge for every unit you field, shown as a red number in brackets by your Requisition income. Big armies can push your spendable income near zero.</p></div>
+<div class="faq-item"><h3>Do Necrons use Requisition and Power?</h3><p>No. Necrons use Dominion for everything, gained by holding and upgrading Protocol Relays.</p></div>
+<div class="faq-item"><h3>How do I get more Power?</h3><p>Hold Power Nodes and build the faction's generator upgrade on each one. See the upgrade table above.</p></div>
+<div class="faq-item"><h3>Research costs resources?</h3><p>No. Research is free but takes time to complete.</p></div>
+</div>
+</article></div>
+<aside class="sidebar">
+<div class="sidebar-title">On this page</div>
+<ul>
+<li><a href="#quick">Quick answer</a></li>
+<li><a href="#bar">Reading the resource bar</a></li>
+<li><a href="#supply">Supply Cost &amp; population</a></li>
+<li><a href="#capture">Capturing points</a></li>
+<li><a href="#upgrade">Upgrade cost tables</a></li>
+<li><a href="#faction">Faction mechanics</a></li>
+<li><a href="#settings">Difficulty &amp; settings</a></li>
+</ul>
+<div class="sidebar-title" style="margin-top:22px">Related</div>
+<ul>
+<li><a href="beginner-tips.html">Beginner tips</a></li>
+<li><a href="factions.html">Faction guide</a></li>
+<li><a href="unit-costs.html">Unit costs</a></li>
+</ul>
+</aside>
+</div></main>
+
+<footer class="footer"><div class="wrap">
+<div>Dawn of War IV Guides · Independent fan resource · Not affiliated with KING Art or Games Workshop.</div>
+<div><a href="privacy.html">Privacy Policy</a> · <a href="faq.html">FAQ</a></div>
+</div></footer>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "f8051f443e1441abb2a78e21e8c19d9d"}'></script><!-- End Cloudflare Web Analytics -->
+<script src="assets/site.js?v=4" defer></script>
+</body>
+</html>

@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dawn of War IV Fixes — Error 32, Crashes, Low FPS &amp; Start-Up Issues</title>
+<meta name="description" content="Dawn of War IV launch fixes: Connection Error 32, crashes on load, low FPS, stutter, co-op desync and Day 1 Patch steps. Updated December 2026.">
+<link rel="canonical" href="https://dow4-guide.376880724.workers.dev/fixes.html">
+<link rel="stylesheet" href="assets/style.css?v=3">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How do I fix Connection Error 32 in Dawn of War IV?","acceptedAnswer":{"@type":"Answer","text":"Restart Steam, install the Day 1 Patch, and make sure every player in your group has the same version. It is a synchronization error on the game side, not your internet."}},{"@type":"Question","name":"Why is Dawn of War IV running at low FPS?","acceptedAnswer":{"@type":"Answer","text":"The game is CPU-limited. Lower Post Processing, enable DLSS or FSR, update your graphics driver, and cap the frame rate at 60 externally."}}]}
+</script>
+</head>
+<body>
+<header class="header"><div class="wrap">
+<div class="logo">DOW <span>IV</span> Guides</div>
+<nav class="nav">
+<a href="index.html">Home</a>
+<a href="campaign.html">Campaign</a>
+<a href="factions.html">Factions</a>
+<a href="resources-explained.html">Resources</a>
+<a href="unit-costs.html">Unit costs</a>
+<a href="beat-necrons.html">Beat Necrons</a>
+<a href="ork-rush.html">Beat Orks</a>
+<a href="editions.html">Editions</a>
+<a href="fixes.html">Fixes</a>
+<a href="beginner-tips.html">Tips</a>
+<a href="faq.html">FAQ</a>
+</nav></div></header>
+<main class="wrap"><div class="layout">
+<div>
+<article>
+<nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span class="chev">›</span><span>Support</span><span class="chev">›</span><span>Fixes</span></nav>
+<h1>Dawn of War IV launch fixes: errors, crashes and performance</h1>
+<div class="updated">Last updated: December 5, 2026 · After the Day 1 Patch</div>
+<p class="lede">Dawn of War IV launched on December 3, 2026 with a Day 1 Patch. This page collects the fixes that are actually published by KING Art, PLAION, Steam or driver vendors — plus the problems that still have no solution.</p>
+
+
+<div class="byline"><span>Last verified: <b>Dec 5, 2026</b></span><span class="sep">|</span><span><b>5 min read</b></span><span class="sep">|</span><span class="pill">Launch version  Dec 2026</span></div><h2 id="quick">Quick fix table</h2>
+<table>
+<tr><th>Symptom</th><th>Most likely fix</th></tr>
+<tr><td>"Unexpected error" in skirmish or multiplayer</td><td>Install the Day 1 Patch (restart Steam if it does not download)</td></tr>
+<tr><td>Crashes on load or in big battles</td><td>Check RAM, VRAM and SSD against the specs; close background apps</td></tr>
+<tr><td>Crashes after a driver or Windows change</td><td>Update the GPU driver; test on Windows 11 if you are on Windows 10</td></tr>
+<tr><td>Random crash, no message</td><td>Verify the game files in Steam</td></tr>
+<tr><td>Dropped to main menu, server errors</td><td>Follow PLAION's connection checklist</td></tr>
+<tr><td>Co-op lobby fails or desyncs</td><td>Make sure every player has the latest update</td></tr>
+<tr><td>Cursor leaves the window on a second monitor</td><td>Turn on "Lock Cursor to Window", then restart</td></tr>
+</table>
+
+<h2 id="patch">Fix 1: make sure the Day 1 Patch is installed</h2>
+<p>KING Art released a Day 1 Patch with the global launch. Its stability fix reads: <em>"Fixed an issue where an unexpected error could occur during skirmish or multiplayer matches."</em> It also fixes main-menu UI states when launching offline, Last Stand loadouts being unequipped after a match, and adds experimental 32:9 ultrawide support.</p>
+<p>To check: close the game, let Steam download the update before relaunching. If it does not appear, restart Steam. Commander Edition players who started on November 30 also received Hotfix 1.0.3 (December 1), which improved Last Stand stability, multiplayer lobby performance and server stability, and enabled Steam Cloud saves. Both install automatically through Steam.</p>
+
+<h2 id="specs">Fix 2: check the official system requirements</h2>
+<table>
+<tr><th>Component</th><th>Minimum</th><th>Recommended</th></tr>
+<tr><td>OS</td><td>Windows 11 64-bit</td><td>Windows 11 64-bit</td></tr>
+<tr><td>CPU</td><td>Intel Core i5-10600K / Ryzen 5 2600X</td><td>Intel Core i7-12700 / Ryzen 5 7600X</td></tr>
+<tr><td>RAM</td><td>16 GB</td><td>32 GB</td></tr>
+<tr><td>GPU</td><td>GTX 1660 / RX 5700 (more than 6 GB VRAM)</td><td>RTX 3060 Ti / RX 9060 (more than 8 GB VRAM)</td></tr>
+<tr><td>Storage</td><td>125 GB SSD</td><td>125 GB NVMe SSD</td></tr>
+</table>
+<p>Three details that matter: 16 GB is the true minimum but available memory depends on background applications — close browsers, overlays and launchers before a match. The install is about 100 GB today (around 25 GB of cutscenes), so leave free space. Windows 10 can run the game but is not officially supported.</p>
+
+<h2 id="error32">Fix 3: Connection Error 32</h2>
+<p>Connection Error 32 is a synchronization error that ends the match and sends you back to the menu, mostly in Last Stand — sometimes in the second wave. Progress from that run is lost, so commanders get no XP. <strong>It is a problem on the game's side, not your internet.</strong></p>
+<ul>
+<li>Restart Steam and install the latest update (Day 1 Patch)</li>
+<li>Make sure every player in your group has the same version</li>
+<li>Some players also see it when a Necron player teleports</li>
+</ul>
+
+<h2 id="fps">Fix 4: low FPS and stutter</h2>
+<p>Dawn of War IV is mainly CPU-limited. It uses Unity and DirectX 11, and only a few CPU threads get used in large battles — even top-end machines can drop to around 40 FPS in heavy fights. Lowering quality alone will not fully remove the drops. What helps:</p>
+<ul>
+<li><strong>Find the bottleneck</strong> — drop resolution to 720p or render scale to 50%. If FPS barely changes, the limit is CPU/engine; if it improves, the limit is GPU/VRAM.</li>
+<li><strong>VRAM</strong> — with 8 GB cards the game can fill all memory. Lower texture quality to medium/low and turn off "use cinematic quality models".</li>
+<li><strong>Upscaling</strong> — pick one of DLSS, FSR or STP (STP is built into Unity and works on any card) and set it to Quality or Balanced.</li>
+<li><strong>Frame cap</strong> — the game has no built-in limiter at launch. Cap at a rate you can hold in combat (45 or 60) in the NVIDIA Control Panel, AMD Adrenalin or RivaTuner. A stable frame rate feels better than swinging between 90 and 35.</li>
+<li><strong>Post Processing</strong> — set to Low. Disable motion blur and set shadows to Low for the biggest gains.</li>
+<li><strong>Free CPU resources</strong> — close background apps, browser video tabs and recording software.</li>
+</ul>
+
+<h2 id="loading">Fix 5: long load times</h2>
+<p>Loading screens taking several minutes is a known issue at launch, reported even on high-end PCs with NVMe SSDs. If the game is on an HDD, move it to an SSD: Steam → Settings → Storage → "+", then game properties → Installed Files → Move install folder. Beyond that there is no fix yet — wait for a patch.</p>
+
+<h2 id="nofix">What still has no fix</h2>
+<ul>
+<li>Crash in matches against Necrons on GTX 10-series cards — no fix published yet</li>
+<li>Co-op desync where units ignore orders for 30–50 seconds — no fix yet</li>
+<li>Loading times — no fix yet</li>
+<li>No HDR option in settings — a config-file workaround exists</li>
+<li>Steam Deck is not officially supported</li>
+</ul>
+<p>Note: references to registry edits or launch arguments found on community sites are unverified. Back up your system before changing registry keys, and treat community workarounds as unconfirmed until KING Art publishes them.</p>
+</article>
+</div>
+<aside class="sidebar">
+<h3>On this page</h3>
+<ul>
+<li><a href="#quick">Quick fix table</a></li>
+<li><a href="#patch">Day 1 Patch</a></li>
+<li><a href="#specs">System requirements</a></li>
+<li><a href="#error32">Error 32</a></li>
+<li><a href="#fps">Low FPS and stutter</a></li>
+<li><a href="#loading">Long load times</a></li>
+<li><a href="#nofix">No fix yet</a></li>
+</ul>
+<h3 style="margin-top:22px">Related</h3>
+<ul><li><a href="beginner-tips.html">Beginner tips</a></li><li><a href="faq.html">FAQ</a></li></ul>
+</aside>
+</div></main>
+<footer class="footer"><div class="wrap"><div>Independent fan resource · Not affiliated with KING Art or Games Workshop.</div><div><a href="privacy.html">Privacy Policy</a> · <a href="faq.html">FAQ</a></div></div></footer>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "f8051f443e1441abb2a78e21e8c19d9d"}'></script><!-- End Cloudflare Web Analytics -->
+<script src="assets/site.js?v=4" defer></script>
+</body>
+</html>

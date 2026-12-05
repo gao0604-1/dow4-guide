@@ -1,0 +1,373 @@
+/* Dawn of War IV Guides — progressive enhancement, no dependencies */
+(function () {
+  'use strict';
+
+  var DATA_URL = 'data/content.json?v=1';
+
+  // Fallback: if the JSON file is missing or broken, the original HTML and
+  // this related-guides map keep the site fully working.
+  var FALLBACK_RELATED = {
+    'campaign.html': [['factions.html','Guides','All four factions'],['beginner-tips.html','Beginners','20 beginner tips'],['editions.html','Buying','Which edition to buy']],
+    'factions.html': [['resources-explained.html','Economy','Resources explained'],['unit-costs.html','Data','Unit costs & HP'],['beginner-tips.html','Beginners','20 beginner tips']],
+    'resources-explained.html': [['unit-costs.html','Data','Unit costs & HP'],['factions.html','Guides','All four factions'],['ork-rush.html','Counters','Counter the Ork rush']],
+    'unit-costs.html': [['resources-explained.html','Economy','Resources explained'],['factions.html','Guides','All four factions'],['beat-necrons.html','Counters','Beat Necrons']],
+    'beat-necrons.html': [['ork-rush.html','Counters','Counter the Ork rush'],['resources-explained.html','Economy','Resources explained'],['factions.html','Guides','All four factions']],
+    'ork-rush.html': [['beat-necrons.html','Counters','Beat Necrons'],['beginner-tips.html','Beginners','20 beginner tips'],['factions.html','Guides','All four factions']],
+    'editions.html': [['campaign.html','Guides','Campaign order'],['faq.html','Help','FAQ'],['beginner-tips.html','Beginners','20 beginner tips']],
+    'fixes.html': [['faq.html','Help','FAQ'],['beginner-tips.html','Beginners','20 beginner tips'],['campaign.html','Guides','Campaign order']],
+    'beginner-tips.html': [['campaign.html','Guides','Campaign order'],['factions.html','Guides','All four factions'],['resources-explained.html','Economy','Resources explained']],
+    'faq.html': [['fixes.html','Support','Fixes & performance'],['campaign.html','Guides','Campaign order'],['factions.html','Guides','All four factions']]
+  };
+
+  var reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var smooth = reduceMotion ? 'auto' : 'smooth';
+  if (!reduceMotion) document.documentElement.classList.add('js-enhanced');
+
+  // ---------- data-driven rendering helpers ----------
+  function appendAnswer(parent, item) {
+    parent.appendChild(document.createTextNode(item.a || item.answer || ''));
+    if (item.link && item.link.href) {
+      parent.appendChild(document.createTextNode(' '));
+      var a = document.createElement('a');
+      a.href = item.link.href;
+      a.textContent = item.link.text || 'More';
+      parent.appendChild(a);
+    }
+  }
+
+  function renderCards(container, items) {
+    container.textContent = '';
+    items.forEach(function (it) {
+      var card = document.createElement('div');
+      card.className = 'card';
+      var tag = document.createElement('span');
+      tag.className = 'tag';
+      tag.textContent = it.tag || '';
+      card.appendChild(tag);
+      var h3 = document.createElement('h3');
+      var link = document.createElement('a');
+      link.href = it.href || '#';
+      link.textContent = it.title || '';
+      h3.appendChild(link);
+      card.appendChild(h3);
+      var p = document.createElement('p');
+      p.textContent = it.desc || '';
+      card.appendChild(p);
+      container.appendChild(card);
+    });
+  }
+
+  function renderFaq(container, items) {
+    container.textContent = '';
+    items.forEach(function (it) {
+      var row = document.createElement('div');
+      row.className = 'faq-item';
+      var h3 = document.createElement('h3');
+      h3.textContent = it.q || '';
+      row.appendChild(h3);
+      var p = document.createElement('p');
+      appendAnswer(p, it);
+      row.appendChild(p);
+      container.appendChild(row);
+    });
+  }
+
+  function renderTable(table, spec) {
+    var thead = document.createElement('thead');
+    var headRow = document.createElement('tr');
+    (spec.columns || []).forEach(function (label) {
+      var th = document.createElement('th');
+      th.textContent = label;
+      headRow.appendChild(th);
+    });
+    thead.appendChild(headRow);
+
+    var tbody = document.createElement('tbody');
+    (spec.rows || []).forEach(function (cells) {
+      var tr = document.createElement('tr');
+      cells.forEach(function (value) {
+        var td = document.createElement('td');
+        td.textContent = value;
+        tr.appendChild(td);
+      });
+      tbody.appendChild(tr);
+    });
+
+    table.textContent = '';
+    table.appendChild(thead);
+    table.appendChild(tbody);
+  }
+
+  function applyContent(data) {
+    if (!data) return;
+    document.querySelectorAll('[data-render]').forEach(function (el) {
+      var key = el.getAttribute('data-render');
+      var value = data[key];
+      if (!value) return;
+      if ((key === 'homeCards' || key === 'strategyCards') && Array.isArray(value)) {
+        renderCards(el, value);
+      } else if ((key === 'quickAnswers' || key === 'faqPage') && Array.isArray(value)) {
+        renderFaq(el, value);
+      } else if (key === 'campaignAtAGlance' && value.columns && value.rows) {
+        renderTable(el, value);
+      }
+    });
+  }
+
+  // ---------- site behaviour ----------
+  function init(data) {
+    // 1. Reading progress + back-to-top
+    // Scroll work is batched into one requestAnimationFrame per frame, and the
+    // bar animates with transform:scaleX() so it never triggers layout.
+    var progress = document.createElement('div');
+    progress.className = 'progress';
+    document.body.insertBefore(progress, document.body.firstChild);
+
+    var toTop = document.createElement('button');
+    toTop.id = 'toTop';
+    toTop.type = 'button';
+    toTop.setAttribute('aria-label', 'Back to top');
+    toTop.textContent = '\u2191';
+    document.body.appendChild(toTop);
+    toTop.addEventListener('click', function () {
+      window.scrollTo({ top: 0, behavior: smooth });
+    });
+
+    var maxScroll = 0;
+    var ticking = false;
+
+    function measure() {
+      var h = document.documentElement;
+      maxScroll = Math.max(0, h.scrollHeight - h.clientHeight);
+      requestTick();
+    }
+
+    function renderScroll() {
+      var h = document.documentElement;
+      var y = h.scrollTop || 0;
+      var pct = maxScroll > 0 ? Math.min(1, y / maxScroll) : 0;
+      progress.style.transform = 'scaleX(' + pct + ')';
+      var shouldShow = y > 480;
+      if (shouldShow !== toTop.classList.contains('show')) {
+        toTop.classList.toggle('show', shouldShow);
+      }
+      ticking = false;
+    }
+
+    function requestTick() {
+      if (ticking) return;
+      ticking = true;
+      window.requestAnimationFrame(renderScroll);
+    }
+
+    window.addEventListener('scroll', requestTick, { passive: true });
+    window.addEventListener('resize', measure, { passive: true });
+    window.addEventListener('load', measure, { once: true });
+    measure();
+
+    // 2. Mobile nav toggle
+    var headerWrap = document.querySelector('.header .wrap');
+    var nav = document.querySelector('.nav');
+    if (headerWrap && nav) {
+      nav.id = 'site-nav';
+      var toggle = document.createElement('button');
+      toggle.className = 'nav-toggle';
+      toggle.type = 'button';
+      toggle.setAttribute('aria-expanded', 'false');
+      toggle.setAttribute('aria-controls', 'site-nav');
+      toggle.setAttribute('aria-label', 'Toggle menu');
+      toggle.textContent = 'Menu \u2630';
+      var logo = headerWrap.querySelector('.logo');
+      headerWrap.insertBefore(toggle, nav);
+      if (logo) {
+        var small = document.createElement('small');
+        small.textContent = 'Campaign \u00b7 Factions \u00b7 Fixes \u00b7 Guides';
+        logo.appendChild(small);
+      }
+      toggle.addEventListener('click', function () {
+        var open = nav.classList.toggle('open');
+        toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+        toggle.textContent = open ? 'Close \u00d7' : 'Menu \u2630';
+      });
+      nav.addEventListener('click', function (e) {
+        if (e.target.tagName === 'A') {
+          nav.classList.remove('open');
+          toggle.setAttribute('aria-expanded', 'false');
+          toggle.textContent = 'Menu \u2630';
+        }
+      });
+    }
+
+    // 3. Wrap tables for horizontal scroll on small screens
+    document.querySelectorAll('article table').forEach(function (table) {
+      if (table.parentElement && table.parentElement.classList.contains('table-scroll')) return;
+      var wrap = document.createElement('div');
+      wrap.className = 'table-scroll';
+      table.parentNode.insertBefore(wrap, table);
+      wrap.appendChild(table);
+    });
+
+    // 4. Turn "Quick answer" sections into a TL;DR callout
+    document.querySelectorAll('article h2').forEach(function (h2) {
+      var t = h2.textContent.trim().toLowerCase();
+      if (t !== 'quick answer' && t !== 'quick fix table' && t !== 'the short answer') return;
+      if (h2.dataset.tldrDone) return;
+      var next = h2.nextElementSibling;
+      if (!next) return;
+
+      if (next.classList.contains('card')) {
+        var box = document.createElement('div');
+        box.className = 'tldr';
+        var label = document.createElement('div');
+        label.className = 'tldr-label';
+        label.textContent = 'TL;DR \u2014 the short version';
+        box.appendChild(label);
+        while (next.firstChild) box.appendChild(next.firstChild);
+        next.parentNode.replaceChild(box, next);
+        h2.remove();
+        h2.dataset.tldrDone = '1';
+      } else {
+        var lab = document.createElement('div');
+        lab.className = 'tldr-label';
+        lab.style.marginTop = '4px';
+        lab.textContent = 'TL;DR \u2014 the short version';
+        h2.parentNode.insertBefore(lab, h2.nextSibling);
+        h2.remove();
+      }
+    });
+
+    // 5. Replace marked-up blocks with content from data/content.json.
+    // If a key is missing, the original HTML stays untouched as a fallback.
+    applyContent(data);
+
+    // 6. Related guides + feedback at the end of each article
+    var relatedMap = (data && data.related) ? data.related : FALLBACK_RELATED;
+    var article = document.querySelector('article');
+    var page = location.pathname.split('/').pop() || 'index.html';
+    if (page === '' || page === 'index') page = 'index.html';
+    else if (!/\.html$/.test(page)) page += '.html';
+
+    if (article) {
+      var items = relatedMap[page];
+      if (items && items.length) {
+        var rel = document.createElement('section');
+        rel.className = 'related';
+        var h = document.createElement('h3');
+        h.textContent = 'Related guides';
+        rel.appendChild(h);
+        var grid = document.createElement('div');
+        grid.className = 'related-grid';
+        items.forEach(function (it) {
+          var a = document.createElement('a');
+          a.className = 'related-card';
+          a.href = it[0];
+          a.innerHTML = '<span class="kicker">' + it[1] + '</span><span class="title">' + it[2] + ' \u2192</span>';
+          grid.appendChild(a);
+        });
+        rel.appendChild(grid);
+        article.appendChild(rel);
+      }
+
+      if (!document.querySelector('.helpful')) {
+        var fb = document.createElement('div');
+        fb.className = 'helpful';
+        fb.innerHTML = '<span class="q">Was this guide helpful?</span>' +
+          '<button type="button" data-vote="yes">Yes, thanks</button>' +
+          '<button type="button" data-vote="no">Not really</button>' +
+          '<span class="result" hidden></span>';
+        article.appendChild(fb);
+        fb.addEventListener('click', function (e) {
+          var b = e.target.closest('button[data-vote]');
+          if (!b) return;
+          var vote = b.getAttribute('data-vote');
+          try { localStorage.setItem('dow4-helpful-' + page, vote); } catch (err) {}
+          fb.querySelectorAll('button').forEach(function (x) { x.remove(); });
+          var r = fb.querySelector('.result');
+          r.hidden = false;
+          r.className = 'done';
+          r.textContent = vote === 'yes'
+            ? '\u2713 Thanks for the feedback \u2014 glad it helped.'
+            : '\u2713 Thanks \u2014 we will improve this page.';
+        });
+        try {
+          var prior = localStorage.getItem('dow4-helpful-' + page);
+          if (prior) {
+            fb.querySelectorAll('button').forEach(function (x) { x.remove(); });
+            var r2 = fb.querySelector('.result');
+            r2.hidden = false; r2.className = 'done';
+            r2.textContent = '\u2713 Feedback recorded. Thanks!';
+          }
+        } catch (err) {}
+      }
+    }
+
+    // 7. Highlight the active sidebar link based on scroll position
+    var links = Array.prototype.slice.call(document.querySelectorAll('.sidebar a[href^="#"]'));
+    if (links.length && 'IntersectionObserver' in window) {
+      var byId = {};
+      links.forEach(function (a) {
+        var id = a.getAttribute('href').slice(1);
+        var el = document.getElementById(id);
+        if (el) { (byId[id] = byId[id] || []).push(a); }
+      });
+      var obs = new IntersectionObserver(function (entries) {
+        entries.forEach(function (en) {
+          if (!en.isIntersecting) return;
+          links.forEach(function (a) { a.classList.remove('active'); });
+          (byId[en.target.id] || []).forEach(function (a) { a.classList.add('active'); });
+        });
+      }, { rootMargin: '-70px 0px -75% 0px', threshold: 0 });
+      Object.keys(byId).forEach(function (id) { obs.observe(document.getElementById(id)); });
+    }
+
+    // 8. Lightweight scroll reveal. Runs last so data-driven and dynamically
+    // created cards are included. Above-the-fold content is shown immediately;
+    // only below-the-fold elements are observed. Without IntersectionObserver
+    // no element is ever hidden.
+    if ('IntersectionObserver' in window) {
+      var targets = Array.prototype.slice.call(
+        document.querySelectorAll('.card,.related-card,.faq-item,.note,.tldr,article h2')
+      );
+      if (targets.length) {
+        var reveal = new IntersectionObserver(function (entries, observer) {
+          entries.forEach(function (en) {
+            if (!en.isIntersecting) return;
+            en.target.classList.add('in');
+            observer.unobserve(en.target);
+          });
+        }, { rootMargin: '0px 0px -6% 0px', threshold: 0.05 });
+
+        targets.forEach(function (el) {
+          el.classList.add('reveal');
+          if (el.getBoundingClientRect().top < window.innerHeight * 0.95) {
+            el.classList.add('in');
+          } else {
+            reveal.observe(el);
+          }
+        });
+      }
+    }
+  }
+
+  // ---------- boot ----------
+  var started = false;
+  function start(data) {
+    if (started) return;
+    started = true;
+    init(data || null);
+  }
+
+  if (window.fetch) {
+    fetch(DATA_URL, { cache: 'no-store' })
+      .then(function (r) {
+        if (!r.ok) throw new Error('content.json unavailable');
+        return r.json();
+      })
+      .then(start)
+      .catch(function () { start(null); });
+    // Never let a slow request hold the page hostage.
+    window.setTimeout(function () { start(null); }, 1500);
+  } else {
+    start(null);
+  }
+})();

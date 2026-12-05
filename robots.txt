@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://dow4-guide.376880724.workers.dev/sitemap.xml
