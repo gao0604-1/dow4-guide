@@ -12,4 +12,16 @@
 <url><loc>https://gao0604-1.github.io/dow4-guide/beginner-tips.html</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
 <url><loc>https://gao0604-1.github.io/dow4-guide/faq.html</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
 <url><loc>https://gao0604-1.github.io/dow4-guide/privacy.html</loc><lastmod>2026-12-05</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
+  <url>
+    <loc>https://gao0604-1.github.io/dow4-guide/mistakes.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://gao0604-1.github.io/dow4-guide/patches.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
 </urlset>

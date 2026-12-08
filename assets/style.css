@@ -199,3 +199,10 @@ article code{background:#f1f3f8;padding:2px 6px;border-radius:4px;font-size:13px
   a{color:#000}
   .js-enhanced .reveal{opacity:1!important;transform:none!important}
 }
+
+/* homepage: featured card */
+.card.feature{display:block;padding:30px 34px;margin-bottom:20px;border-left:4px solid var(--brand);background:linear-gradient(180deg,#fffdf7,#fff)}
+.card.feature h3{font-size:clamp(22px,2.6vw,28px);line-height:1.25;letter-spacing:-.02em;max-width:720px}
+.card.feature p{font-size:15px;max-width:640px;margin-top:10px}
+.card.feature .arrow{margin-top:16px;font-size:14px}
+@media(max-width:700px){.card.feature{padding:22px 20px}.card.feature h3{font-size:21px}}
