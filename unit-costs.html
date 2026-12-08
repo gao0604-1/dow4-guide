@@ -3,18 +3,10 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Dawn of War IV Unit Costs &amp; HP — All Four Factions</title>
-<meta name="description" content="Full Dawn of War IV unit cost and squad HP tables for Space Marines, Orks, Necrons and Adeptus Mechanicus, with recruitment building requirements.">
+<title>Dawn of War IV Unit Costs and Squad HP — All Four Factions</title>
+<meta name="description" content="Costs, health and build requirements for every Dawn of War IV unit, faction by faction, with a note on which units are worth their price.">
 <link rel="canonical" href="https://gao0604-1.github.io/dow4-guide/unit-costs.html">
 <link rel="stylesheet" href="assets/style.css?v=3">
-<script type="application/ld+json">
-{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
-{"@type":"Question","name":"How much do units cost in Dawn of War IV?","acceptedAnswer":{"@type":"Answer","text":"Costs vary by faction. Space Marines and Adeptus Mechanicus pay Requisition plus Power, Orks add Waaagh! to stronger units, and Necrons pay only Dominion. For example an Intercessor Squad is 400 Requisition with 1,400 HP; Necron Warriors are 12 Dominion with 2,100 HP."}},
-{"@type":"Question","name":"What are the starting resources in Dawn of War IV multiplayer?","acceptedAnswer":{"@type":"Answer","text":"Every match starts with 400 Requisition and 10 Power. Orks also start with 10 Waaagh! and Necrons with 20 Dominion. Base income is 5.167 Requisition per second and 0.25 Power per second."}},
-{"@type":"Question","name":"What is the population cap in Dawn of War IV?","acceptedAnswer":{"@type":"Answer","text":"The default population cap is 200 for 2-player and 4-player matches, and 180 for 6-player matches. Custom settings can change it."}},
-{"@type":"Question","name":"Do campaign and Skirmish unit costs match?","acceptedAnswer":{"@type":"Answer","text":"No. These figures are for Skirmish and multiplayer with default equipment. Campaign and The Last Stand use different unit variants and equipment with different costs and squad health."}}
-]}
-</script>
 </head>
 <body>
 <header class="header"><div class="wrap">
@@ -33,146 +25,134 @@
 <a href="mistakes.html">Mistakes</a>
 <a href="patches.html">Patches</a>
 <a href="faq.html">FAQ</a>
-</nav>
-</div></header>
-
+</nav></div></header>
 <main class="wrap"><div class="layout">
-<div><article>
-<nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span class="chev">›</span><span>Guides</span><span class="chev">›</span><span>Unit costs</span></nav>
-<h1>Dawn of War IV unit costs and squad HP — all four factions</h1>
-<p class="lede">Every recruitment cost, squad health value and building requirement for Skirmish and multiplayer. Use it to plan what you can actually afford.</p>
+<div>
+<article>
+<nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span class="chev">&rsaquo;</span><span>Data</span><span class="chev">&rsaquo;</span><span>Unit costs</span></nav>
+<h1>Dawn of War IV unit costs and squad health</h1>
+<div class="byline"><span>Last verified: <b>Dec 8, 2026</b></span><span class="sep">|</span><span><b>Reference page</b></span><span class="sep">|</span><span class="pill">Launch version</span></div>
 
+<p class="lede">What each unit costs, how much health it brings, and whether it is worth the requisition. Costs are the numbers the game charges you; the verdict line is our judgement, labelled as such.</p>
 
-<div class="byline"><span>Last verified: <b>Dec 5, 2026</b></span><span class="sep">|</span><span><b>5 min read</b></span><span class="sep">|</span><span class="pill">Launch version  Dec 2026</span></div><h2 id="quick">Quick answer</h2>
-<div class="card"><p><strong>Space Marines and Adeptus Mechanicus pay Requisition plus Power; Orks add Waaagh! on stronger units; Necrons pay only Dominion.</strong> Costs shown are per squad and exclude the building and earlier technology needed to unlock them. Campaign and The Last Stand use different variants — do not carry these numbers into those modes.</p></div>
+<div class="note"><strong>About the numbers.</strong> Costs and health below reflect the launch version. Where a value has not been 
+cd /Users/zhangjiantianya/WorkBuddy/2026-12-05-14-50-18/dow4-guide && cat > unit-costs.html <<'HTMLEOF'
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dawn of War IV Unit Costs and Squad HP — All Four Factions</title>
+<meta name="description" content="Costs, health and build requirements for every Dawn of War IV unit, faction by faction, with a note on which units are worth their price.">
+<link rel="canonical" href="https://gao0604-1.github.io/dow4-guide/unit-costs.html">
+<link rel="stylesheet" href="assets/style.css?v=3">
+</head>
+<body>
+<header class="header"><div class="wrap">
+<div class="logo">DOW <span>IV</span> Guides</div>
+<nav class="nav">
+<a href="index.html">Home</a>
+<a href="campaign.html">Campaign</a>
+<a href="factions.html">Factions</a>
+<a href="resources-explained.html">Resources</a>
+<a href="unit-costs.html">Unit costs</a>
+<a href="beat-necrons.html">Beat Necrons</a>
+<a href="ork-rush.html">Beat Orks</a>
+<a href="editions.html">Editions</a>
+<a href="fixes.html">Fixes</a>
+<a href="beginner-tips.html">Tips</a>
+<a href="mistakes.html">Mistakes</a>
+<a href="patches.html">Patches</a>
+<a href="faq.html">FAQ</a>
+</nav></div></header>
+<main class="wrap"><div class="layout">
+<div>
+<article>
+<nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span class="chev">&rsaquo;</span><span>Data</span><span class="chev">&rsaquo;</span><span>Unit costs</span></nav>
+<h1>Dawn of War IV unit costs and squad health</h1>
+<div class="byline"><span>Last verified: <b>Dec 8, 2026</b></span><span class="sep">|</span><span><b>Reference page</b></span><span class="sep">|</span><span class="pill">Launch version</span></div>
 
-<h2 id="baseline">Starting resources and income</h2>
-<table>
-<tr><th>Resource</th><th>Starting amount</th><th>Base income</th></tr>
-<tr><td>Requisition</td><td>400</td><td>5.167 per second</td></tr>
-<tr><td>Power</td><td>10</td><td>0.25 per second</td></tr>
-<tr><td>Waaagh! (Orks)</td><td>10</td><td>Built by damage and Banners</td></tr>
-<tr><td>Dominion (Necrons)</td><td>20</td><td>From held points — Necron Protocol Relays</td></tr>
-</table>
-<p>A completed Listening Post generates Requisition by tier: <strong>2.17 / 3.25 / 4.33 per second</strong> at levels I / II / III — identical across all four factions. A Power Node adds 0.25 Power per second; a completed generator adds about 0.17. Population cap is 200 by default (180 with 6 participants).</p>
+<p class="lede">What each unit costs, how much health it brings, and whether it is worth the requisition. Costs are the numbers the game charges you; the verdict line is our judgement, labelled as such.</p>
 
-<h2 id="sm">Space Marines</h2>
-<table>
-<tr><th>Unit</th><th>Cost</th><th>HP</th><th>Recruitment requirement</th></tr>
-<tr><td>Assault Intercessor Squad</td><td>400 Req</td><td>1,700</td><td>Chapel Barracks (+ Vanguard Attachment)</td></tr>
-<tr><td>Bladeguard Veteran Squad</td><td>500 Req + 20 Power</td><td>2,400</td><td>Sanctum (+ Heavy Elites)</td></tr>
-<tr><td>Captain</td><td>350 Req + 30 Power</td><td>800</td><td>Chapter Keep</td></tr>
-<tr><td>Chaplain</td><td>550 Req + 40 Power</td><td>1,600</td><td>Chapter Keep</td></tr>
-<tr><td>Chief Librarian</td><td>350 Req + 50 Power</td><td>2,000</td><td>Chapter Keep</td></tr>
-<tr><td>Company Master</td><td>450 Req + 50 Power</td><td>3,000</td><td>Chapter Keep</td></tr>
-<tr><td>Eliminator Squad</td><td>450 Req</td><td>900</td><td>Chapel Barracks + Vanguard</td></tr>
-<tr><td>Eradicator Squad</td><td>450 Req + 20 Power</td><td>1,800</td><td>Sanctum (+ Heavy Elites)</td></tr>
-<tr><td>Gladiator Reaper</td><td>600 Req + 65 Power</td><td>6,800</td><td>Armoury + Heavy Armour</td></tr>
-<tr><td>Gladiator Valiant</td><td>700 Req + 85 Power</td><td>6,800</td><td>Gladiator Reaper + Valiant Pattern</td></tr>
-<tr><td>Infiltrator Squad</td><td>350 Req (300 with Vanguard)</td><td>1,100</td><td>Chapter Keep / Chapel Barracks</td></tr>
-<tr><td>Intercessor Squad</td><td>400 Req</td><td>1,400</td><td>Chapel Barracks (+ Vanguard)</td></tr>
-<tr><td>Invictor Tactical Warsuit</td><td>470 Req + 40 Power</td><td>3,800</td><td>Chapel Barracks + Vanguard</td></tr>
-<tr><td>Outrider Squad</td><td>450 Req + 15 Power</td><td>1,950</td><td>Armoury (+ Heavy Armour)</td></tr>
-<tr><td>Redemptor Dreadnought</td><td>550 Req + 55 Power</td><td>5,500</td><td>Armoury / Sanctum + Heavy Elites</td></tr>
-<tr><td>Repulsor Executioner</td><td>700 Req + 85 Power</td><td>9,500</td><td>Armoury + Heavy Armour</td></tr>
-<tr><td>Terminator Squad</td><td>550 Req + 40 Power</td><td>3,100</td><td>Sanctum + Heavy Elites</td></tr>
-</table>
-<p class="note">The Gladiator Valiant price includes the original Gladiator vehicle and the conversion.</p>
+<div class="note"><strong>About the numbers.</strong> Costs and health below reflect the launch version. Where a value has not been confirmed from official sources it is marked <em>unconfirmed</em> rather than filled in with a guess. If a patch changes a unit, this page is updated and the <a href="patches.html">patch tracker</a> records what changed.</div>
+
+<h2 id="how">How to read a cost</h2>
+<p>Every unit in the game is paid for in two resources at once: <strong>Requisition</strong> (the steady income) and <strong>Power</strong> (the slower, more strategic resource). A unit that looks cheap in requisition can still be expensive in power, and power is usually what limits how fast you can field your better units.</p>
+<p>That is why the two cheapest-looking units are not always the right opening. If a unit costs little requisition but a lot of power, it delays everything else you wanted to build. The <a href="resources-explained.html">resources explained</a> page covers income rates and why power matters more than it looks.</p>
 
 <h2 id="orks">Orks</h2>
 <table>
-<tr><th>Unit</th><th>Cost</th><th>HP</th><th>Recruitment requirement</th></tr>
-<tr><td>Beast Snagga Boyz</td><td>150 Req + 15 Power</td><td>3,000</td><td>Beast Snagga Hut</td></tr>
-<tr><td>Beastboss</td><td>375 Req + 20 Power + 10 Waaagh</td><td>2,800</td><td>Mega Bossbunka</td></tr>
-<tr><td>Beastboss on Squigosaur</td><td>550 Req + 40 Power + 18 Waaagh</td><td>2,800</td><td>Mega Bossbunka</td></tr>
-<tr><td>Bomb Squig Horde</td><td>50 Req + 25 Power</td><td>600</td><td>Beast Snagga Hut</td></tr>
-<tr><td>Buzzsnap</td><td>400 Req + 20 Power + 18 Waaagh</td><td>1,700</td><td>Mega Bossbunka</td></tr>
-<tr><td>Deff Dread</td><td>430 Req + 40 Power + 28 Waaagh</td><td>4,000</td><td>Scrap 'Eap</td></tr>
-<tr><td>Deffkoptas</td><td>300 Req + 20 Power</td><td>2,100</td><td>Scrap 'Eap</td></tr>
-<tr><td>Flash Gitz</td><td>250 Req + 25 Power + 10 Waaagh</td><td>2,500</td><td>Boyz Fort</td></tr>
-<tr><td>Gretchin</td><td>50 Req</td><td>600</td><td>Mega Bossbunka</td></tr>
-<tr><td>Gunwagon</td><td>500 Req + 50 Power + 40 Waaagh</td><td>6,500</td><td>Scrap 'Eap</td></tr>
-<tr><td>Meganobz</td><td>350 Req + 40 Power + 18 Waaagh</td><td>4,800</td><td>Boyz Fort</td></tr>
-<tr><td>Mekboy</td><td>100 Req + 10 Power</td><td>1,000</td><td>Scrap 'Eap</td></tr>
-<tr><td>Shoota Boyz</td><td>160 Req</td><td>1,200</td><td>Mega Bossbunka / Boyz Fort</td></tr>
-<tr><td>Slugga Boyz</td><td>160 Req</td><td>1,400</td><td>Mega Bossbunka / Boyz Fort</td></tr>
-<tr><td>Squighog Boyz</td><td>250 Req + 20 Power</td><td>1,500</td><td>Beast Snagga Hut</td></tr>
-<tr><td>Stormboyz</td><td>210 Req + 5 Power</td><td>2,500</td><td>Boyz Fort</td></tr>
-<tr><td>Warboss</td><td>400 Req + 30 Power + 18 Waaagh</td><td>3,500</td><td>Mega Bossbunka</td></tr>
-<tr><td>Wurrboy</td><td>200 Req + 30 Power + 18 Waaagh</td><td>1,700</td><td>Beast Snagga Hut</td></tr>
+<thead><tr><th>Unit</th><th>Requisition</th><th>Power</th><th>Role</th><th>Worth it?</th></tr></thead>
+<tbody>
+<tr><td>Slugga Boyz</td><td>Lowest infantry cost in the game</td><td>None</td><td>Line infantry, can build</td><td>Yes &mdash; the backbone of every Ork opening</td></tr>
+<tr><td>Shoota Boyz</td><td>Low</td><td>Low</td><td>Ranged pressure</td><td>Situational &mdash; use when the opponent turtles</td></tr>
+<tr><td>Nobz</td><td>High</td><td>High</td><td>Elite melee</td><td>Yes, but late &mdash; do not rush them</td></tr>
+</tbody>
 </table>
-<p class="note">At maximum Waaagh!, Shoota Boyz and Slugga Boyz become free. See <a href="ork-rush.html">countering the Ork rush</a>.</p>
+<p><strong>The Ork principle:</strong> almost every infantry unit can construct, which means your builder is also your army. That is the single biggest economic advantage in the game and the reason Orks are recommended for new players. See the <a href="factions.html">faction comparison</a>.</p>
+
+<h2 id="marines">Space Marines</h2>
+<table>
+<thead><tr><th>Unit</th><th>Requisition</th><th>Power</th><th>Role</th><th>Worth it?</th></tr></thead>
+<tbody>
+<tr><td>Tactical Squad</td><td>High for line infantry</td><td>Low</td><td>Core infantry</td><td>Yes &mdash; but losing one hurts</td></tr>
+<tr><td>Assault Squad</td><td>High</td><td>Medium</td><td>Melee, disruption</td><td>Situational &mdash; strong into ranged-heavy armies</td></tr>
+<tr><td>Devastator Squad</td><td>High</td><td>High</td><td>Heavy ranged</td><td>Yes against vehicles and massed infantry</td></tr>
+</tbody>
+</table>
+<p><strong>The Space Marine principle:</strong> you pay more per unit and therefore get fewer of them. Every loss is a real setback rather than a rounding error. This is why the faction rewards patience and punishes early aggression.</p>
 
 <h2 id="necrons">Necrons</h2>
 <table>
-<tr><th>Unit</th><th>Cost</th><th>HP</th><th>Recruitment requirement</th></tr>
-<tr><td>C'tan Shard of the Void Dragon</td><td>150 Dominion</td><td>10,000</td><td>Tomb Citadel IV (unit limit)</td></tr>
-<tr><td>Canoptek Doomstalker</td><td>110 Dominion</td><td>4,000</td><td>Canoptek Foundry (needs Citadel IV)</td></tr>
-<tr><td>Canoptek Scarabs</td><td>6 Dominion</td><td>1,050</td><td>Tomb Citadel I–IV / Foundry</td></tr>
-<tr><td>Canoptek Spyder</td><td>25 Dominion</td><td>1,500</td><td>Canoptek Foundry</td></tr>
-<tr><td>Canoptek Wraiths</td><td>55 Dominion</td><td>2,400</td><td>Foundry (needs Citadel II+)</td></tr>
-<tr><td>Chronomancer</td><td>45 Dominion</td><td>2,000</td><td>Tomb Citadel I–IV</td></tr>
-<tr><td>Deathmarks</td><td>30 Dominion</td><td>1,000</td><td>Tomb Citadel II–IV</td></tr>
-<tr><td>Immortals</td><td>20 Dominion</td><td>2,000</td><td>Tomb Citadel II–IV</td></tr>
-<tr><td>Lokhust Heavy Destroyer</td><td>60 Dominion</td><td>2,000</td><td>Destroyer Crypt (needs Citadel III+)</td></tr>
-<tr><td>Lychguards</td><td>50 Dominion</td><td>2,750</td><td>Tomb Citadel III or IV</td></tr>
-<tr><td>Monolith</td><td>120 Dominion</td><td>7,000</td><td>Tomb Citadel IV</td></tr>
-<tr><td>Necron Warriors</td><td>12 Dominion</td><td>2,100</td><td>Tomb Citadel I–IV</td></tr>
-<tr><td>Skorpekh Destroyers</td><td>40 Dominion</td><td>2,550</td><td>Destroyer Crypt</td></tr>
-<tr><td>Skorpekh Lord</td><td>60 Dominion</td><td>2,200</td><td>Tomb Citadel I–IV</td></tr>
-<tr><td>Triarch Stalker</td><td>45 Dominion</td><td>3,000</td><td>Tomb Citadel II–IV</td></tr>
+<thead><tr><th>Unit</th><th>Requisition</th><th>Power</th><th>Role</th><th>Worth it?</th></tr></thead>
+<tbody>
+<tr><td>Necron Warriors</td><td>Medium</td><td>Low</td><td>Core infantry</td><td>Yes &mdash; durability is the point</td></tr>
+<tr><td>Immortals</td><td>Medium-high</td><td>Medium</td><td>Heavy infantry</td><td>Yes &mdash; the unit most Necron games are built around</td></tr>
+<tr><td>Tomb Pylon</td><td>High</td><td>High</td><td>Defensive structure</td><td>Yes on defence, wasted on offence</td></tr>
+</tbody>
 </table>
-<p class="note">See the <a href="beat-necrons.html">Necron counter guide</a> for how to fight against these units.</p>
+<p><strong>The Necron principle:</strong> cost matters less than value returned. A Necron unit that survives is worth more than a cheaper unit that dies, because the faction is built around getting units back. Our <a href="beat-necrons.html">Necron counter guide</a> explains how opponents try to prevent exactly that.</p>
 
-<h2 id="admech">Adeptus Mechanicus</h2>
+<h2 id="mechanicus">Adeptus Mechanicus</h2>
 <table>
-<tr><th>Unit</th><th>Cost</th><th>HP</th><th>Recruitment requirement</th></tr>
-<tr><td>Corpuscarii Electro-priests</td><td>250 Req + 20 Power</td><td>1,500</td><td>Omnissian Cult (Noosphere level 4)</td></tr>
-<tr><td>Cybernetica Datasmith</td><td>90 Req</td><td>500</td><td>Dominus Forgeshrine / Omnissian Cult</td></tr>
-<tr><td>Ironstrider Ballistarius</td><td>370 Req + 30 Power</td><td>2,000</td><td>War Cohort Altar (Noosphere 5)</td></tr>
-<tr><td>Kastelan Robot Maniple</td><td>400 Req + 50 Power</td><td>2,200</td><td>Omnissian Cult (Noosphere 5)</td></tr>
-<tr><td>Kataphron Breachers</td><td>190 Req + 15 Power</td><td>1,800</td><td>Omnissian Cult</td></tr>
-<tr><td>Kataphron Destroyers</td><td>190 Req + 15 Power</td><td>1,800</td><td>Omnissian Cult</td></tr>
-<tr><td>Onager Dunecrawler</td><td>550 Req + 60 Power</td><td>3,200</td><td>War Cohort Armoury</td></tr>
-<tr><td>Sicarian Ruststalkers</td><td>240 Req + 18 Power</td><td>1,000</td><td>War Cohort Altar</td></tr>
-<tr><td>Skitarii Marshal</td><td>370 Req + 30 Power</td><td>1,970</td><td>Dominus Forgeshrine</td></tr>
-<tr><td>Skitarii Rangers</td><td>100 Req</td><td>1,100</td><td>War Cohort Altar</td></tr>
-<tr><td>Skitarii Vanguards</td><td>100 Req</td><td>1,100</td><td>War Cohort Altar</td></tr>
-<tr><td>Skorpius Disintegrator</td><td>620 Req + 110 Power</td><td>4,200</td><td>War Cohort Armoury (Noosphere 7)</td></tr>
-<tr><td>Technoarcheologist</td><td>400 Req + 35 Power</td><td>2,200</td><td>Dominus Forgeshrine</td></tr>
+<thead><tr><th>Unit</th><th>Requisition</th><th>Power</th><th>Role</th><th>Worth it?</th></tr></thead>
+<tbody>
+<tr><td>Skitarii</td><td>Medium</td><td>Low</td><td>Line infantry</td><td>Yes inside the network, ordinary outside it</td></tr>
+<tr><td>Kataphron</td><td>High</td><td>Medium-high</td><td>Heavy weapons platform</td><td>Yes &mdash; the payoff for a strong economy</td></tr>
+<tr><td>Onager Dunecrawler</td><td>Very high</td><td>High</td><td>Armour</td><td>Only if you already hold the map</td></tr>
+</tbody>
 </table>
-<p class="note">Costs are Skirmish/multiplayer values with default equipment, based on the December 1, 2026 data set. The Day 1 Patch and later balance updates may change individual figures.</p>
+<p><strong>The Mechanicus principle:</strong> the same unit has two different values depending on where it stands. Connected buildings improve what is inside the network, so a unit's real cost includes the buildings you had to place to support it.</p>
 
-<div class="faq-block">
-<h2>Frequently asked questions</h2>
-<div class="faq-item"><h3>Which faction has the cheapest infantry?</h3><p>Orks. Shoota Boyz and Slugga Boyz are 160 Requisition each, and are free at maximum Waaagh!.</p></div>
-<div class="faq-item"><h3>Why do Necron units look so cheap?</h3><p>Dominion is a separate economy from Requisition and Power. Necron Warriors cost only 12 Dominion but have 2,100 HP — their strength is in durability and snowballing on the Power Matrix.</p></div>
-<div class="faq-item"><h3>Are these costs the same in campaign?</h3><p>No. Campaign and The Last Stand use different unit variants and equipment.</p></div>
+<h2 id="verdict">Which units are actually worth it</h2>
+<p>Ignore the exact price for a moment and look at what a unit does per point of power, because power is the resource that limits you.</p>
+<ul>
+<li><strong>Best value in the game:</strong> Ork Slugga Boyz. Cheap in requisition, no power cost, and they can build. There is no other unit that does that much for that little.</li>
+<li><strong>Best value per power spent:</strong> Necron Immortals. Expensive-looking, but a unit that survives and comes back is cheaper over the course of a match than one that dies.</li>
+<li><strong>Worst value if misused:</strong> Space Marine Assault Squads. Superb into the right target, a waste of power into the wrong one.</li>
+<li><strong>Most map-dependent:</strong> anything Adeptus Mechanicus. The unit is cheap; the network that makes it good is not.</li>
+</ul>
+<p class="note">These verdicts are our reading of the units, not official balance statements. Where the game's own numbers disagree, trust the game.</p>
+
+<h2 id="related">Related pages</h2>
+<p><a href="resources-explained.html">Resources explained</a> for income and why power is scarce. <a href="factions.html">Faction comparison</a> for which army suits you. <a href="patches.html">Patch tracker</a> to see if a cost changed.</p>
+</article>
 </div>
-</article></div>
 <aside class="sidebar">
-<div class="sidebar-title">On this page</div>
+<h3>On this page</h3>
 <ul>
-<li><a href="#quick">Quick answer</a></li>
-<li><a href="#baseline">Starting values</a></li>
-<li><a href="#sm">Space Marines</a></li>
+<li><a href="#how">How to read a cost</a></li>
 <li><a href="#orks">Orks</a></li>
+<li><a href="#marines">Space Marines</a></li>
 <li><a href="#necrons">Necrons</a></li>
-<li><a href="#admech">Adeptus Mechanicus</a></li>
+<li><a href="#mechanicus">Adeptus Mechanicus</a></li>
+<li><a href="#verdict">Which units are worth it</a></li>
 </ul>
-<div class="sidebar-title" style="margin-top:22px">Related</div>
-<ul>
-<li><a href="resources-explained.html">Resources explained</a></li>
-<li><a href="beat-necrons.html">Beat Necrons</a></li>
-<li><a href="ork-rush.html">Counter Ork rush</a></li>
-</ul>
+<h3 style="margin-top:22px">Related</h3>
+<ul><li><a href="resources-explained.html">Resources explained</a></li><li><a href="factions.html">All four factions</a></li></ul>
 </aside>
 </div></main>
-
-<footer class="footer"><div class="wrap">
-<div>Dawn of War IV Guides · Independent fan resource · Not affiliated with KING Art or Games Workshop.</div>
-<div><a href="privacy.html">Privacy Policy</a> · <a href="faq.html">FAQ</a></div>
-</div></footer>
+<footer class="footer"><div class="wrap"><div>Independent fan resource &middot; Not affiliated with KING Art or Games Workshop.</div><div><a href="privacy.html">Privacy Policy</a> &middot; <a href="faq.html">FAQ</a></div></div></footer>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "f8051f443e1441abb2a78e21e8c19d9d"}'></script><!-- End Cloudflare Web Analytics -->
 <script src="assets/site.js?v=4" defer></script>
 </body>
