@@ -3,6 +3,7 @@
   'use strict';
 
   var DATA_URL = 'data/content.json?v=1';
+  var POSTS_URL = 'data/posts.json?v=1';
 
   // Fallback: if the JSON file is missing or broken, the original HTML and
   // this related-guides map keep the site fully working.
@@ -114,6 +115,80 @@
     });
   }
 
+  // ---------- editor-written posts ----------
+  function escapeHtml(s) {
+    return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) {
+      return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
+    });
+  }
+
+  function mdToHtml(text) {
+    if (window.marked && typeof window.marked.parse === 'function') {
+      try { return window.marked.parse(text || ''); } catch (err) {}
+    }
+    // Minimal fallback if the markdown CDN is blocked.
+    return escapeHtml(text || '')
+      .replace(/^### (.*)$/gm, '<h3>$1</h3>')
+      .replace(/^## (.*)$/gm, '<h2>$1</h2>')
+      .replace(/^# (.*)$/gm, '<h2>$1</h2>')
+      .replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>')
+      .replace(/\n{2,}/g, '</p><p>')
+      .replace(/\n/g, '<br>')
+      .replace(/^/, '<p>').replace(/$/, '</p>');
+  }
+
+  function applyPosts(data) {
+    var posts = (data && Array.isArray(data.posts)) ? data.posts : [];
+    posts.sort(function (a, b) { return String(b.date || '').localeCompare(String(a.date || '')); });
+
+    var list = document.getElementById('post-list');
+    if (list && posts.length) {
+      list.textContent = '';
+      posts.forEach(function (p) {
+        var a = document.createElement('a');
+        a.className = 'card';
+        a.href = 'post.html?p=' + encodeURIComponent(p.slug || '');
+        var tag = document.createElement('span');
+        tag.className = 'tag';
+        tag.textContent = p.tag || 'UPDATE';
+        a.appendChild(tag);
+        var h3 = document.createElement('h3');
+        h3.textContent = p.title || 'Untitled';
+        a.appendChild(h3);
+        var para = document.createElement('p');
+        para.textContent = p.summary || '';
+        a.appendChild(para);
+        var meta = document.createElement('div');
+        meta.className = 'meta';
+        meta.textContent = p.date || '';
+        a.appendChild(meta);
+        list.appendChild(a);
+      });
+    }
+
+    var title = document.getElementById('post-title');
+    if (!title) return;
+    var slug = new URLSearchParams(location.search).get('p');
+    var post = null;
+    for (var i = 0; i < posts.length; i++) {
+      if (posts[i].slug === slug) { post = posts[i]; break; }
+    }
+    if (!post) {
+      title.textContent = 'Update not found';
+      document.getElementById('post-body').innerHTML = '<p>This update does not exist. <a href="blog.html">Back to all updates</a>.</p>';
+      return;
+    }
+    title.textContent = post.title || 'Untitled';
+    document.title = (post.title || 'Update') + ' — Dawn of War IV Guides';
+    var desc = document.querySelector('meta[name="description"]');
+    if (desc) desc.setAttribute('content', post.summary || 'Dawn of War IV guide update');
+    var tag = document.getElementById('post-tag');
+    if (tag) tag.textContent = post.tag || 'UPDATE';
+    var metaEl = document.getElementById('post-meta');
+    if (metaEl) metaEl.textContent = post.date || '';
+    document.getElementById('post-body').innerHTML = mdToHtml(post.body || '');
+  }
+
   // ---------- site behaviour ----------
   function init(data) {
     // 1. Reading progress + back-to-top
@@ -165,7 +240,18 @@
     window.addEventListener('load', measure, { once: true });
     measure();
 
-    // 2. Mobile nav toggle
+    // 2. Keep the Updates link present on every page.
+    var mainNav = document.querySelector('.nav');
+    if (mainNav && !mainNav.querySelector('a[href="blog.html"]')) {
+      var updates = document.createElement('a');
+      updates.href = 'blog.html';
+      updates.textContent = 'Updates';
+      var guidesLink = mainNav.querySelector('a[href="guides.html"]');
+      if (guidesLink && guidesLink.nextSibling) mainNav.insertBefore(updates, guidesLink.nextSibling);
+      else mainNav.appendChild(updates);
+    }
+
+    // 3. Mobile nav toggle
     var headerWrap = document.querySelector('.header .wrap');
     var nav = document.querySelector('.nav');
     if (headerWrap && nav) {
@@ -365,6 +451,12 @@
       })
       .then(start)
       .catch(function () { start(null); });
+    // Posts load independently so a slow request never blocks the page.
+    fetch(POSTS_URL, { cache: 'no-store' })
+      .then(function (r) { return r.ok ? r.json() : null; })
+      .then(applyPosts)
+      .catch(function () {});
+
     // Never let a slow request hold the page hostage.
     window.setTimeout(function () { start(null); }, 1500);
   } else {

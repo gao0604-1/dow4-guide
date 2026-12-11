@@ -98,13 +98,13 @@
     { "q": "Is this site official?", "a": "No. Dawn of War IV Guides is an independent fan resource and is not affiliated with KING Art, Deep Silver, PLAION or Games Workshop." }
   ],
   "campaignAtAGlance": {
-    "columns": ["Item", "Detail"],
+    "columns": ["Campaign", "Missions", "You command", "Best for"],
     "rows": [
-      ["Total missions", "70+ across four campaigns and the prologue"],
-      ["Recommended order", "Prologue, Orks, Adeptus Mechanicus, Necrons, Space Marines"],
-      ["Structure", "Missions picked from a world map of Kronus; each campaign branches into two paths"],
-      ["Co-op", "Two-player online co-op for all campaigns"],
-      ["Story", "Kronus, roughly 200 years after Dark Crusade; co-written by Black Library author John French; 40+ minutes of CGI"]
+      ["Prologue", "2", "Astra Militarum", "Learning the interface"],
+      ["Orks", "~18 (about 14–15 per run)", "Gorgutz, Guzcutta", "First full campaign, easiest faction"],
+      ["Adeptus Mechanicus", "Branching", "Nulpherus-1, Sek-Ix-23, Potentia Delta-9", "Players who like positioning"],
+      ["Necrons", "Branching", "Thothmek, Ahmnok", "Playing the patient, defensive side"],
+      ["Space Marines", "Branching", "Cyrus, Orion, Ezrael, Astoran", "The story payoff"]
     ]
   },
   "related": {

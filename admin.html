@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>网站后台 — Dawn of War IV Guides</title>
+<meta name="robots" content="noindex,nofollow">
+<style>
+:root{--bg:#f6f7f9;--card:#fff;--ink:#16181d;--muted:#5c6270;--line:#dfe3ea;--brand:#1b4d89;--ok:#16794c;--err:#b3261e}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif}
+.wrap{max-width:1040px;margin:0 auto;padding:0 18px}
+header{background:#14233a;color:#fff;padding:16px 0}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header b{font-size:18px;letter-spacing:.5px}
+header a{color:#cfe0ff;font-size:13px}
+main{padding:22px 0 60px}
+section{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px;margin-bottom:18px;box-shadow:0 1px 2px rgba(16,24,40,.04)}
+h2{margin:0 0 6px;font-size:19px}
+h3{margin:22px 0 8px;font-size:15px}
+p.hint{color:var(--muted);margin:4px 0 16px;font-size:13px}
+label{display:block;font-size:13px;font-weight:600;margin:12px 0 5px}
+input[type=text],input[type=password],input[type=date],textarea{width:100%;padding:9px 11px;border:1px solid var(--line);border-radius:8px;font:inherit;background:#fff;color:var(--ink)}
+textarea{min-height:150px;resize:vertical;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:13px}
+textarea#body{min-height:320px}
+button{border:0;border-radius:8px;padding:9px 15px;font:inherit;font-weight:600;cursor:pointer;background:var(--brand);color:#fff;margin:6px 6px 0 0}
+button.secondary{background:#e8ebf1;color:#233}
+button.danger{background:#fdecea;color:var(--err)}
+button:disabled{opacity:.5;cursor:not-allowed}
+.row{display:flex;gap:12px;flex-wrap:wrap;align-items:flex-end}
+.row>div{flex:1;min-width:180px}
+.msg{padding:10px 12px;border-radius:8px;margin-top:12px;font-size:13px;display:none}
+.msg.show{display:block}
+.msg.ok{background:#e8f6ee;color:var(--ok)}
+.msg.err{background:#fdecea;color:var(--err)}
+ul.posts{list-style:none;padding:0;margin:12px 0}
+ul.posts li{display:flex;justify-content:space-between;gap:12px;align-items:center;border-bottom:1px solid var(--line);padding:10px 0}
+ul.posts li:last-child{border-bottom:0}
+ul.posts small{color:var(--muted);display:block}
+#loginBox{background:#fff8e6;border-color:#f0dca8}
+code{background:#eef1f6;padding:1px 5px;border-radius:4px;font-size:12px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+@media(max-width:700px){.two{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><b>网站后台 · Dawn of War IV Guides</b><a href="index.html">← 回到网站</a></div></header>
+<main class="wrap">
+
+<section id="loginBox">
+<h2>第一步：连接你的 GitHub</h2>
+<p class="hint">在浏览器里填一次密钥，之后这台电脑就不用再填。密钥只保存在本机浏览器，只发给 GitHub 官方接口，不会传到任何第三方服务器。</p>
+<label for="token">GitHub 个人访问令牌（PAT）</label>
+<input type="password" id="token" placeholder="github_pat_… 或 ghp_…" autocomplete="off">
+<div class="msg" id="loginMsg"></div>
+<button id="saveToken">保存并连接</button>
+<button class="secondary" id="clearToken">清除本机密钥</button>
+<p class="hint" style="margin-top:14px">怎么拿密钥：GitHub 头像 → Settings → Developer settings → Personal access tokens → Fine-grained tokens → Generate new token。Repository access 选 <code>gao0604-1/dow4-guide</code>，Permissions → Repository permissions → Contents 选 <b>Read and write</b>，然后 Generate token。复制生成的字符串填到上面。老式 Classic token 勾选 <code>public_repo</code> 也可以。</p>
+</section>
+
+<section>
+<h2>第二步：写文章</h2>
+<p class="hint">保存后会自动提交到 GitHub，GitHub Pages 大约 1 分钟后更新。正文支持 Markdown，也可以点“上传图片”插入截图。</p>
+<h3>已发布的文章</h3>
+<ul class="posts" id="postList"><li>还没连接，或还没有文章。</li></ul>
+<h3 id="formTitle">新建文章</h3>
+<div class="two">
+<div><label for="fSlug">网址标识（英文小写，自动生成）</label><input type="text" id="fSlug" placeholder="my-first-update"></div>
+<div><label for="fTag">小标签</label><input type="text" id="fTag" placeholder="PATCH / GUIDE / NOTE"></div>
+</div>
+<label for="fTitle">标题</label>
+<input type="text" id="fTitle" placeholder="这篇讲什么">
+<div class="two">
+<div><label for="fDate">发布日期</label><input type="date" id="fDate"></div>
+<div><label for="fSummary">一句话摘要</label><input type="text" id="fSummary" placeholder="搜索结果和文章列表里显示的简介"></div>
+</div>
+<label for="body">正文（Markdown）</label>
+<textarea id="body" placeholder="## 小标题&#10;&#10;这里写正文。&#10;&#10;![说明文字](assets/uploads/图片名.png)"></textarea>
+<div>
+<label for="imgFile">上传图片到网站</label>
+<input type="file" id="imgFile" accept="image/*">
+</div>
+<div class="msg" id="editMsg"></div>
+<button id="publish">保存并发布</button>
+<button class="secondary" id="resetForm">清空表单</button>
+</section>
+
+<section>
+<h2>第三步：改首页卡片和常见问题</h2>
+<p class="hint">这里直接编辑网站的数据文件。字段名不要改，只改引号里的文字。改坏了也不要紧，网站会自动显示原来的兜底内容。</p>
+<label for="contentJson">data/content.json</label>
+<textarea id="contentJson" style="min-height:260px"></textarea>
+<div class="msg" id="contentMsg"></div>
+<button id="loadContent">读取当前内容</button>
+<button id="saveContent">保存首页内容</button>
+</section>
+
+</main>
+<script>
+(function(){
+'use strict';
+var REPO='gao0604-1/dow4-guide', BRANCH='main', BASE='assets/uploads/';
+var API='https://api.github.com/repos/'+REPO+'/contents/';
+var POSTS_PATH='data/posts.json', CONTENT_PATH='data/content.json';
+var token=localStorage.getItem('dow4_admin_token')||'';
+var postsData={posts:[]}, postsSha=null, contentSha=null, editingSlug=null, slugTouched=false;
+var $=function(id){return document.getElementById(id)};
+
+function show(id,text,ok){var el=$(id);el.textContent=text;el.className='msg show '+(ok?'ok':'err')}
+function hide(id){$(id).className='msg'}
+
+function encodeUTF8(str){
+  var bytes=new TextEncoder().encode(str), bin='';
+  for(var i=0;i<bytes.length;i+=0x8000){bin+=String.fromCharCode.apply(null,bytes.subarray(i,i+0x8000))}
+  return btoa(bin);
+}
+function decodeUTF8(b64){
+  var bin=atob(String(b64||'').replace(/\s/g,'')), bytes=new Uint8Array(bin.length);
+  for(var i=0;i<bin.length;i++)bytes[i]=bin.charCodeAt(i);
+  return new TextDecoder().decode(bytes);
+}
+function apiFetch(url,opts){
+  opts=opts||{};
+  opts.headers=opts.headers||{};
+  opts.headers.Authorization='Bearer '+token;
+  opts.headers.Accept='application/vnd.github+json';
+  if(opts.body&&typeof opts.body==='string')opts.headers['Content-Type']='application/json';
+  return fetch(url,opts).then(function(r){
+    if(r.status===401)throw new Error('密钥无效或已过期，请重新生成后再填一次。');
+    if(r.status===403)throw new Error('密钥权限不够，确认 Contents 已选 Read and write。');
+    if(!r.ok)return r.text().then(function(t){throw new Error('GitHub 返回 '+r.status+'：'+t.slice(0,160))});
+    return r.json();
+  });
+}
+function readFile(path){
+  return apiFetch(API+path+'?ref='+encodeURIComponent(BRANCH)).then(function(j){
+    return {text:decodeUTF8(j.content),sha:j.sha};
+  }).catch(function(e){
+    if(/404/.test(e.message))return {text:null,sha:null};
+    throw e;
+  });
+}
+function writeFile(path,text,message,sha){
+  var payload={message:message,content:encodeUTF8(text),branch:BRANCH};
+  if(sha)payload.sha=sha;
+  return apiFetch(API+path,{method:'PUT',body:JSON.stringify(payload)});
+}
+function needToken(){
+  if(!token){show('loginMsg','请先填 GitHub 密钥并点“保存并连接”。',false);return false}
+  return true;
+}
+function slugify(s){
+  return String(s||'').toLowerCase().trim().replace(/[^a-z0-9]+/g,'-').replace(/^-+|-+$/g,'').slice(0,60)||'update';
+}
+
+function renderPosts(){
+  var ul=$('postList');ul.textContent='';
+  if(!postsData.posts.length){var li=document.createElement('li');li.textContent='还没有文章，用下面的表单写第一篇。';ul.appendChild(li);return}
+  postsData.posts.slice().sort(function(a,b){return String(b.date||'').localeCompare(String(a.date||''))}).forEach(function(p){
+    var li=document.createElement('li');
+    var left=document.createElement('div');
+    var b=document.createElement('b');b.textContent=p.title||'Untitled';left.appendChild(b);
+    var small=document.createElement('small');small.textContent=(p.date||'')+' · '+BASE+' · '+(p.slug||'');left.appendChild(small);
+    var right=document.createElement('div');
+    var view=document.createElement('a');view.href='post.html?p='+encodeURIComponent(p.slug||'');view.target='_blank';view.textContent='查看';view.style.marginRight='10px';right.appendChild(view);
+    var edit=document.createElement('button');edit.className='secondary';edit.textContent='编辑';edit.onclick=function(){editPost(p.slug)};right.appendChild(edit);
+    var del=document.createElement('button');del.className='danger';del.textContent='删除';del.onclick=function(){deletePost(p.slug)};right.appendChild(del);
+    li.appendChild(left);li.appendChild(right);ul.appendChild(li);
+  });
+}
+function loadPosts(){
+  return readFile(POSTS_PATH).then(function(f){
+    postsSha=f.sha;
+    try{var d=f.text?JSON.parse(f.text):{posts:[]};postsData={posts:Array.isArray(d.posts)?d.posts:[]}}
+    catch(e){postsData={posts:[]}}
+    renderPosts();
+  });
+}
+function savePosts(msg){
+  return writeFile(POSTS_PATH,JSON.stringify(postsData,null,2)+'\n',msg,postsSha).then(function(j){
+    postsSha=j.content&&j.content.sha||postsSha;
+    renderPosts();
+  });
+}
+function editPost(slug){
+  var p=null;
+  postsData.posts.forEach(function(x){if(x.slug===slug)p=x});
+  if(!p)return;
+  editingSlug=slug;slugTouched=true;
+  $('fSlug').value=p.slug||'';$('fTag').value=p.tag||'';$('fTitle').value=p.title||'';
+  $('fDate').value=p.date||'';$('fSummary').value=p.summary||'';$('body').value=p.body||'';
+  $('formTitle').textContent='正在编辑：'+(p.title||'');
+  $('publish').textContent='保存修改';
+  window.scrollTo({top:document.querySelector('#postList').offsetTop,behavior:'smooth'});
+}
+function deletePost(slug){
+  if(!window.confirm('确定删除这篇文章吗？删除后无法恢复。'))return;
+  postsData.posts=postsData.posts.filter(function(x){return x.slug!==slug});
+  savePosts('Delete post '+slug).then(function(){show('editMsg','文章已删除。',true)}).catch(function(e){show('editMsg',e.message,false)});
+}
+function resetForm(){
+  editingSlug=null;slugTouched=false;
+  ['fSlug','fTag','fTitle','fSummary','body'].forEach(function(id){$(id).value=''});
+  $('fDate').value=new Date().toISOString().slice(0,10);
+  $('formTitle').textContent='新建文章';$('publish').textContent='保存并发布';hide('editMsg');
+}
+
+$('saveToken').onclick=function(){
+  token=$('token').value.trim();
+  if(!token){show('loginMsg','密钥不能为空。',false);return}
+  localStorage.setItem('dow4_admin_token',token);
+  show('loginMsg','已保存。正在读取文章列表…',true);
+  loadPosts().then(function(){show('loginMsg','连接成功。可以写文章了。',true)}).catch(function(e){show('loginMsg',e.message,false)});
+};
+$('clearToken').onclick=function(){
+  token='';localStorage.removeItem('dow4_admin_token');$('token').value='';
+  show('loginMsg','本机密钥已清除。',true);
+};
+$('fTitle').addEventListener('input',function(){
+  if(!slugTouched&&!editingSlug)$('fSlug').value=slugify(this.value);
+});
+$('fSlug').addEventListener('input',function(){slugTouched=true});
+$('publish').onclick=function(){
+  if(!needToken())return;
+  var title=$('fTitle').value.trim();
+  if(!title){show('editMsg','请先填标题。',false);return}
+  var slug=(editingSlug||$('fSlug').value||slugify(title));
+  var post={slug:slug,title:title,tag:$('fTag').value.trim()||'UPDATE',date:$('fDate').value||new Date().toISOString().slice(0,10),summary:$('fSummary').value.trim(),body:$('body').value};
+  var idx=-1;
+  postsData.posts.forEach(function(p,i){if(p.slug===slug||p.slug===editingSlug)idx=i});
+  if(idx>=0)postsData.posts[idx]=post;else postsData.posts.push(post);
+  $('publish').disabled=true;
+  savePosts((editingSlug?'Update post ':'Create post ')+slug).then(function(){
+    show('editMsg','已发布：'+(location.origin+location.pathname.replace(/admin\.html$/,'')+'post.html?p='+encodeURIComponent(slug)),true);
+    resetForm();
+  }).catch(function(e){
+    if(idx>=0)postsData.posts.splice(idx,1);
+    show('editMsg',e.message,false);
+  }).then(function(){$('publish').disabled=false});
+};
+$('imgFile').addEventListener('change',function(){
+  if(!needToken())return;
+  var file=this.files&&this.files[0];if(!file)return;
+  if(file.size>5*1024*1024){show('editMsg','图片请控制在 5 MB 以内。',false);return}
+  var safe=Date.now()+'-'+file.name.replace(/[^a-zA-Z0-9._-]/g,'-');
+  var reader=new FileReader();
+  reader.onload=function(){
+    var b64=String(reader.result).split(',')[1];
+    apiFetch(API+BASE+safe,{method:'PUT',body:JSON.stringify({message:'Upload image '+safe,content:b64,branch:BRANCH})})
+      .then(function(){var md='\n\n!['+file.name+']('+BASE+safe+')\n';var t=$('body');t.value+=md;t.focus();show('editMsg','图片已上传并插入正文。',true)})
+      .catch(function(e){show('editMsg',e.message,false)});
+  };
+  reader.readAsDataURL(file);
+});
+$('loadContent').onclick=function(){
+  if(!needToken())return;
+  readFile(CONTENT_PATH).then(function(f){
+    contentSha=f.sha;$('contentJson').value=f.text||'';show('contentMsg','已读取。',true);
+  }).catch(function(e){show('contentMsg',e.message,false)});
+};
+$('saveContent').onclick=function(){
+  if(!needToken())return;
+  var text=$('contentJson').value;
+  try{JSON.parse(text)}catch(e){show('contentMsg','JSON 格式有误：'+e.message,false);return}
+  writeFile(CONTENT_PATH,text,'Update site content',contentSha).then(function(j){
+    contentSha=j.content&&j.content.sha||contentSha;show('contentMsg','已保存，约 1 分钟后网站更新。',true);
+  }).catch(function(e){show('contentMsg',e.message,false)});
+};
+
+$('token').value=token;
+resetForm();
+if(token)loadPosts().catch(function(){});
+})();
+</script>
+</body>
+</html>
