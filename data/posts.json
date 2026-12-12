@@ -1,100 +1,100 @@
 {
- "posts": [
-  {
-   "slug": "campaign-tracker-live",
-   "title": "Track your campaign progress",
-   "tag": "SITE NEWS",
-   "date": "2026-12-12",
-   "summary": "A new checklist lets you mark each campaign milestone. Progress saves in your browser automatically.",
-   "body": "Our new [campaign progress tracker](campaign-tracker.html) lets you tick off each stage of the prologue and the four faction campaigns as you play. The percentage ring updates as you go, each campaign shows its own progress, and completing one turns it green.\n\nEverything is saved in your own browser — no account, nothing uploaded. Close the tab and come back later; your progress will be waiting. Clearing browser data resets it, and there is no sync because there is no account.\n\nOfficial task names per branch have not been published, so the tracker uses stage milestones rather than invented mission titles. Follow the [recommended campaign order](campaign.html) if you are not sure where to start."
-  },
-  {
-   "slug": "faction-quiz-live",
-   "title": "Find your faction with our new quiz",
-   "tag": "SITE NEWS",
-   "date": "2026-12-12",
-   "summary": "Five quick questions, a straight answer, and the right guide to read next — no sign-up needed.",
-   "body": "Picking a faction should be about how you like to play, not a tier list written for someone else. Our new [faction quiz](faction-quiz.html) asks five short questions about your style — how you open, how you handle losses, how much system complexity you enjoy — and matches you to Orks, Space Marines, Necrons or Adeptus Mechanicus.\n\nEach result comes with a short explanation, the one habit to watch out for, and three guides to read next. It takes about a minute and needs no account. If you want the longer version first, read the [faction picker](faction-picker.html)."
-  },
-  {
-   "slug": "pick-your-fight-guide",
-   "title": "New guide: picking your fights",
-   "tag": "NEW GUIDE",
-   "date": "2026-12-12",
-   "summary": "When to walk away from a capture point, and how to make the other player attack into you.",
-   "body": "This week's busiest Steam discussion was about Beast Snagga Boyz, but the most useful line in it was a question: why are you fighting them on their point? That question is the starting point for a new strategy guide.\n\nThe guide treats every engagement as a spending decision, gives three questions to ask before you commit, and collects the practical ways players make the other side attack into them — leave the point that is already lost, hit somewhere undefended, keep a covering squad, and save mobility for the counterattack. It also says plainly when you should take the bad fight anyway.\n\nAs always, habits and timing are labelled as community practice, and no balance numbers or unconfirmed units are claimed.\n\nRead it here: [Pick your fights](pick-your-fight.html)"
-  },
-  {
-   "slug": "melee-retreat-guide",
-   "title": "Melee control and retreat, explained",
-   "tag": "NEW GUIDE",
-   "date": "2026-12-12",
-   "summary": "A calm look at the most debated mechanic in the first week: why units delay retreat in melee, and what players are doing about it.",
-   "body": "The Combat Director is the most argued-about topic in the community right now. This guide separates what is confirmed from what is still being debated, and collects the practical workarounds players are actually using — retreat earlier, stagger orders and cover the pull-out.\n\nRead it here: [Melee control and retreat](melee-retreat.html)\n\nIf you have a clip that shows a unit ignoring a retreat order, the pinned support thread in the Steam discussions is the place to report it."
-  },
-  {
-   "slug": "six-new-original-guides",
-   "title": "Six new original guides are live",
-   "tag": "SITE NEWS",
-   "date": "2026-12-12",
-   "summary": "We added six practical guides written from verified information, with no invented numbers or copied tier lists.",
-   "body": "We have published six new guides on this site. They are original writing built on the official store pages, patch notes and published previews already referenced across our guides. No invented statistics, no copied tier lists.\n\n- [The Dawn of War IV glossary](glossary.html) translates the terms you hear in matches into plain English.\n- [Your first hour](first-hour.html) gives you a calm plan for the prologue and your first skirmishes.\n- [Campaign co-op explained](coop.html) answers the question people ask most: whose progress is saved?\n- [Which faction should you play?](faction-picker.html) helps you choose by play style instead of a made-up ranking.\n- [Graphics settings explained](performance-settings.html) separates published facts from personal FPS claims.\n- [How to read a battle](reading-the-battle.html) gives you a ten-second scan you can repeat all match.\n\nEvery page states when it was last checked and includes a short editorial note. If you spot something that needs correcting, leave a comment below — this site gets better when readers tell us what is unclear."
-  },
-  {
-   "slug": "comments-are-open",
-   "title": "Comments are open on every guide",
-   "tag": "SITE NEWS",
-   "date": "2026-12-12",
-   "summary": "You can now leave a comment at the bottom of any guide using a free GitHub account.",
-   "body": "Comments are now enabled on every guide page. They are stored as GitHub Issues through utterances, which means no database, no advertising tracker and no account system for us to maintain.\n\nYou need a free GitHub account to post. Sign in at the bottom of any guide, write your comment, and preview it before sending.\n\nA few ground rules: keep it about the guide, do not post spoilers without warning, and if you think a fact is wrong, say which patch or official source you are using. Corrections are welcome — guesses presented as facts are not."
-  },
-  {
-   "slug": "how-we-keep-this-site-accurate",
-   "title": "How we keep this site accurate",
-   "tag": "EDITORIAL",
-   "date": "2026-12-12",
-   "summary": "What counts as a source here, why we mark community practice, and what we do when a patch changes an old guide.",
-   "body": "This is an independent fan site. We do not have access to the game's internal data, so we do not publish numbers we cannot support.\n\n**What we use as sources:** official store pages, published patch notes, developer posts and previews that were available at launch. When a guide relies on one of those, we say so.\n\n**What we label as community practice:** advice about habits, retreat timing and how to read a battle. These are analysis, not official rules. You will see that label on the newer guides.\n\n**What we avoid:** exact damage or income figures presented as permanent facts, and tier lists that claim to be definitive. Patches change balance; a number that was true in December may be wrong next month.\n\n**When something changes:** the patch tracker records official changes, and affected guides are reviewed. If you find an outdated claim, tell us in the comments with the patch number and we will correct it.\n\nThat is the whole policy. It is deliberately boring, because a guide site is only useful when you can trust it."
-  },
-  {
-   "slug": "learning-path-live",
-   "date": "2026-12-12",
-   "tag": "SITE",
-   "title": "Follow the new step-by-step learning path",
-   "summary": "Brand new to Dawn of War IV? Our six-stage path takes you from your first hour to your first multiplayer match, linking the right guide at the right time.",
-   "body": "We added a **learning path** that puts every guide in the order that actually helps. It has six short stages:\n\n1. First steps\n2. Play the campaign\n3. Choose a faction\n4. Build a solid economy\n5. Learn to read the battle\n6. Play against people and fix problems\n\nStart at [the learning path](learning-path.html) or jump to the stage you are stuck on. Every guide is still written in plain English, with no invented numbers."
-  },
-  {
-   "slug": "four-new-strategy-guides",
-   "date": "2026-12-12",
-   "tag": "GUIDES",
-   "title": "Four new guides: economy, scouting, army control and multiplayer",
-   "summary": "Four original guides are now live, covering the habits that quietly decide most matches rather than flashy tricks.",
-   "body": "Four new original guides went live today:\n\n- **Economy habits that win games** — keep production running, spend before you save, expand where you can hold.\n- **Scouting and the minimap** — what to look for, and what each clue means.\n- **Army control and control groups** — multi-tasking without fast hands.\n- **From campaign to multiplayer** — a calm plan for your first matches against people.\n\nAll four focus on habits and decision-making rather than exact numbers, so they stay useful across patches. They are linked from [the learning path](learning-path.html) and the [full index](guides.html)."
-  },
-  {
-   "slug": "six-faction-and-mode-guides",
-   "date": "2026-12-12",
-   "tag": "GUIDES",
-   "title": "Six new guides: every faction, Last Stand and skirmish practice",
-   "summary": "Deep guides for playing Orks, Space Marines, Necrons and Adeptus Mechanicus, plus an honest Last Stand overview and how to practise with skirmish.",
-   "body": "Six new guides are live, covering the questions we get asked most:\n\n- **How to play Orks** — spend less, replace faster, keep the pressure on.\n- **How to play Space Marines** — fewer, expensive units and patient positioning.\n- **How to play Necrons** — build the Power Matrix and let time work for you.\n- **How to play Adeptus Mechanicus** — fight inside your network, not outside it.\n- **Last Stand mode** — what is officially confirmed, what is not, and how to prepare.\n- **Skirmish setup and practice** — one focused job per match, and when you are ready for multiplayer.\n\nWhere official details are not published, we say so rather than guess. All six are linked from the [learning path](learning-path.html) and the [full index](guides.html)."
-  },
-  {
-   "slug": "units-reviews-campaign-tips",
-   "date": "2026-12-12",
-   "tag": "GUIDES",
-   "title": "Unit guides, match reviews and campaign stage tips",
-   "summary": "Twelve new guides: one per faction's units, three common match situations reviewed, and stage-by-stage campaign tips for all five parts of the story.",
-   "body": "Twelve new guides went live today, covering three things players ask about most:\n\n**Unit guides** — what each Ork, Space Marine, Necron and Adeptus Mechanicus unit is actually for, using the relative costs already published on our unit costs page.\n\n**Match reviews** — three common losing situations explained: recovering from an early rush, when time favours your opponent, and the capture-point tug of war. Each is a teaching example, not a real match.\n\n**Campaign stage tips** — guidance for the prologue, the Ork, Mechanicus and Necron campaigns, and the Space Marine finale.\n\nOn the campaign pages we deliberately avoid listing individual mission names: those are not confirmed in the sources we cite, so we give stage-wide guidance instead of inventing a walkthrough. All twelve are linked from the [learning path](learning-path.html) and the [full index](guides.html)."
-  },
-  {
-   "slug": "two-new-counter-guides",
-   "title": "Two new counter guides: Space Marines and Mechanicus",
-   "tag": "NEW GUIDES",
-   "date": "2026-12-12",
-   "summary": "The four-faction counter set is complete. Learn how to beat Space Marines and Adeptus Mechanicus.",
-   "body": "Our counter series now covers all four factions. [How to beat Space Marines](beat-space-marines.html) explains why you should refuse their slow, decisive fight - pressure early, make a small expensive army defend several places, and trade steadily. [How to beat Adeptus Mechanicus](beat-admech.html) is all about position: never fight inside their Noosphere Network, use speed to hit undefended points, and break the connected buildings that make their units strong.\n\nBoth guides are written from verified faction and unit information, with a counter plan for every faction and a short FAQ. Together with [how to beat Necrons](beat-necrons.html) and [how to counter the Ork rush](ork-rush.html), you now have an answer for every matchup."
-  }
- ]
+  "posts": [
+    {
+      "slug": "campaign-tracker-live",
+      "title": "Track your campaign progress",
+      "tag": "SITE NEWS",
+      "date": "2026-12-12",
+      "summary": "A new checklist lets you mark each campaign milestone. Progress saves in your browser automatically.",
+      "body": "Our new [campaign progress tracker](campaign-tracker.html) lets you tick off each stage of the prologue and the four faction campaigns as you play. The percentage ring updates as you go, each campaign shows its own progress, and completing one turns it green.\n\nEverything is saved in your own browser — no account, nothing uploaded. Close the tab and come back later; your progress will be waiting. Clearing browser data resets it, and there is no sync because there is no account.\n\nOfficial task names per branch have not been published, so the tracker uses stage milestones rather than invented mission titles. Follow the [recommended campaign order](campaign.html) if you are not sure where to start."
+    },
+    {
+      "slug": "faction-quiz-live",
+      "title": "Find your faction with our new quiz",
+      "tag": "SITE NEWS",
+      "date": "2026-12-12",
+      "summary": "Five quick questions, a straight answer, and the right guide to read next — no sign-up needed.",
+      "body": "Picking a faction should be about how you like to play, not a tier list written for someone else. Our new [faction quiz](faction-quiz.html) asks five short questions about your style — how you open, how you handle losses, how much system complexity you enjoy — and matches you to Orks, Space Marines, Necrons or Adeptus Mechanicus.\n\nEach result comes with a short explanation, the one habit to watch out for, and three guides to read next. It takes about a minute and needs no account. If you want the longer version first, read the [faction picker](faction-picker.html)."
+    },
+    {
+      "slug": "pick-your-fight-guide",
+      "title": "New guide: picking your fights",
+      "tag": "NEW GUIDE",
+      "date": "2026-12-12",
+      "summary": "When to walk away from a capture point, and how to make the other player attack into you.",
+      "body": "This week's busiest Steam discussion was about Beast Snagga Boyz, but the most useful line in it was a question: why are you fighting them on their point? That question is the starting point for a new strategy guide.\n\nThe guide treats every engagement as a spending decision, gives three questions to ask before you commit, and collects the practical ways players make the other side attack into them — leave the point that is already lost, hit somewhere undefended, keep a covering squad, and save mobility for the counterattack. It also says plainly when you should take the bad fight anyway.\n\nAs always, habits and timing are labelled as community practice, and no balance numbers or unconfirmed units are claimed.\n\nRead it here: [Pick your fights](pick-your-fight.html)"
+    },
+    {
+      "slug": "melee-retreat-guide",
+      "title": "Melee control and retreat, explained",
+      "tag": "NEW GUIDE",
+      "date": "2026-12-12",
+      "summary": "A calm look at the most debated mechanic in the first week: why units delay retreat in melee, and what players are doing about it.",
+      "body": "The Combat Director is the most argued-about topic in the community right now. This guide separates what is confirmed from what is still being debated, and collects the practical workarounds players are actually using — retreat earlier, stagger orders and cover the pull-out.\n\nRead it here: [Melee control and retreat](melee-retreat.html)\n\nIf you have a clip that shows a unit ignoring a retreat order, the pinned support thread in the Steam discussions is the place to report it."
+    },
+    {
+      "slug": "six-new-original-guides",
+      "title": "Six new original guides are live",
+      "tag": "SITE NEWS",
+      "date": "2026-12-12",
+      "summary": "We added six practical guides written from verified information, with no invented numbers or copied tier lists.",
+      "body": "We have published six new guides on this site. They are original writing built on the official store pages, patch notes and published previews already referenced across our guides. No invented statistics, no copied tier lists.\n\n- [The Dawn of War IV glossary](glossary.html) translates the terms you hear in matches into plain English.\n- [Your first hour](first-hour.html) gives you a calm plan for the prologue and your first skirmishes.\n- [Campaign co-op explained](coop.html) answers the question people ask most: whose progress is saved?\n- [Which faction should you play?](faction-picker.html) helps you choose by play style instead of a made-up ranking.\n- [Graphics settings explained](performance-settings.html) separates published facts from personal FPS claims.\n- [How to read a battle](reading-the-battle.html) gives you a ten-second scan you can repeat all match.\n\nEvery page states when it was last checked and includes a short editorial note. If you spot something that needs correcting, leave a comment below — this site gets better when readers tell us what is unclear."
+    },
+    {
+      "slug": "comments-are-open",
+      "title": "Comments are open on every guide",
+      "tag": "SITE NEWS",
+      "date": "2026-12-12",
+      "summary": "You can now leave a comment at the bottom of any guide using a free GitHub account.",
+      "body": "Comments are now enabled on every guide page. They are stored as GitHub Issues through utterances, which means no database, no advertising tracker and no account system for us to maintain.\n\nYou need a free GitHub account to post. Sign in at the bottom of any guide, write your comment, and preview it before sending.\n\nA few ground rules: keep it about the guide, do not post spoilers without warning, and if you think a fact is wrong, say which patch or official source you are using. Corrections are welcome — guesses presented as facts are not."
+    },
+    {
+      "slug": "how-we-keep-this-site-accurate",
+      "title": "How we keep this site accurate",
+      "tag": "EDITORIAL",
+      "date": "2026-12-12",
+      "summary": "What counts as a source here, why we mark community practice, and what we do when a patch changes an old guide.",
+      "body": "This is an independent fan site. We do not have access to the game's internal data, so we do not publish numbers we cannot support.\n\n**What we use as sources:** official store pages, published patch notes, developer posts and previews that were available at launch. When a guide relies on one of those, we say so.\n\n**What we label as community practice:** advice about habits, retreat timing and how to read a battle. These are analysis, not official rules. You will see that label on the newer guides.\n\n**What we avoid:** exact damage or income figures presented as permanent facts, and tier lists that claim to be definitive. Patches change balance; a number that was true in December may be wrong next month.\n\n**When something changes:** the patch tracker records official changes, and affected guides are reviewed. If you find an outdated claim, tell us in the comments with the patch number and we will correct it.\n\nThat is the whole policy. It is deliberately boring, because a guide site is only useful when you can trust it."
+    },
+    {
+      "slug": "learning-path-live",
+      "date": "2026-12-12",
+      "tag": "SITE",
+      "title": "Follow the new step-by-step learning path",
+      "summary": "Brand new to Dawn of War IV? Our six-stage path takes you from your first hour to your first multiplayer match, linking the right guide at the right time.",
+      "body": "We added a **learning path** that puts every guide in the order that actually helps. It has six short stages:\n\n1. First steps\n2. Play the campaign\n3. Choose a faction\n4. Build a solid economy\n5. Learn to read the battle\n6. Play against people and fix problems\n\nStart at [the learning path](learning-path.html) or jump to the stage you are stuck on. Every guide is still written in plain English, with no invented numbers."
+    },
+    {
+      "slug": "four-new-strategy-guides",
+      "date": "2026-12-12",
+      "tag": "GUIDES",
+      "title": "Four new guides: economy, scouting, army control and multiplayer",
+      "summary": "Four original guides are now live, covering the habits that quietly decide most matches rather than flashy tricks.",
+      "body": "Four new original guides went live today:\n\n- **Economy habits that win games** — keep production running, spend before you save, expand where you can hold.\n- **Scouting and the minimap** — what to look for, and what each clue means.\n- **Army control and control groups** — multi-tasking without fast hands.\n- **From campaign to multiplayer** — a calm plan for your first matches against people.\n\nAll four focus on habits and decision-making rather than exact numbers, so they stay useful across patches. They are linked from [the learning path](learning-path.html) and the [full index](guides.html)."
+    },
+    {
+      "slug": "six-faction-and-mode-guides",
+      "date": "2026-12-12",
+      "tag": "GUIDES",
+      "title": "Six new guides: every faction, Last Stand and skirmish practice",
+      "summary": "Deep guides for playing Orks, Space Marines, Necrons and Adeptus Mechanicus, plus an honest Last Stand overview and how to practise with skirmish.",
+      "body": "Six new guides are live, covering the questions we get asked most:\n\n- **How to play Orks** — spend less, replace faster, keep the pressure on.\n- **How to play Space Marines** — fewer, expensive units and patient positioning.\n- **How to play Necrons** — build the Power Matrix and let time work for you.\n- **How to play Adeptus Mechanicus** — fight inside your network, not outside it.\n- **Last Stand mode** — what is officially confirmed, what is not, and how to prepare.\n- **Skirmish setup and practice** — one focused job per match, and when you are ready for multiplayer.\n\nWhere official details are not published, we say so rather than guess. All six are linked from the [learning path](learning-path.html) and the [full index](guides.html)."
+    },
+    {
+      "slug": "units-reviews-campaign-tips",
+      "date": "2026-12-12",
+      "tag": "GUIDES",
+      "title": "Unit guides, match reviews and campaign stage tips",
+      "summary": "Twelve new guides: one per faction's units, three common match situations reviewed, and stage-by-stage campaign tips for all five parts of the story.",
+      "body": "Twelve new guides went live today, covering three things players ask about most:\n\n**Unit guides** — what each Ork, Space Marine, Necron and Adeptus Mechanicus unit is actually for, using the relative costs already published on our unit costs page.\n\n**Match reviews** — three common losing situations explained: recovering from an early rush, when time favours your opponent, and the capture-point tug of war. Each is a teaching example, not a real match.\n\n**Campaign stage tips** — guidance for the prologue, the Ork, Mechanicus and Necron campaigns, and the Space Marine finale.\n\nOn the campaign pages we deliberately avoid listing individual mission names: those are not confirmed in the sources we cite, so we give stage-wide guidance instead of inventing a walkthrough. All twelve are linked from the [learning path](learning-path.html) and the [full index](guides.html)."
+    },
+    {
+      "slug": "two-new-counter-guides",
+      "title": "Two new counter guides: Space Marines and Mechanicus",
+      "tag": "NEW GUIDES",
+      "date": "2026-12-12",
+      "summary": "The four-faction counter set is complete. Learn how to beat Space Marines and Adeptus Mechanicus.",
+      "body": "Our counter series now covers all four factions. [How to beat Space Marines](beat-space-marines.html) explains why you should refuse their slow, decisive fight - pressure early, make a small expensive army defend several places, and trade steadily. [How to beat Adeptus Mechanicus](beat-admech.html) is all about position: never fight inside their Noosphere Network, use speed to hit undefended points, and break the connected buildings that make their units strong.\n\nBoth guides are written from verified faction and unit information, with a counter plan for every faction and a short FAQ. Together with [how to beat Necrons](beat-necrons.html) and [how to counter the Ork rush](ork-rush.html), you now have an answer for every matchup."
+    }
+  ]
 }
