@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 408" width="900" height="408" role="img" aria-label="Ready for your first multiplayer match?">
+<style>
+    .t{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;fill:#14233a}
+    .s{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;fill:#5c6270}
+    .b{fill:#ffffff;stroke:#c7d2e4;stroke-width:2}
+    .n{fill:#1b4d89}
+    .a{stroke:#1b4d89;stroke-width:2;fill:none}
+    .hi{fill:#eef4fc;stroke:#1b4d89;stroke-width:2}
+    .green{fill:#eef8f3;stroke:#1e7a55;stroke-width:2}
+</style>
+  <rect width="900" height="408" fill="#f6f8fc"/>
+  <text x="450.0" y="42.0" text-anchor="middle" class="t" style="font-size:24px" font-weight="700">Ready for your first match?</text>
+  <text x="450.0" y="68.0" text-anchor="middle" class="s" style="font-size:13px">Five checks. Tick them all, then play real people.</text>
+  <rect x="60" y="100" width="780" height="46" rx="10" class="b"/>
+  <rect x="78" y="111" width="24" height="24" rx="6" class="hi"/>
+  <text x="90.0" y="129.0" text-anchor="middle" class="n" style="font-size:16px" font-weight="700">✓</text>
+  <text x="120.0" y="129.0" text-anchor="start" class="t" style="font-size:13px" font-weight="700">You know one faction’s basic units</text>
+  <text x="820.0" y="129.0" text-anchor="end" class="s" style="font-size:11px">From play-*.html guides</text>
+  <rect x="60" y="154" width="780" height="46" rx="10" class="b"/>
+  <rect x="78" y="165" width="24" height="24" rx="6" class="hi"/>
+  <text x="90.0" y="183.0" text-anchor="middle" class="n" style="font-size:16px" font-weight="700">✓</text>
+  <text x="120.0" y="183.0" text-anchor="start" class="t" style="font-size:13px" font-weight="700">You can capture and hold points</text>
+  <text x="820.0" y="183.0" text-anchor="end" class="s" style="font-size:11px">Not just kill units</text>
+  <rect x="60" y="208" width="780" height="46" rx="10" class="b"/>
+  <rect x="78" y="219" width="24" height="24" rx="6" class="hi"/>
+  <text x="90.0" y="237.0" text-anchor="middle" class="n" style="font-size:16px" font-weight="700">✓</text>
+  <text x="120.0" y="237.0" text-anchor="start" class="t" style="font-size:13px" font-weight="700">You keep production running</text>
+  <text x="820.0" y="237.0" text-anchor="end" class="s" style="font-size:11px">Spend before you save</text>
+  <rect x="60" y="262" width="780" height="46" rx="10" class="b"/>
+  <rect x="78" y="273" width="24" height="24" rx="6" class="hi"/>
+  <text x="90.0" y="291.0" text-anchor="middle" class="n" style="font-size:16px" font-weight="700">✓</text>
+  <text x="120.0" y="291.0" text-anchor="start" class="t" style="font-size:13px" font-weight="700">You use at least two control groups</text>
+  <text x="820.0" y="291.0" text-anchor="end" class="s" style="font-size:11px">army-control.html</text>
+  <rect x="60" y="316" width="780" height="46" rx="10" class="b"/>
+  <rect x="78" y="327" width="24" height="24" rx="6" class="hi"/>
+  <text x="90.0" y="345.0" text-anchor="middle" class="n" style="font-size:16px" font-weight="700">✓</text>
+  <text x="120.0" y="345.0" text-anchor="start" class="t" style="font-size:13px" font-weight="700">You accept losing as practice</text>
+  <text x="820.0" y="345.0" text-anchor="end" class="s" style="font-size:11px">Every match teaches something</text>
+  <text x="450.0" y="392.0" text-anchor="middle" class="s" style="font-size:12px">Not ready yet? Use skirmish-setup.html to practise.</text>
+</svg>

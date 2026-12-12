@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 430" width="900" height="430" role="img" aria-label="The economy loop in Dawn of War IV">
+<style>
+    .t{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;fill:#14233a}
+    .s{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;fill:#5c6270}
+    .b{fill:#ffffff;stroke:#c7d2e4;stroke-width:2}
+    .n{fill:#1b4d89}
+    .a{stroke:#1b4d89;stroke-width:2;fill:none}
+    .hi{fill:#eef4fc;stroke:#1b4d89;stroke-width:2}
+    .green{fill:#eef8f3;stroke:#1e7a55;stroke-width:2}
+</style>
+  <rect width="900" height="430" fill="#f6f8fc"/>
+  <text x="450.0" y="42.0" text-anchor="middle" class="t" style="font-size:24px" font-weight="700">The economy loop</text>
+  <text x="450.0" y="68.0" text-anchor="middle" class="s" style="font-size:13px">Capture feeds income. Income feeds units. Units protect capture.</text>
+  <path d="M519.1 142.1 L666.2 184.8 M654.3 186.8 L666.2 184.8 L657.2 176.8" class="a"/>
+  <path d="M689.9 260.8 L671.7 283.2 M674.5 271.5 L671.7 283.2 L682.6 278.1" class="a"/>
+  <path d="M554.3 339.1 L345.7 339.1 M356.5 333.9 L345.7 339.1 L356.5 344.3" class="a"/>
+  <path d="M228.3 283.2 L210.1 260.8 M220.9 265.9 L210.1 260.8 L212.9 272.5" class="a"/>
+  <path d="M233.8 184.8 L380.9 142.1 M371.9 150.1 L380.9 142.1 L369.0 140.1" class="a"/>
+  <rect x="358.0" y="92.0" width="184.0" height="60.0" rx="12" class="hi"/>
+  <text x="450.0" y="120.0" text-anchor="middle" class="t" style="font-size:13px" font-weight="700">Capture points</text>
+  <text x="450.0" y="142.0" text-anchor="middle" class="s" style="font-size:10px">Hold ground to earn income</text>
+  <rect x="643.3" y="174.9" width="184.0" height="60.0" rx="12" class="hi"/>
+  <text x="735.3" y="202.9" text-anchor="middle" class="t" style="font-size:13px" font-weight="700">Requisition</text>
+  <text x="735.3" y="224.9" text-anchor="middle" class="s" style="font-size:10px">Spend on units &amp; buildings</text>
+  <rect x="534.3" y="309.1" width="184.0" height="60.0" rx="12" class="hi"/>
+  <text x="626.3" y="337.1" text-anchor="middle" class="t" style="font-size:13px" font-weight="700">Power</text>
+  <text x="626.3" y="359.1" text-anchor="middle" class="s" style="font-size:10px">Fund tech &amp; stronger units</text>
+  <rect x="181.7" y="309.1" width="184.0" height="60.0" rx="12" class="hi"/>
+  <text x="273.7" y="337.1" text-anchor="middle" class="t" style="font-size:13px" font-weight="700">Produce units</text>
+  <text x="273.7" y="359.1" text-anchor="middle" class="s" style="font-size:10px">Keep the queue running</text>
+  <rect x="72.7" y="174.9" width="184.0" height="60.0" rx="12" class="hi"/>
+  <text x="164.7" y="202.9" text-anchor="middle" class="t" style="font-size:13px" font-weight="700">Hold &amp; expand</text>
+  <text x="164.7" y="224.9" text-anchor="middle" class="s" style="font-size:10px">Defend points, take more</text>
+  <circle cx="450" cy="242" r="52" fill="#ffffff" stroke="#c7d2e4" stroke-width="2"/>
+  <text x="450.0" y="238.0" text-anchor="middle" class="n" style="font-size:18px" font-weight="700">SPEND</text>
+  <text x="450.0" y="260.0" text-anchor="middle" class="s" style="font-size:11px">before you save</text>
+  <text x="450.0" y="414.0" text-anchor="middle" class="s" style="font-size:12px">Rules: production never stops. See economy-habits.html + resources-explained.html</text>
+</svg>

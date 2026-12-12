@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 354" width="900" height="354" role="img" aria-label="A plan for the first hour in Dawn of War IV">
+<style>
+    .t{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;fill:#14233a}
+    .s{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;fill:#5c6270}
+    .b{fill:#ffffff;stroke:#c7d2e4;stroke-width:2}
+    .n{fill:#1b4d89}
+    .a{stroke:#1b4d89;stroke-width:2;fill:none}
+    .hi{fill:#eef4fc;stroke:#1b4d89;stroke-width:2}
+    .green{fill:#eef8f3;stroke:#1e7a55;stroke-width:2}
+</style>
+  <rect width="900" height="354" fill="#f6f8fc"/>
+  <text x="450.0" y="42.0" text-anchor="middle" class="t" style="font-size:24px" font-weight="700">Your first hour, step by step</text>
+  <text x="450.0" y="68.0" text-anchor="middle" class="s" style="font-size:13px">A simple order that teaches the game without overwhelming you.</text>
+  <line x1="70" y1="180" x2="830" y2="180" stroke="#c7d2e4" stroke-width="3"/>
+  <circle cx="115" cy="180" r="10" class="n"/>
+  <text x="115.0" y="150.0" text-anchor="middle" class="t" style="font-size:13px" font-weight="700">0–5 min</text>
+  <rect x="37" y="200" width="156" height="86" rx="10" class="b"/>
+  <text x="115.0" y="226.0" text-anchor="middle" class="t" style="font-size:12px" font-weight="700">Play the prologue</text>
+  <text x="115.0" y="248.0" text-anchor="middle" class="s" style="font-size:11px">Learn how capture works</text>
+  <text x="115.0" y="270.0" text-anchor="middle" class="n" style="font-size:10px">first-hour.html</text>
+  <circle cx="283" cy="180" r="10" class="n"/>
+  <text x="283.0" y="150.0" text-anchor="middle" class="t" style="font-size:13px" font-weight="700">5–15 min</text>
+  <rect x="205" y="200" width="156" height="86" rx="10" class="b"/>
+  <text x="283.0" y="226.0" text-anchor="middle" class="t" style="font-size:12px" font-weight="700">Read the basics</text>
+  <text x="283.0" y="248.0" text-anchor="middle" class="s" style="font-size:11px">Beginner tips + glossary</text>
+  <text x="283.0" y="270.0" text-anchor="middle" class="n" style="font-size:10px">beginner-tips.html</text>
+  <circle cx="451" cy="180" r="10" class="n"/>
+  <text x="451.0" y="150.0" text-anchor="middle" class="t" style="font-size:13px" font-weight="700">15–30 min</text>
+  <rect x="373" y="200" width="156" height="86" rx="10" class="b"/>
+  <text x="451.0" y="226.0" text-anchor="middle" class="t" style="font-size:12px" font-weight="700">First skirmish</text>
+  <text x="451.0" y="248.0" text-anchor="middle" class="s" style="font-size:11px">vs AI, focus on capturing</text>
+  <text x="451.0" y="270.0" text-anchor="middle" class="n" style="font-size:10px">learning-path.html</text>
+  <circle cx="619" cy="180" r="10" class="n"/>
+  <text x="619.0" y="150.0" text-anchor="middle" class="t" style="font-size:13px" font-weight="700">30–45 min</text>
+  <rect x="541" y="200" width="156" height="86" rx="10" class="b"/>
+  <text x="619.0" y="226.0" text-anchor="middle" class="t" style="font-size:12px" font-weight="700">Build an economy</text>
+  <text x="619.0" y="248.0" text-anchor="middle" class="s" style="font-size:11px">Keep production running</text>
+  <text x="619.0" y="270.0" text-anchor="middle" class="n" style="font-size:10px">learning-path.html</text>
+  <circle cx="787" cy="180" r="10" class="n"/>
+  <text x="787.0" y="150.0" text-anchor="middle" class="t" style="font-size:13px" font-weight="700">45–60 min</text>
+  <rect x="709" y="200" width="156" height="86" rx="10" class="b"/>
+  <text x="787.0" y="226.0" text-anchor="middle" class="t" style="font-size:12px" font-weight="700">Review &amp; plan</text>
+  <text x="787.0" y="248.0" text-anchor="middle" class="s" style="font-size:11px">See what went wrong, retry</text>
+  <text x="787.0" y="270.0" text-anchor="middle" class="n" style="font-size:10px">learning-path.html</text>
+  <text x="450.0" y="332.0" text-anchor="middle" class="s" style="font-size:12px">Full plan: first-hour.html</text>
+</svg>

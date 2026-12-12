@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 392" width="900" height="392" role="img" aria-label="Six-stage learning route through the guides">
+<style>
+    .t{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;fill:#14233a}
+    .s{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;fill:#5c6270}
+    .b{fill:#ffffff;stroke:#c7d2e4;stroke-width:2}
+    .n{fill:#1b4d89}
+    .a{stroke:#1b4d89;stroke-width:2;fill:none}
+    .hi{fill:#eef4fc;stroke:#1b4d89;stroke-width:2}
+    .red{fill:#fff3f1;stroke:#c0392b;stroke-width:2}
+    .green{fill:#eef8f3;stroke:#1e7a55;stroke-width:2}
+</style>
+  <rect width="900" height="392" fill="#f6f8fc"/>
+  <text x="450.0" y="42.0" text-anchor="middle" class="t" style="font-size:24px" font-weight="700">Your route through the guides</text>
+  <text x="450.0" y="68.0" text-anchor="middle" class="s" style="font-size:13px">Six stages, in the order that actually helps.</text>
+  <rect x="35" y="100" width="250" height="108" rx="12" class="b"/>
+  <circle cx="65" cy="130" r="15" class="n"/>
+  <text x="65.0" y="135.0" text-anchor="middle" class="t" style="font-size:15px" font-weight="700">1</text>
+  <text x="89.0" y="135.0" text-anchor="start" class="t" style="font-size:15px" font-weight="700">First steps</text>
+  <text x="53.0" y="166.0" text-anchor="start" class="s" style="font-size:12px">Install, settings, first hour</text>
+  <text x="53.0" y="190.0" text-anchor="start" class="n" style="font-size:12px" font-weight="700">Guide &#8594;</text>
+  <rect x="325" y="100" width="250" height="108" rx="12" class="b"/>
+  <circle cx="355" cy="130" r="15" class="n"/>
+  <text x="355.0" y="135.0" text-anchor="middle" class="t" style="font-size:15px" font-weight="700">2</text>
+  <text x="379.0" y="135.0" text-anchor="start" class="t" style="font-size:15px" font-weight="700">Campaign</text>
+  <text x="343.0" y="166.0" text-anchor="start" class="s" style="font-size:12px">Play the story in order</text>
+  <text x="343.0" y="190.0" text-anchor="start" class="n" style="font-size:12px" font-weight="700">Guide &#8594;</text>
+  <rect x="615" y="100" width="250" height="108" rx="12" class="b"/>
+  <circle cx="645" cy="130" r="15" class="n"/>
+  <text x="645.0" y="135.0" text-anchor="middle" class="t" style="font-size:15px" font-weight="700">3</text>
+  <text x="669.0" y="135.0" text-anchor="start" class="t" style="font-size:15px" font-weight="700">Choose a faction</text>
+  <text x="633.0" y="166.0" text-anchor="start" class="s" style="font-size:12px">Find your play style</text>
+  <text x="633.0" y="190.0" text-anchor="start" class="n" style="font-size:12px" font-weight="700">Guide &#8594;</text>
+  <rect x="35" y="245" width="250" height="108" rx="12" class="b"/>
+  <circle cx="65" cy="275" r="15" class="n"/>
+  <text x="65.0" y="280.0" text-anchor="middle" class="t" style="font-size:15px" font-weight="700">4</text>
+  <text x="89.0" y="280.0" text-anchor="start" class="t" style="font-size:15px" font-weight="700">Economy</text>
+  <text x="53.0" y="311.0" text-anchor="start" class="s" style="font-size:12px">Resources, costs, spending</text>
+  <text x="53.0" y="335.0" text-anchor="start" class="n" style="font-size:12px" font-weight="700">Guide &#8594;</text>
+  <rect x="325" y="245" width="250" height="108" rx="12" class="b"/>
+  <circle cx="355" cy="275" r="15" class="n"/>
+  <text x="355.0" y="280.0" text-anchor="middle" class="t" style="font-size:15px" font-weight="700">5</text>
+  <text x="379.0" y="280.0" text-anchor="start" class="t" style="font-size:15px" font-weight="700">Battle skills</text>
+  <text x="343.0" y="311.0" text-anchor="start" class="s" style="font-size:12px">Scouting, control, fights</text>
+  <text x="343.0" y="335.0" text-anchor="start" class="n" style="font-size:12px" font-weight="700">Guide &#8594;</text>
+  <rect x="615" y="245" width="250" height="108" rx="12" class="b"/>
+  <circle cx="645" cy="275" r="15" class="n"/>
+  <text x="645.0" y="280.0" text-anchor="middle" class="t" style="font-size:15px" font-weight="700">6</text>
+  <text x="669.0" y="280.0" text-anchor="start" class="t" style="font-size:15px" font-weight="700">Multiplayer</text>
+  <text x="633.0" y="311.0" text-anchor="start" class="s" style="font-size:12px">Skirmish, then real matches</text>
+  <text x="633.0" y="335.0" text-anchor="start" class="n" style="font-size:12px" font-weight="700">Guide &#8594;</text>
+  <path d="M289.0 154.0 L313.0 154.0 M302.2 159.2 L313.0 154.0 L302.2 148.8" class="a"/>
+  <path d="M579.0 154.0 L603.0 154.0 M592.2 159.2 L603.0 154.0 L592.2 148.8" class="a"/>
+  <path d="M289.0 299.0 L313.0 299.0 M302.2 304.2 L313.0 299.0 L302.2 293.8" class="a"/>
+  <path d="M579.0 299.0 L603.0 299.0 M592.2 304.2 L603.0 299.0 L592.2 293.8" class="a"/>
+  <path d="M740 208 V228 H160 V245" class="a"/>
+  <path d="M160 245 l-6 -9 M160 245 l6 -9" class="a"/>
+  <text x="450.0" y="378.0" text-anchor="middle" class="s" style="font-size:12px">Open any stage directly from learning-path.html</text>
+</svg>

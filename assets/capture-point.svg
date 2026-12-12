@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 352" width="900" height="352" role="img" aria-label="How a capture point changes hands">
+<style>
+    .t{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;fill:#14233a}
+    .s{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;fill:#5c6270}
+    .b{fill:#ffffff;stroke:#c7d2e4;stroke-width:2}
+    .n{fill:#1b4d89}
+    .a{stroke:#1b4d89;stroke-width:2;fill:none}
+    .hi{fill:#eef4fc;stroke:#1b4d89;stroke-width:2}
+    .red{fill:#fff3f1;stroke:#c0392b;stroke-width:2}
+    .green{fill:#eef8f3;stroke:#1e7a55;stroke-width:2}
+</style>
+  <rect width="900" height="352" fill="#f6f8fc"/>
+  <text x="450.0" y="42.0" text-anchor="middle" class="t" style="font-size:24px" font-weight="700">How a capture point changes hands</text>
+  <text x="450.0" y="68.0" text-anchor="middle" class="s" style="font-size:13px">Capturing takes time — and an enemy on the point stops it.</text>
+  <rect x="25.0" y="110.0" width="190.0" height="150.0" rx="12" class="b"/>
+  <text x="120.0" y="138.0" text-anchor="middle" class="t" style="font-size:14px" font-weight="700">NEUTRAL</text>
+  <text x="120.0" y="160.0" text-anchor="middle" class="s" style="font-size:12px">Unclaimed.</text>
+  <text x="120.0" y="178.0" text-anchor="middle" class="s" style="font-size:12px">No income.</text>
+  <text x="120.0" y="196.0" text-anchor="middle" class="s" style="font-size:12px">Just ground.</text>
+  <path d="M221.0 185.0 L233.0 185.0 M222.2 190.2 L233.0 185.0 L222.2 179.8" class="a"/>
+  <rect x="245.0" y="110.0" width="190.0" height="150.0" rx="12" class="hi"/>
+  <text x="340.0" y="138.0" text-anchor="middle" class="t" style="font-size:14px" font-weight="700">CAPTURING</text>
+  <text x="340.0" y="160.0" text-anchor="middle" class="s" style="font-size:12px">Your unit stands on it.</text>
+  <text x="340.0" y="178.0" text-anchor="middle" class="s" style="font-size:12px">A progress bar fills</text>
+  <text x="340.0" y="196.0" text-anchor="middle" class="s" style="font-size:12px">while you hold it.</text>
+  <path d="M441.0 185.0 L453.0 185.0 M442.2 190.2 L453.0 185.0 L442.2 179.8" class="a"/>
+  <rect x="465.0" y="110.0" width="190.0" height="150.0" rx="12" class="red"/>
+  <text x="560.0" y="138.0" text-anchor="middle" class="t" style="font-size:14px" font-weight="700">CONTESTED</text>
+  <text x="560.0" y="160.0" text-anchor="middle" class="s" style="font-size:12px">An enemy steps on.</text>
+  <text x="560.0" y="178.0" text-anchor="middle" class="s" style="font-size:12px">Capture pauses.</text>
+  <text x="560.0" y="196.0" text-anchor="middle" class="s" style="font-size:12px">Drive them off.</text>
+  <path d="M661.0 185.0 L673.0 185.0 M662.2 190.2 L673.0 185.0 L662.2 179.8" class="a"/>
+  <rect x="685.0" y="110.0" width="190.0" height="150.0" rx="12" class="green"/>
+  <text x="780.0" y="138.0" text-anchor="middle" class="t" style="font-size:14px" font-weight="700">HELD</text>
+  <text x="780.0" y="160.0" text-anchor="middle" class="s" style="font-size:12px">It stays yours</text>
+  <text x="780.0" y="178.0" text-anchor="middle" class="s" style="font-size:12px">until they capture</text>
+  <text x="780.0" y="196.0" text-anchor="middle" class="s" style="font-size:12px">it back.</text>
+  <text x="450.0" y="306.0" text-anchor="middle" class="t" style="font-size:14px" font-weight="700">Holding a point is a job, not a one-time click.</text>
+  <text x="450.0" y="332.0" text-anchor="middle" class="s" style="font-size:12px">See resources-explained.html and recovery-tugofwar.html</text>
+</svg>

@@ -70,6 +70,35 @@
     ['faq.html', 'FAQ']
   ];
 
+  // Click any diagram to view it full-size (mobile-friendly lightbox).
+  (function () {
+    var box = null;
+    document.addEventListener('click', function (e) {
+      var img = e.target.closest && e.target.closest('img.diagram');
+      if (!img) {
+        if (box) { box.remove(); box = null; }
+        return;
+      }
+      if (box) return;
+      box = document.createElement('div');
+      box.className = 'lightbox';
+      var big = document.createElement('img');
+      big.src = img.src;
+      big.alt = img.alt;
+      var hint = document.createElement('div');
+      hint.className = 'lightbox-hint';
+      hint.textContent = 'Tap anywhere to close';
+      box.appendChild(big);
+      box.appendChild(hint);
+      box.addEventListener('click', function () { box.remove(); box = null; });
+      document.body.appendChild(box);
+      requestAnimationFrame(function () { box.classList.add('open'); });
+    });
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && box) { box.remove(); box = null; }
+    });
+  })();
+
   var reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   var smooth = reduceMotion ? 'auto' : 'smooth';
   if (!reduceMotion) document.documentElement.classList.add('js-enhanced');
