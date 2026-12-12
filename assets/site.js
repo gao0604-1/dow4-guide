@@ -366,6 +366,13 @@
     // 3. Wrap tables for horizontal scroll on small screens
     document.querySelectorAll('article table').forEach(function (table) {
       if (table.parentElement && table.parentElement.classList.contains('table-scroll')) return;
+      var prev = table.previousElementSibling;
+      if (!prev || !prev.classList || !prev.classList.contains('swipe-hint')) {
+        var hint = document.createElement('div');
+        hint.className = 'swipe-hint';
+        hint.innerHTML = '\u2190 Swipe to see all columns \u2192';
+        table.parentNode.insertBefore(hint, table);
+      }
       var wrap = document.createElement('div');
       wrap.className = 'table-scroll';
       table.parentNode.insertBefore(wrap, table);
