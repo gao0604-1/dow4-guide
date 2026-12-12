@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>What's Going Wrong? — Dawn of War IV</title>
+<meta name="description" content="Diagnose a Dawn of War IV problem and get a plain-language fix. Pick a symptom — rushed early, stalemate, lost the late game, army melting — and see what to do next.">
+<meta name="msvalidate.01" content="EA212ACD9DE020644DD039C845AEDA1E">
+<link rel="canonical" href="https://dow4fieldguide.com/troubleshoot.html">
+<link rel="stylesheet" href="assets/style.css?v=12">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Dawn of War IV Trouble Shooter","description":"A symptom-based tool that points Dawn of War IV players to the right recovery guide and a plain-language first fix.","applicationCategory":"GameApplication","operatingSystem":"Any","url":"https://dow4fieldguide.com/troubleshoot.html"}</script>
+</head>
+<body>
+<header class="header"><div class="wrap">
+<div class="logo">DOW <span>IV</span> Guides<small>Explained without the jargon</small></div>
+<nav class="nav">
+<a href="index.html">Home</a>
+<a href="guides.html">All guides</a>
+<a href="blog.html">Updates</a>
+<a href="campaign.html">Campaign</a>
+<a href="factions.html">Factions</a>
+<a href="matchup-matrix.html">Matchup matrix</a>
+<a href="unit-finder.html">Unit finder</a>
+<a href="army-comp-check.html">Army check</a>
+<a href="troubleshoot.html">Troubleshoot</a>
+<a href="faction-quiz.html">Faction quiz</a>
+<a href="faq.html">FAQ</a>
+</nav>
+</div></header>
+
+<main class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span class="chev">&rsaquo;</span><a href="guides.html">Guides</a><span class="chev">&rsaquo;</span><span>Troubleshoot</span></nav>
+
+<article>
+<div class="tag">INTERACTIVE TOOL</div>
+<h1>What's going wrong in your game?</h1>
+<p class="tool-intro">Most losses come from a handful of repeating situations. Pick the one that sounds like your last match and get the first thing to fix, plus the full guide that explains it.</p>
+
+<figure class="tool-figure"><img src="assets/tool-troubleshoot.svg" alt="Four symptom cards: rushed early, stalemate, lost the late game, and army melting, each linking to a fix."></figure>
+
+<div class="tool-note"><strong>Good to know:</strong> these are the same situations covered in our recovery and reading-the-battle guides. Pick the closest match — most games are a mix of two, and that is fine.</div>
+
+<div class="tool-panel">
+<h2>Pick your symptom</h2>
+<p>Tap the button that best describes what went wrong.</p>
+<div class="tool-tabs" id="symptoms">
+<button type="button" class="tool-tab" data-key="rush">I got rushed early</button>
+<button type="button" class="tool-tab" data-key="stalemate">We are stalemated</button>
+<button type="button" class="tool-tab" data-key="late">I lost the late game</button>
+<button type="button" class="tool-tab" data-key="melt">My army melts in fights</button>
+</div>
+</div>
+
+<div class="tool-result" id="result" aria-live="polite">
+<span class="tool-kicker">No symptom selected</span>
+<h3>Choose a symptom above</h3>
+<p>Each answer gives you one concrete first step and a link to the guide that covers that situation in full.</p>
+</div>
+
+<div class="tool-footnote">
+<p><strong>Why these four?</strong> They mirror our four recovery and battle guides: <a href="recovery-rush.html">recovering from a rush</a>, <a href="recovery-tugofwar.html">breaking a stalemate</a>, <a href="recovery-lategame.html">late-game adjustment</a> and <a href="reading-the-battle.html">reading the battle</a>.</p>
+<p>For a problem caused by a specific opponent, use the <a href="matchup-matrix.html">matchup matrix</a>. For list-building issues, try the <a href="army-comp-check.html">army composition check</a>.</p>
+</div>
+</article>
+</main>
+
+<footer class="footer"><div class="wrap">
+<div>Dawn of War IV Guides · Independent fan resource · Not affiliated with KING Art or Games Workshop.</div>
+<div><a href="about.html">About</a> · <a href="privacy.html">Privacy Policy</a> · <a href="faq.html">FAQ</a> · <a href="guides.html">All guides</a></div>
+</div></footer>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "f8051f443e1441abb2a78e21e8c19d9d"}'></script><!-- End Cloudflare Web Analytics -->
+<script src="assets/site.js?v=12" defer></script>
+<script>
+(function () {
+  "use strict";
+  var DATA = {
+    rush: {
+      label:"Early rush",
+      lead:"You got hit before your army was ready.",
+      steps:["Defend the point closest to your base first — do not try to hold everything.",
+             "Get a defensive unit out before you invest in tech.",
+             "Once you survive the first wave, expand: a rush that fails usually loses on economy."],
+      links:[["recovery-rush.html","Recovering from a rush"],["ork-rush.html","Countering the Ork rush"]]
+    },
+    stalemate: {
+      label:"Stalemate",
+      lead:"Neither side can push, so the middle of the map stays dead.",
+      steps:["Stop fighting the same contested point and look at the edges of the map.",
+             "Cut their income rather than their army — expansion beats a wall of units.",
+             "Force them to move so they cannot sit in one prepared position."],
+      links:[["recovery-tugofwar.html","Breaking a stalemate"],["reading-the-battle.html","Reading the battle"]]
+    },
+    late: {
+      label:"Late game",
+      lead:"You were fine for most of the game, then lost one fight and it was over.",
+      steps:["Check your army composition — one missing job often decides a late fight.",
+             "Keep your high-value units alive; rebuilding them is slower than you think.",
+             "Do not take an even fight late; wait for a position or tech advantage."],
+      links:[["recovery-lategame.html","Late-game adjustment"],["army-comp-check.html","Check your army"]]
+    },
+    melt: {
+      label:"Army melting",
+      lead:"Your units die faster than they deal damage, even in fights that looked even.",
+      steps:["Check positioning — clumped ranged units are a free target.",
+             "Screen your back line so melee cannot reach your damage.",
+             "Make sure you have an answer to what they actually built, not what you expected."],
+      links:[["reading-the-battle.html","Reading the battle"],["army-comp-check.html","Check your army"]]
+    }
+  };
+  var result = document.getElementById("result");
+  document.querySelectorAll("#symptoms .tool-tab").forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      document.querySelectorAll("#symptoms .tool-tab.on").forEach(function (x) { x.classList.remove("on"); });
+      btn.classList.add("on");
+      var d = DATA[btn.getAttribute("data-key")];
+      var html = '<span class="tool-kicker">Diagnosis · ' + d.label + '</span>';
+      html += '<h3>' + d.lead + '</h3><ul>';
+      d.steps.forEach(function (s) { html += '<li>' + s + '</li>'; });
+      html += '</ul><div class="tool-links">';
+      d.links.forEach(function (l) { html += '<a href="' + l[0] + '">' + l[1] + ' &rarr;</a>'; });
+      html += '</div>';
+      result.innerHTML = html;
+      if (window.innerWidth < 700) result.scrollIntoView({ behavior: "smooth", block: "start" });
+    });
+  });
+})();
+</script>
+</body>
+</html>

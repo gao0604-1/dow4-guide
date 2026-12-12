@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Build Order Planner — Dawn of War IV</title>
+<meta name="description" content="Build your own Dawn of War IV opening checklist. Tick each step, add your own timings, save progress in your browser and copy a shareable plan. No invented build times.">
+<meta name="msvalidate.01" content="EA212ACD9DE020644DD039C845AEDA1E">
+<link rel="canonical" href="https://dow4fieldguide.com/build-order-planner.html">
+<link rel="stylesheet" href="assets/style.css?v=12">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Dawn of War IV Build Order Planner","description":"A browser-saved checklist for planning a Dawn of War IV opening, where the player adds their own timings and can copy a shareable plan.","applicationCategory":"GameApplication","operatingSystem":"Any","url":"https://dow4fieldguide.com/build-order-planner.html"}</script>
+</head>
+<body>
+<header class="header"><div class="wrap">
+<div class="logo">DOW <span>IV</span> Guides<small>Explained without the jargon</small></div>
+<nav class="nav">
+<a href="index.html">Home</a>
+<a href="guides.html">All guides</a>
+<a href="blog.html">Updates</a>
+<a href="campaign.html">Campaign</a>
+<a href="factions.html">Factions</a>
+<a href="matchup-matrix.html">Matchup matrix</a>
+<a href="unit-finder.html">Unit finder</a>
+<a href="army-comp-check.html">Army check</a>
+<a href="troubleshoot.html">Troubleshoot</a>
+<a href="faction-quiz.html">Faction quiz</a>
+<a href="faq.html">FAQ</a>
+</nav>
+</div></header>
+
+<main class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span class="chev">&rsaquo;</span><a href="guides.html">Guides</a><span class="chev">&rsaquo;</span><span>Build order planner</span></nav>
+
+<article>
+<div class="tag">INTERACTIVE TOOL · SAVED IN YOUR BROWSER</div>
+<h1>Build order planner</h1>
+<p class="tool-intro">Turn the opening principles into a checklist you can actually follow. Tick steps as you play, write your own timings in the boxes, and copy the whole plan to share. Everything saves in this browser.</p>
+
+<figure class="tool-figure"><img src="assets/tool-build-planner.svg" alt="A four-stage build order planner: scout and claim, set up economy, first defensive unit, then pressure or tech, with tick boxes."></figure>
+
+<div class="tool-note"><strong>No invented seconds.</strong> Exact build times depend on your faction, map and patch, and we do not publish numbers we have not verified. This tool gives you the right <em>order of decisions</em> — you fill in the timings you see in your own games.</div>
+
+<div class="tool-panel">
+<h2>Your opening checklist</h2>
+<p>Tick what you did, and put your own time or note in the right-hand box. It all saves automatically.</p>
+<div id="planList"></div>
+<div class="plan-actions">
+<button type="button" class="btn-ghost" id="copyBtn">Copy my plan</button>
+<button type="button" class="btn-ghost" id="resetBtn">Reset</button>
+<span class="tool-saved" id="saveMsg" aria-live="polite"></span>
+</div>
+</div>
+
+<div class="tool-footnote">
+<p><strong>Where the steps come from.</strong> This order follows our <a href="first-hour.html">first hour guide</a> and <a href="economy-habits.html">economy habits</a>. The four stages are the decisions every opening has to make, whichever faction you pick.</p>
+<p>Want to practise against a specific opponent? Use the <a href="matchup-matrix.html">matchup matrix</a>, or check what your list is missing with the <a href="army-comp-check.html">army composition check</a>.</p>
+</div>
+</article>
+</main>
+
+<footer class="footer"><div class="wrap">
+<div>Dawn of War IV Guides · Independent fan resource · Not affiliated with KING Art or Games Workshop.</div>
+<div><a href="about.html">About</a> · <a href="privacy.html">Privacy Policy</a> · <a href="faq.html">FAQ</a> · <a href="guides.html">All guides</a></div>
+</div></footer>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "f8051f443e1441abb2a78e21e8c19d9d"}'></script><!-- End Cloudflare Web Analytics -->
+<script src="assets/site.js?v=12" defer></script>
+<script>
+(function () {
+  "use strict";
+  var KEY = "dow4-build-plan-v1";
+  var steps = [
+    {id:"s1", title:"Scout and claim the nearest point", desc:"Find the enemy opening and take the resource point closest to your base."},
+    {id:"s2", title:"Set up your economy", desc:"Get your income running before you spend on extras."},
+    {id:"s3", title:"Get a first defensive unit out", desc:"Something that can hold a point while you tech."},
+    {id:"s4", title:"Decide: pressure or tech", desc:"Commit to one. Pressure early, or invest in your next tier."},
+    {id:"s5", title:"Add the answer to their opening", desc:"React to what you scouted — armour, swarm or defences."},
+    {id:"s6", title:"Expand to a second point", desc:"Do not sit on one base. Grow once the opening is stable."}
+  ];
+  var saved = {};
+  try { saved = JSON.parse(localStorage.getItem(KEY) || "{}") || {}; } catch (e) { saved = {}; }
+  var list = document.getElementById("planList");
+
+  steps.forEach(function (s) {
+    var row = document.createElement("div");
+    row.className = "plan-row";
+    var checked = saved[s.id + "_done"] ? " checked" : "";
+    var note = saved[s.id + "_note"] || "";
+    row.innerHTML = '<input type="checkbox" id="' + s.id + '"' + checked + '>' +
+      '<div class="plan-body"><div class="plan-title">' + s.title + '</div>' +
+      '<div class="plan-desc">' + s.desc + '</div></div>' +
+      '<input class="plan-time" type="text" id="' + s.id + '_note" value="' + note.replace(/"/g,"&quot;") + '" placeholder="your time" aria-label="Your timing for ' + s.title + '">';
+    list.appendChild(row);
+  });
+
+  var saveMsg = document.getElementById("saveMsg");
+  function store() {
+    var obj = {};
+    steps.forEach(function (s) {
+      obj[s.id + "_done"] = document.getElementById(s.id).checked;
+      obj[s.id + "_note"] = document.getElementById(s.id + "_note").value;
+    });
+    try { localStorage.setItem(KEY, JSON.stringify(obj)); } catch (e) {}
+  }
+  function flash(msg) {
+    saveMsg.textContent = msg;
+    window.setTimeout(function () { saveMsg.textContent = ""; }, 1600);
+  }
+  list.addEventListener("change", function () { store(); flash(" Saved"); });
+  list.addEventListener("input", function () { store(); });
+
+  document.getElementById("resetBtn").addEventListener("click", function () {
+    if (!window.confirm("Reset your build plan? This cannot be undone.")) return;
+    steps.forEach(function (s) {
+      document.getElementById(s.id).checked = false;
+      document.getElementById(s.id + "_note").value = "";
+    });
+    store(); flash(" Plan cleared");
+  });
+
+  document.getElementById("copyBtn").addEventListener("click", function () {
+    var text = "My Dawn of War IV opening plan\n";
+    steps.forEach(function (s) {
+      var done = document.getElementById(s.id).checked ? "[x]" : "[ ]";
+      var note = document.getElementById(s.id + "_note").value.trim();
+      text += done + " " + s.title + (note ? " (" + note + ")" : "") + "\n";
+    });
+    text += "\nFrom dow4fieldguide.com · build order planner";
+    function fallback() {
+      var ta = document.createElement("textarea");
+      ta.value = text;
+      ta.style.position = "fixed"; ta.style.opacity = "0";
+      document.body.appendChild(ta); ta.select();
+      try { document.execCommand("copy"); flash(" Copied"); } catch (e) { flash(" Copy failed"); }
+      document.body.removeChild(ta);
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(function () { flash(" Copied"); }, fallback);
+    } else { fallback(); }
+  });
+})();
+</script>
+</body>
+</html>

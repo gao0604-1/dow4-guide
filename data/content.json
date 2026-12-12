@@ -661,6 +661,21 @@
         "first-hour.html",
         "Beginners",
         "Your first hour"
+      ],
+      [
+        "matchup-matrix.html",
+        "Tools",
+        "Matchup matrix"
+      ],
+      [
+        "unit-finder.html",
+        "Tools",
+        "Unit finder"
+      ],
+      [
+        "army-comp-check.html",
+        "Tools",
+        "Army composition check"
       ]
     ],
     "campaign-tracker.html": [
@@ -678,6 +693,21 @@
         "coop.html",
         "Campaign",
         "Campaign co-op"
+      ],
+      [
+        "matchup-matrix.html",
+        "Tools",
+        "Matchup matrix"
+      ],
+      [
+        "unit-finder.html",
+        "Tools",
+        "Unit finder"
+      ],
+      [
+        "army-comp-check.html",
+        "Tools",
+        "Army composition check"
       ]
     ],
     "learning-path.html": [
@@ -1123,6 +1153,166 @@
         "factions.html",
         "Guides",
         "All four factions"
+      ]
+    ],
+    "matchup-matrix.html": [
+      [
+        "unit-finder.html",
+        "Tools",
+        "Unit finder"
+      ],
+      [
+        "army-comp-check.html",
+        "Tools",
+        "Army composition check"
+      ],
+      [
+        "troubleshoot.html",
+        "Tools",
+        "What is going wrong?"
+      ],
+      [
+        "build-order-planner.html",
+        "Tools",
+        "Build order planner"
+      ],
+      [
+        "factions.html",
+        "Guides",
+        "All four factions"
+      ],
+      [
+        "unit-costs.html",
+        "Units",
+        "Unit costs & HP"
+      ]
+    ],
+    "unit-finder.html": [
+      [
+        "matchup-matrix.html",
+        "Tools",
+        "Matchup matrix"
+      ],
+      [
+        "army-comp-check.html",
+        "Tools",
+        "Army composition check"
+      ],
+      [
+        "troubleshoot.html",
+        "Tools",
+        "What is going wrong?"
+      ],
+      [
+        "build-order-planner.html",
+        "Tools",
+        "Build order planner"
+      ],
+      [
+        "factions.html",
+        "Guides",
+        "All four factions"
+      ],
+      [
+        "unit-costs.html",
+        "Units",
+        "Unit costs & HP"
+      ]
+    ],
+    "army-comp-check.html": [
+      [
+        "matchup-matrix.html",
+        "Tools",
+        "Matchup matrix"
+      ],
+      [
+        "unit-finder.html",
+        "Tools",
+        "Unit finder"
+      ],
+      [
+        "troubleshoot.html",
+        "Tools",
+        "What is going wrong?"
+      ],
+      [
+        "build-order-planner.html",
+        "Tools",
+        "Build order planner"
+      ],
+      [
+        "factions.html",
+        "Guides",
+        "All four factions"
+      ],
+      [
+        "unit-costs.html",
+        "Units",
+        "Unit costs & HP"
+      ]
+    ],
+    "troubleshoot.html": [
+      [
+        "matchup-matrix.html",
+        "Tools",
+        "Matchup matrix"
+      ],
+      [
+        "unit-finder.html",
+        "Tools",
+        "Unit finder"
+      ],
+      [
+        "army-comp-check.html",
+        "Tools",
+        "Army composition check"
+      ],
+      [
+        "build-order-planner.html",
+        "Tools",
+        "Build order planner"
+      ],
+      [
+        "factions.html",
+        "Guides",
+        "All four factions"
+      ],
+      [
+        "unit-costs.html",
+        "Units",
+        "Unit costs & HP"
+      ]
+    ],
+    "build-order-planner.html": [
+      [
+        "matchup-matrix.html",
+        "Tools",
+        "Matchup matrix"
+      ],
+      [
+        "unit-finder.html",
+        "Tools",
+        "Unit finder"
+      ],
+      [
+        "army-comp-check.html",
+        "Tools",
+        "Army composition check"
+      ],
+      [
+        "troubleshoot.html",
+        "Tools",
+        "What is going wrong?"
+      ],
+      [
+        "factions.html",
+        "Guides",
+        "All four factions"
+      ],
+      [
+        "unit-costs.html",
+        "Units",
+        "Unit costs & HP"
       ]
     ]
   }

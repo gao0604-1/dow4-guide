@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 405" width="900" height="405" role="img" aria-label="Matchup matrix tool">
+<style>
+  .t{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;fill:#f0f2f7}
+  .g{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;fill:#9aa5bd}
+  .gold{fill:#e8bf49}
+  .card{fill:#1e2636;stroke:#3a465e;stroke-width:2}
+  .hi{fill:#2a2416;stroke:#e8bf49;stroke-width:2}
+  .line{stroke:#3a465e;stroke-width:2}
+</style>
+  <rect width="900" height="405" fill="#141821"/>
+  <text x="450" y="30" text-anchor="middle" class="gold" style="font-size:11px" font-weight="700">DOW IV FIELD GUIDE</text>
+  <text x="450" y="62" text-anchor="middle" class="t" style="font-size:25px" font-weight="700">Matchup matrix</text>
+  <text x="450" y="86" text-anchor="middle" class="g" style="font-size:13px">Pick two factions. Get the plan, not a made-up win rate.</text>
+  <line x1="40" y1="100" x2="860" y2="100" class="line"/>
+  <text x="225" y="108" text-anchor="middle" class="gold" style="font-size:11px" font-weight="700">ORKS</text>
+  <text x="375" y="108" text-anchor="middle" class="gold" style="font-size:11px" font-weight="700">MARINES</text>
+  <text x="525" y="108" text-anchor="middle" class="gold" style="font-size:11px" font-weight="700">NECRONS</text>
+  <text x="675" y="108" text-anchor="middle" class="gold" style="font-size:11px" font-weight="700">MECHANICUS</text>
+  <text x="140" y="148" text-anchor="end" class="gold" style="font-size:11px" font-weight="700">ORKS</text>
+  <rect x="153" y="116" width="144" height="50" rx="7" class="hi"/>
+  <text x="225" y="145" text-anchor="middle" class="gold" style="font-size:11px" font-weight="700">—</text>
+  <rect x="303" y="116" width="144" height="50" rx="7" class="card"/>
+  <text x="375" y="145" text-anchor="middle" class="t" style="font-size:11px" font-weight="700">STYLE</text>
+  <rect x="453" y="116" width="144" height="50" rx="7" class="card"/>
+  <text x="525" y="145" text-anchor="middle" class="t" style="font-size:11px" font-weight="700">TEMPO</text>
+  <rect x="603" y="116" width="144" height="50" rx="7" class="card"/>
+  <text x="675" y="145" text-anchor="middle" class="t" style="font-size:11px" font-weight="700">STYLE</text>
+  <text x="140" y="204" text-anchor="end" class="gold" style="font-size:11px" font-weight="700">MARINES</text>
+  <rect x="153" y="172" width="144" height="50" rx="7" class="card"/>
+  <text x="225" y="201" text-anchor="middle" class="t" style="font-size:11px" font-weight="700">STYLE</text>
+  <rect x="303" y="172" width="144" height="50" rx="7" class="hi"/>
+  <text x="375" y="201" text-anchor="middle" class="gold" style="font-size:11px" font-weight="700">—</text>
+  <rect x="453" y="172" width="144" height="50" rx="7" class="card"/>
+  <text x="525" y="201" text-anchor="middle" class="t" style="font-size:11px" font-weight="700">STYLE</text>
+  <rect x="603" y="172" width="144" height="50" rx="7" class="card"/>
+  <text x="675" y="201" text-anchor="middle" class="t" style="font-size:11px" font-weight="700">TEMPO</text>
+  <text x="140" y="260" text-anchor="end" class="gold" style="font-size:11px" font-weight="700">NECRONS</text>
+  <rect x="153" y="228" width="144" height="50" rx="7" class="card"/>
+  <text x="225" y="257" text-anchor="middle" class="t" style="font-size:11px" font-weight="700">TEMPO</text>
+  <rect x="303" y="228" width="144" height="50" rx="7" class="card"/>
+  <text x="375" y="257" text-anchor="middle" class="t" style="font-size:11px" font-weight="700">STYLE</text>
+  <rect x="453" y="228" width="144" height="50" rx="7" class="hi"/>
+  <text x="525" y="257" text-anchor="middle" class="gold" style="font-size:11px" font-weight="700">—</text>
+  <rect x="603" y="228" width="144" height="50" rx="7" class="card"/>
+  <text x="675" y="257" text-anchor="middle" class="t" style="font-size:11px" font-weight="700">STYLE</text>
+  <text x="140" y="316" text-anchor="end" class="gold" style="font-size:11px" font-weight="700">MECHANICUS</text>
+  <rect x="153" y="284" width="144" height="50" rx="7" class="card"/>
+  <text x="225" y="313" text-anchor="middle" class="t" style="font-size:11px" font-weight="700">STYLE</text>
+  <rect x="303" y="284" width="144" height="50" rx="7" class="card"/>
+  <text x="375" y="313" text-anchor="middle" class="t" style="font-size:11px" font-weight="700">TEMPO</text>
+  <rect x="453" y="284" width="144" height="50" rx="7" class="card"/>
+  <text x="525" y="313" text-anchor="middle" class="t" style="font-size:11px" font-weight="700">STYLE</text>
+  <rect x="603" y="284" width="144" height="50" rx="7" class="hi"/>
+  <text x="675" y="313" text-anchor="middle" class="gold" style="font-size:11px" font-weight="700">—</text>
+  <text x="450" y="362" text-anchor="middle" class="g" style="font-size:12px">Each cell explains who wants the fight slow or fast — and which guide to read.</text>
+  <text x="450" y="383" text-anchor="middle" class="gold" style="font-size:11px">Open tool: matchup-matrix.html</text>
+</svg>

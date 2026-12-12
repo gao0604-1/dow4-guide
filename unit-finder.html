@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Unit Finder — Dawn of War IV</title>
+<meta name="description" content="Filter Dawn of War IV units by faction and role. See each unit's cost feel, job and whether it is worth building — with links to the full faction guides.">
+<meta name="msvalidate.01" content="EA212ACD9DE020644DD039C845AEDA1E">
+<link rel="canonical" href="https://dow4fieldguide.com/unit-finder.html">
+<link rel="stylesheet" href="assets/style.css?v=12">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Dawn of War IV Unit Finder","description":"A filterable reference of Dawn of War IV units by faction and role, showing cost feel, job and verdict with links to full guides.","applicationCategory":"GameApplication","operatingSystem":"Any","url":"https://dow4fieldguide.com/unit-finder.html"}</script>
+</head>
+<body>
+<header class="header"><div class="wrap">
+<div class="logo">DOW <span>IV</span> Guides<small>Explained without the jargon</small></div>
+<nav class="nav">
+<a href="index.html">Home</a>
+<a href="guides.html">All guides</a>
+<a href="blog.html">Updates</a>
+<a href="campaign.html">Campaign</a>
+<a href="factions.html">Factions</a>
+<a href="matchup-matrix.html">Matchup matrix</a>
+<a href="unit-finder.html">Unit finder</a>
+<a href="army-comp-check.html">Army check</a>
+<a href="troubleshoot.html">Troubleshoot</a>
+<a href="faction-quiz.html">Faction quiz</a>
+<a href="faq.html">FAQ</a>
+</nav>
+</div></header>
+
+<main class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span class="chev">&rsaquo;</span><a href="guides.html">Guides</a><span class="chev">&rsaquo;</span><span>Unit finder</span></nav>
+
+<article>
+<div class="tag">INTERACTIVE TOOL</div>
+<h1>Dawn of War IV unit finder</h1>
+<p class="tool-intro">Filter units by faction and role to see what each one is for, roughly what it costs, and when it is actually worth building. Tap a unit's faction card at the bottom for the full breakdown.</p>
+
+<figure class="tool-figure"><img src="assets/tool-unit-finder.svg" alt="A unit finder concept showing filter chips for faction, role, cost feel and verdict across four Dawn of War IV factions."></figure>
+
+<div class="tool-note"><strong>About the numbers:</strong> official unit statistics are not published, so this tool uses the same plain-language cost bands (low / medium / high) as our <a href="unit-costs.html">unit cost guide</a>. No exact values are invented. For the deep dives, open the faction page linked on each unit.</div>
+
+<div class="tool-panel">
+<h2>Filter units</h2>
+<p>Choose a faction and a role. Leave either on "All" to see everything.</p>
+<div class="tool-filters">
+<div class="tool-field"><label class="tool-label" for="fFilter">Faction</label>
+<select id="fFilter"><option value="all">All factions</option><option value="orks">Orks</option><option value="marines">Space Marines</option><option value="necrons">Necrons</option><option value="admech">Adeptus Mechanicus</option></select></div>
+<div class="tool-field"><label class="tool-label" for="rFilter">Role</label>
+<select id="rFilter"><option value="all">All roles</option><option value="line">Line infantry</option><option value="melee">Melee</option><option value="ranged">Ranged</option><option value="heavy">Heavy weapons</option><option value="armour">Armour / structure</option></select></div>
+<div class="tool-field"><label class="tool-label" for="vFilter">Verdict</label>
+<select id="vFilter"><option value="all">Any verdict</option><option value="backbone">Backbone</option><option value="situational">Situational</option><option value="late">Late game</option></select></div>
+</div>
+<p class="tool-count" id="count" aria-live="polite"></p>
+<div class="tool-cards" id="cards"></div>
+</div>
+
+<div class="tool-footnote">
+<p><strong>Where this comes from.</strong> Every line here is drawn from our own <a href="unit-costs.html">unit cost guide</a> and the four faction pages. It is a quick reference, not a substitute for the full explanations linked under each unit.</p>
+<p>Looking for the bigger picture? Compare factions in the <a href="matchup-matrix.html">matchup matrix</a>, or check your army's balance with the <a href="army-comp-check.html">army composition check</a>.</p>
+</div>
+</article>
+</main>
+
+<footer class="footer"><div class="wrap">
+<div>Dawn of War IV Guides · Independent fan resource · Not affiliated with KING Art or Games Workshop.</div>
+<div><a href="about.html">About</a> · <a href="privacy.html">Privacy Policy</a> · <a href="faq.html">FAQ</a> · <a href="guides.html">All guides</a></div>
+</div></footer>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "f8051f443e1441abb2a78e21e8c19d9d"}'></script><!-- End Cloudflare Web Analytics -->
+<script src="assets/site.js?v=12" defer></script>
+<script>
+(function () {
+  "use strict";
+  // Data transcribed from unit-costs.html (verified, qualitative) + faction pages.
+  var UNITS = [
+    {n:"Slugga Boyz",f:"orks",role:"line",cost:"Lowest infantry cost",power:"None",job:"Line infantry, can build",v:"backbone",link:"units-orks.html"},
+    {n:"Shoota Boyz",f:"orks",role:"ranged",cost:"Low",power:"Low",job:"Ranged pressure",v:"situational",note:"Use when the opponent turtles",link:"units-orks.html"},
+    {n:"Nobz",f:"orks",role:"melee",cost:"High",power:"High",job:"Elite melee",v:"late",note:"Do not rush them",link:"units-orks.html"},
+    {n:"Tactical Squad",f:"marines",role:"line",cost:"High for line infantry",power:"Low",job:"Core infantry",v:"backbone",note:"Losing one hurts",link:"units-space-marines.html"},
+    {n:"Assault Squad",f:"marines",role:"melee",cost:"High",power:"Medium",job:"Melee, disruption",v:"situational",note:"Strong into ranged-heavy armies",link:"units-space-marines.html"},
+    {n:"Devastator Squad",f:"marines",role:"heavy",cost:"High",power:"High",job:"Heavy ranged",v:"backbone",note:"Good vs vehicles and massed infantry",link:"units-space-marines.html"},
+    {n:"Necron Warriors",f:"necrons",role:"line",cost:"Medium",power:"Low",job:"Core infantry",v:"backbone",note:"Durability is the point",link:"units-necrons.html"},
+    {n:"Immortals",f:"necrons",role:"heavy",cost:"Medium-high",power:"Medium",job:"Heavy infantry",v:"backbone",note:"Most Necron games are built around them",link:"units-necrons.html"},
+    {n:"Tomb Pylon",f:"necrons",role:"armour",cost:"High",power:"High",job:"Defensive structure",v:"situational",note:"Strong on defence, wasted on offence",link:"units-necrons.html"},
+    {n:"Skitarii Rangers",f:"admech",role:"line",cost:"Medium",power:"Low",job:"Line infantry",v:"backbone",note:"Strong inside the network, ordinary outside it",link:"units-admech.html"},
+    {n:"Kataphron",f:"admech",role:"heavy",cost:"High",power:"Medium-high",job:"Heavy weapons platform",v:"backbone",note:"The payoff for a strong economy",link:"units-admech.html"},
+    {n:"Onager Dunecrawler",f:"admech",role:"armour",cost:"Very high",power:"High",job:"Armour",v:"late",note:"Only if you already hold the map",link:"units-admech.html"}
+  ];
+  var factionName = {orks:"Orks",marines:"Space Marines",necrons:"Necrons",admech:"Mechanicus"};
+  var roleClass = {line:"tb-line",melee:"tb-melee",ranged:"tb-ranged",heavy:"tb-heavy",armour:"tb-armour"};
+  var roleName = {line:"Line infantry",melee:"Melee",ranged:"Ranged",heavy:"Heavy weapons",armour:"Armour / structure"};
+  var verdictClass = {backbone:"tb-backbone",situational:"tb-situational",late:"tb-late"};
+
+  var fF = document.getElementById("fFilter"), rF = document.getElementById("rFilter"), vF = document.getElementById("vFilter");
+  var cards = document.getElementById("cards"), count = document.getElementById("count");
+
+  function render() {
+    var f = fF.value, r = rF.value, v = vF.value;
+    var list = UNITS.filter(function (u) {
+      return (f === "all" || u.f === f) && (r === "all" || u.role === r) && (v === "all" || u.v === v);
+    });
+    count.textContent = list.length + (list.length === 1 ? " unit found" : " units found");
+    if (!list.length) { cards.innerHTML = '<p class="tool-empty">No units match that combination. Try widening a filter.</p>'; return; }
+    var html = "";
+    list.forEach(function (u) {
+      html += '<div class="tool-card">';
+      html += '<h4>' + u.n + '</h4>';
+      html += '<div class="tc-meta">' + factionName[u.f] + '</div>';
+      html += '<div><span class="tool-badge ' + roleClass[u.role] + '">' + roleName[u.role] + '</span>';
+      html += '<span class="tool-badge ' + verdictClass[u.v] + '">' + u.v + '</span></div>';
+      html += '<p style="font-size:13px;color:var(--ink2);margin:8px 0 4px">' + u.job + '</p>';
+      html += '<p style="font-size:12px;color:var(--ink3)">Cost: ' + u.cost + ' · Power: ' + u.power + '</p>';
+      if (u.note) html += '<p style="font-size:12px;color:var(--ink3);margin-top:4px">' + u.note + '</p>';
+      html += '<p style="margin-top:10px"><a href="' + u.link + '">Full ' + factionName[u.f] + ' guide &rarr;</a></p>';
+      html += '</div>';
+    });
+    cards.innerHTML = html;
+  }
+  [fF, rF, vF].forEach(function (el) { el.addEventListener("change", render); });
+  render();
+})();
+</script>
+</body>
+</html>

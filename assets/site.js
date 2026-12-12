@@ -25,6 +25,7 @@
   // battle skills, then multiplayer and support.
   var ARTICLE_ORDER = [
     ['first-hour.html', 'Your first hour'],
+    ['about.html', 'About this site'],
     ['glossary.html', 'The glossary'],
     ['beginner-tips.html', '20 beginner tips'],
     ['campaign.html', 'Campaign order'],
@@ -36,6 +37,11 @@
     ['campaign-tracker.html', 'Progress tracker'],
     ['coop.html', 'Campaign co-op'],
     ['faction-quiz.html', 'Faction quiz'],
+    ['matchup-matrix.html', 'Matchup matrix'],
+    ['unit-finder.html', 'Unit finder'],
+    ['army-comp-check.html', 'Army composition check'],
+    ['troubleshoot.html', 'Troubleshoot'],
+    ['build-order-planner.html', 'Build order planner'],
     ['faction-picker.html', 'Which faction to pick'],
     ['factions.html', 'All four factions'],
     ['play-orks.html', 'How to play Orks'],
@@ -659,6 +665,24 @@
     });
   }
 
+  // ---------- cookie notice ----------
+  function initCookieNotice() {
+    var KEY = 'dow4-cookie-notice-v1';
+    var choice;
+    try { choice = localStorage.getItem(KEY); } catch (e) { choice = null; }
+    if (choice) return;
+    var bar = document.createElement('div');
+    bar.className = 'cookie-bar';
+    bar.setAttribute('role', 'region');
+    bar.setAttribute('aria-label', 'Cookie notice');
+    bar.innerHTML = '<div class="cookie-inner"><p>We use privacy-friendly, cookieless analytics to understand which guides help most. No advertising or tracking cookies. <a href="privacy.html">Privacy policy</a></p><div class="cookie-actions"><button type="button" class="cookie-btn cookie-ok">Got it</button></div></div>';
+    document.body.appendChild(bar);
+    bar.querySelector('.cookie-ok').addEventListener('click', function () {
+      try { localStorage.setItem(KEY, 'accepted'); } catch (e) {}
+      bar.remove();
+    });
+  }
+
   // ---------- boot ----------
   var started = false;
   function start(data) {
@@ -666,6 +690,7 @@
     started = true;
     init(data || null);
     try { initSearch(); } catch (e) {}
+    try { initCookieNotice(); } catch (e) {}
   }
 
   if (window.fetch) {

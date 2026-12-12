@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Matchup Matrix — Dawn of War IV</title>
+<meta name="description" content="An interactive Dawn of War IV matchup matrix. Pick two factions and see who wants a fast or slow fight, with the exact guide to read. No invented win rates.">
+<meta name="msvalidate.01" content="EA212ACD9DE020644DD039C845AEDA1E">
+<link rel="canonical" href="https://dow4fieldguide.com/matchup-matrix.html">
+<link rel="stylesheet" href="assets/style.css?v=12">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Dawn of War IV Matchup Matrix","description":"An interactive tool that explains each faction matchup based on tempo and positioning, with links to the relevant counter guides.","applicationCategory":"GameApplication","operatingSystem":"Any","url":"https://dow4fieldguide.com/matchup-matrix.html"}</script>
+</head>
+<body>
+<header class="header"><div class="wrap">
+<div class="logo">DOW <span>IV</span> Guides<small>Explained without the jargon</small></div>
+<nav class="nav">
+<a href="index.html">Home</a>
+<a href="guides.html">All guides</a>
+<a href="blog.html">Updates</a>
+<a href="campaign.html">Campaign</a>
+<a href="factions.html">Factions</a>
+<a href="matchup-matrix.html">Matchup matrix</a>
+<a href="unit-finder.html">Unit finder</a>
+<a href="army-comp-check.html">Army check</a>
+<a href="troubleshoot.html">Troubleshoot</a>
+<a href="faction-quiz.html">Faction quiz</a>
+<a href="faq.html">FAQ</a>
+</nav>
+</div></header>
+
+<main class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span class="chev">&rsaquo;</span><a href="guides.html">Guides</a><span class="chev">&rsaquo;</span><span>Matchup matrix</span></nav>
+
+<article>
+<div class="tag">INTERACTIVE TOOL</div>
+<h1>Dawn of War IV matchup matrix</h1>
+<p class="tool-intro">Pick the faction you play and the one you face. The tool shows who wants the fight fast or slow, the one thing that decides the matchup, and the guide to read next.</p>
+
+<figure class="tool-figure"><img src="assets/tool-matchup-matrix.svg" alt="A four by four matchup grid with Orks, Space Marines, Necrons and Adeptus Mechanicus; each cell shows whether the matchup is about tempo or style."></figure>
+
+<div class="tool-note"><strong>Good to know:</strong> there is no official counter chart and no published win rates. This matrix is built from the same verified faction logic used in our faction guide: the faction that gets to fight on its own terms wins. Treat it as a way to think about a matchup, not a scoreboard.</div>
+
+<div class="tool-panel">
+<h2>Pick your matchup</h2>
+<p>Tap any square. The row is your faction, the column is your opponent.</p>
+<div class="swipe-hint">&#8592; Swipe to see all columns &#8594;</div>
+<div class="matrix-wrap">
+<table class="matrix-grid" id="matrix">
+<thead><tr><th class="rowhead">You \ vs</th><th>Orks</th><th>Space Marines</th><th>Necrons</th><th>Mechanicus</th></tr></thead>
+<tbody></tbody>
+</table>
+</div>
+</div>
+
+<div class="tool-result" id="result" aria-live="polite">
+<span class="tool-kicker">Select a matchup above</span>
+<h3>How to read this matrix</h3>
+<p>Each pairing comes down to one question: who gets to impose their tempo and their ground? Click a square for the short answer and links to the full guide.</p>
+</div>
+
+<div class="tool-footnote">
+<p><strong>Why no win percentages?</strong> Dawn of War IV was released in December 2026 and no balance data is published. Any fixed number would be invented. We report the mechanics we can verify and the decisions that follow from them.</p>
+<p>New to the game? Start with the <a href="factions.html">four faction guide</a>, or take the <a href="faction-quiz.html">faction quiz</a> to find a play style that suits you.</p>
+</div>
+</article>
+</main>
+
+<footer class="footer"><div class="wrap">
+<div>Dawn of War IV Guides · Independent fan resource · Not affiliated with KING Art or Games Workshop.</div>
+<div><a href="about.html">About</a> · <a href="privacy.html">Privacy Policy</a> · <a href="faq.html">FAQ</a> · <a href="guides.html">All guides</a></div>
+</div></footer>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "f8051f443e1441abb2a78e21e8c19d9d"}'></script><!-- End Cloudflare Web Analytics -->
+<script src="assets/site.js?v=12" defer></script>
+<script>
+(function () {
+  "use strict";
+  var F = ["orks","marines","necrons","admech"];
+  var names = {orks:"Orks",marines:"Space Marines",necrons:"Necrons",admech:"Adeptus Mechanicus"};
+  // Every entry is derived from factions.html "Who beats who" + the four counter guides.
+  // No invented numbers. Duplicate pairs share the same underlying logic.
+  var DATA = {
+    "orks|marines": {
+      theme:"Tempo", lead:"Space Marines want fewer, cleaner fights. Orks want a constant stream of small ones.",
+      tip:"Whoever forces their own rhythm wins. As Orks, keep pressure and refuse the one big battle; as Marines, slow the game down and make every exchange count.",
+      links:[["ork-rush.html","Countering the Ork rush"],["beat-space-marines.html","Beating Space Marines"]]
+    },
+    "orks|necrons": {
+      theme:"Race against the network", lead:"Orks must win before the Necron network spreads. Every minute after that favours the Necron player.",
+      tip:"As Orks, hit early and keep hitting. As Necrons, survive the opening, expand the network and let time do the work.",
+      links:[["beat-necrons.html","Beating Necrons"],["ork-rush.html","The Ork opening"]]
+    },
+    "orks|admech": {
+      theme:"Position", lead:"Mechanicus is strongest where its buildings and network already are. Orks are strongest when they are moving.",
+      tip:"As Orks, avoid a settled fight on their ground and keep them reacting. As Mechanicus, make them attack prepared defences.",
+      links:[["beat-admech.html","Beating the Mechanicus"],["play-admech.html","Playing Mechanicus"]]
+    },
+    "marines|orks": {
+      theme:"Tempo", lead:"Space Marines want fewer, cleaner fights. Orks want a constant stream of small ones.",
+      tip:"As Marines, screen your ranged squads from melee and do not chase into the open. Trading steadily beats one all-in push.",
+      links:[["beat-space-marines.html","Beating Space Marines"],["ork-rush.html","Countering the Ork rush"]]
+    },
+    "marines|necrons": {
+      theme:"Attrition", lead:"A grinding match. Time passing helps the Necron player and hurts the Space Marine player.",
+      tip:"As Marines, avoid a long war of attrition and use your precision squads to win decisive local fights. As Necrons, stay patient and let the board fill.",
+      links:[["beat-necrons.html","Beating Necrons"],["beat-space-marines.html","Beating Space Marines"]]
+    },
+    "marines|admech": {
+      theme:"Position", lead:"Both factions like controlled, deliberate fights. The ground decides it more than the unit list.",
+      tip:"As Marines, refuse to attack into prepared defences and use mobility to pick the engagement. As Mechanicus, force them onto your network.",
+      links:[["beat-admech.html","Beating the Mechanicus"],["beat-space-marines.html","Beating Space Marines"]]
+    },
+    "necrons|orks": {
+      theme:"Race against the network", lead:"Necrons want time; Orks want to deny it. The opening decides which one you get.",
+      tip:"As Necrons, protect your expansion and bring the network online. As Orks, keep pressure constant and never let them settle.",
+      links:[["beat-necrons.html","Beating Necrons"],["ork-rush.html","The Ork opening"]]
+    },
+    "necrons|marines": {
+      theme:"Attrition", lead:"A grinding match where the Necron player benefits from time passing and the Marine player does not.",
+      tip:"As Necrons, extend the game and rebuild losses. As Marines, strike hard in one place and avoid a slow, even trade.",
+      links:[["beat-space-marines.html","Beating Space Marines"],["beat-necrons.html","Beating Necrons"]]
+    },
+    "necrons|admech": {
+      theme:"Two slow armies", lead:"Both factions reward patience and position. The winner is usually the one who expands more safely.",
+      tip:"As Necrons, use durability to hold ground and outlast. As Mechanicus, keep the fight on the network and break their expansion.",
+      links:[["beat-admech.html","Beating the Mechanicus"],["beat-necrons.html","Beating Necrons"]]
+    },
+    "admech|orks": {
+      theme:"Position", lead:"Mechanicus is ordinary when dragged off its network, and dangerous when the enemy attacks into it.",
+      tip:"As Mechanicus, slow the Ork rush with defences and reach your tech. As Orks, attack the undefended edges and never feed units into turrets.",
+      links:[["ork-rush.html","Countering the Ork rush"],["play-admech.html","Playing Mechanicus"]]
+    },
+    "admech|marines": {
+      theme:"Position", lead:"Determined almost entirely by where the fight happens. Force them off the network and they become ordinary.",
+      tip:"As Mechanicus, make the Marines attack prepared ground. As Marines, spread out, avoid the network and hit the points it cannot cover.",
+      links:[["beat-admech.html","Beating the Mechanicus"],["beat-space-marines.html","Beating Space Marines"]]
+    },
+    "admech|necrons": {
+      theme:"Two slow armies", lead:"Both factions reward patience. Board control and safe expansion matter more than a single battle.",
+      tip:"As Mechanicus, keep the fight on your network and deny their build-up. As Necrons, outlast the defences and let durability win the ground.",
+      links:[["beat-necrons.html","Beating Necrons"],["play-admech.html","Playing Mechanicus"]]
+    }
+  };
+
+  var tbody = document.querySelector("#matrix tbody");
+  F.forEach(function (me) {
+    var tr = document.createElement("tr");
+    var th = document.createElement("th");
+    th.className = "rowhead";
+    th.textContent = names[me];
+    tr.appendChild(th);
+    F.forEach(function (opp) {
+      var td = document.createElement("td");
+      if (me === opp) {
+        var b = document.createElement("span");
+        b.className = "matrix-cell self";
+        b.textContent = "—";
+        td.appendChild(b);
+      } else {
+        var key = me + "|" + opp;
+        var b = document.createElement("button");
+        b.type = "button";
+        b.className = "matrix-cell";
+        b.textContent = DATA[key] ? DATA[key].theme : "Open";
+        b.setAttribute("data-key", key);
+        b.setAttribute("aria-label", names[me] + " versus " + names[opp]);
+        td.appendChild(b);
+      }
+      tr.appendChild(td);
+    });
+    tbody.appendChild(tr);
+  });
+
+  var result = document.getElementById("result");
+  document.querySelectorAll(".matrix-cell[data-key]").forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      document.querySelectorAll(".matrix-cell.on").forEach(function (x) { x.classList.remove("on"); });
+      btn.classList.add("on");
+      var key = btn.getAttribute("data-key");
+      var d = DATA[key];
+      if (!d) return;
+      var parts = key.split("|");
+      var html = '<span class="tool-kicker">' + names[parts[0]] + ' vs ' + names[parts[1]] + ' · ' + d.theme + '</span>';
+      html += '<h3>' + d.lead + '</h3>';
+      html += '<p>' + d.tip + '</p>';
+      html += '<div class="tool-links">';
+      d.links.forEach(function (l) { html += '<a href="' + l[0] + '">' + l[1] + ' &rarr;</a>'; });
+      html += '</div>';
+      result.innerHTML = html;
+      if (window.innerWidth < 700) result.scrollIntoView({ behavior: "smooth", block: "start" });
+    });
+  });
+})();
+</script>
+</body>
+</html>
