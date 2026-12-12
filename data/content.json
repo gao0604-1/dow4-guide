@@ -240,6 +240,26 @@
         "beginner-tips.html",
         "Beginners",
         "20 beginner tips"
+      ],
+      [
+        "play-orks.html",
+        "Faction",
+        "Play Orks"
+      ],
+      [
+        "play-space-marines.html",
+        "Faction",
+        "Play Space Marines"
+      ],
+      [
+        "play-necrons.html",
+        "Faction",
+        "Play Necrons"
+      ],
+      [
+        "play-admech.html",
+        "Faction",
+        "Play AdMech"
       ]
     ],
     "resources-explained.html": [
@@ -693,6 +713,108 @@
         "economy-habits.html",
         "Economy",
         "Economy habits"
+      ]
+    ],
+    "play-orks.html": [
+      [
+        "faction-quiz.html",
+        "Interactive",
+        "Faction quiz"
+      ],
+      [
+        "ork-rush.html",
+        "Counters",
+        "Counter the Ork rush"
+      ],
+      [
+        "play-space-marines.html",
+        "Faction",
+        "Play Space Marines"
+      ]
+    ],
+    "play-space-marines.html": [
+      [
+        "unit-costs.html",
+        "Data",
+        "Unit costs & HP"
+      ],
+      [
+        "play-orks.html",
+        "Faction",
+        "Play Orks"
+      ],
+      [
+        "beat-necrons.html",
+        "Counters",
+        "Beat Necrons"
+      ]
+    ],
+    "play-necrons.html": [
+      [
+        "beat-necrons.html",
+        "Counters",
+        "Beat Necrons"
+      ],
+      [
+        "play-space-marines.html",
+        "Faction",
+        "Play Space Marines"
+      ],
+      [
+        "factions.html",
+        "Guides",
+        "All four factions"
+      ]
+    ],
+    "play-admech.html": [
+      [
+        "resources-explained.html",
+        "Economy",
+        "Resources explained"
+      ],
+      [
+        "factions.html",
+        "Guides",
+        "All four factions"
+      ],
+      [
+        "play-necrons.html",
+        "Faction",
+        "Play Necrons"
+      ]
+    ],
+    "last-stand.html": [
+      [
+        "skirmish-setup.html",
+        "Practice",
+        "Skirmish setup"
+      ],
+      [
+        "editions.html",
+        "Buying",
+        "Which edition"
+      ],
+      [
+        "patches.html",
+        "Updates",
+        "Patch tracker"
+      ]
+    ],
+    "skirmish-setup.html": [
+      [
+        "first-multiplayer.html",
+        "Multiplayer",
+        "First multiplayer match"
+      ],
+      [
+        "faction-quiz.html",
+        "Interactive",
+        "Faction quiz"
+      ],
+      [
+        "learning-path.html",
+        "Start here",
+        "Learning path"
       ]
     ]
   }

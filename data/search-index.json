@@ -172,5 +172,41 @@
     "u": "first-multiplayer.html",
     "d": "What changes when you move to your first multiplayer match, and a calm plan for the transition.",
     "k": "multiplayer first match online campaign to multiplayer skirmish versus players lose ladder ranked beginner"
+  },
+  {
+    "t": "How to play Orks in Dawn of War IV",
+    "u": "play-orks.html",
+    "d": "Play Orks: cheap units and buildings, constant pressure, replacing losses fast and avoiding bad trades.",
+    "k": "orks ork how to play faction guide pressure cheap replacement rush economy trades beginner"
+  },
+  {
+    "t": "How to play Space Marines in Dawn of War IV",
+    "u": "play-space-marines.html",
+    "d": "Play Space Marines: fewer expensive units, patient positioning, cover and making every squad count.",
+    "k": "space marines how to play faction guide precision expensive positioning cover hard beginner"
+  },
+  {
+    "t": "How to play Necrons in Dawn of War IV",
+    "u": "play-necrons.html",
+    "d": "Play Necrons: build the Power Matrix, survive the early game and let your position grow stronger over time.",
+    "k": "necrons necron how to play faction guide power matrix defensive late game resurrection"
+  },
+  {
+    "t": "How to play Adeptus Mechanicus in Dawn of War IV",
+    "u": "play-admech.html",
+    "d": "Play Adeptus Mechanicus: build the connected network and fight inside it; positioning over unit micro.",
+    "k": "adeptus mechanicus admech how to play faction guide network connected positioning grid"
+  },
+  {
+    "t": "Last Stand mode: what we know and how to prepare",
+    "u": "last-stand.html",
+    "d": "What is officially confirmed about Last Stand mode, what is not, and general survival-mode preparation.",
+    "k": "last stand mode game mode confirmed details commanders survival prepare what we know"
+  },
+  {
+    "t": "Skirmish setup and practice",
+    "u": "skirmish-setup.html",
+    "d": "How to set up skirmish matches to practise deliberately: difficulty, one job per match and readiness for multiplayer.",
+    "k": "skirmish practice setup ai difficulty training one job multiplayer ready versus"
   }
 ]
