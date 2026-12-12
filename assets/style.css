@@ -476,3 +476,10 @@ img[src*="-card.svg"],img[src*="banners.svg"],img[src*="dashboard.svg"],img[src*
 .cookie-btn{background:#e8bf49;color:#1a1400;border:0;border-radius:8px;padding:9px 18px;font-size:13px;font-weight:800;cursor:pointer;transition:background-color .18s var(--ease)}
 .cookie-btn:hover{background:#f4d277}
 @media(max-width:700px){.cookie-inner{padding:12px 16px;gap:12px;flex-direction:column;align-items:stretch}.cookie-actions{text-align:right}.cookie-btn{width:100%}}
+
+/* ===== Share a tool result ===== */
+.tool-share{margin-top:18px;padding-top:16px;border-top:1px solid var(--line);display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.tool-share p{margin:0;font-size:12px;color:var(--ink3);flex:1 1 220px;line-height:1.5}
+.tool-share .btn-ghost{padding:8px 16px;font-size:13px}
+.tool-share-msg{font-size:12px;color:var(--ink2);min-height:16px;flex:1 1 100%}
+@media(max-width:700px){.tool-share{gap:10px}.tool-share p{flex-basis:100%}}

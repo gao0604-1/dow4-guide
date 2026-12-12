@@ -374,6 +374,9 @@
     // 3. Wrap tables for horizontal scroll on small screens
     document.querySelectorAll('article table').forEach(function (table) {
       if (table.parentElement && table.parentElement.classList.contains('table-scroll')) return;
+      // Some tools (e.g. the matchup matrix) already manage their own scroll
+      // container and hint. Do not double-wrap them.
+      if (table.parentElement && table.parentElement.classList.contains('matrix-wrap')) return;
       var prev = table.previousElementSibling;
       if (!prev || !prev.classList || !prev.classList.contains('swipe-hint')) {
         var hint = document.createElement('div');
@@ -665,6 +668,35 @@
     });
   }
 
+  // ---------- share a tool result ----------
+  // Any button with data-copy-btn copies the plain text of the element named
+  // in data-copy-from, plus a source line. Kept generic so every tool can reuse it.
+  function initShareResult() {
+    var buttons = document.querySelectorAll('[data-copy-btn]');
+    if (!buttons.length) return;
+    Array.prototype.forEach.call(buttons, function (btn) {
+      btn.addEventListener('click', function () {
+        var src = document.getElementById(btn.getAttribute('data-copy-from'));
+        var msg = document.getElementById(btn.getAttribute('data-copy-msg'));
+        if (!src) return;
+        var body = (src.innerText || src.textContent || '').replace(/\s+\n/g, '\n').trim();
+        if (!body || /Select a matchup|Tick a few boxes|Pick your symptom|Pick a faction|Start ticking/i.test(body)) {
+          if (msg) msg.textContent = 'Make a selection first.';
+          return;
+        }
+        var text = body + '\n\n— Dawn of War IV Guides · dow4fieldguide.com';
+        var done = function (ok) {
+          if (msg) msg.textContent = ok ? ' Copied — paste it in a forum or send to a friend.' : ' Copy failed — select the text instead.';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(text).then(function () { done(true); }, function () { done(false); });
+        } else {
+          done(false);
+        }
+      });
+    });
+  }
+
   // ---------- cookie notice ----------
   function initCookieNotice() {
     var KEY = 'dow4-cookie-notice-v1';
@@ -690,6 +722,7 @@
     started = true;
     init(data || null);
     try { initSearch(); } catch (e) {}
+    try { initShareResult(); } catch (e) {}
     try { initCookieNotice(); } catch (e) {}
   }
 
