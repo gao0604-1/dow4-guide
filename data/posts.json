@@ -1,6 +1,14 @@
 {
   "posts": [
     {
+      "slug": "campaign-tracker-live",
+      "title": "Track your campaign progress",
+      "tag": "SITE NEWS",
+      "date": "2026-12-12",
+      "summary": "A new checklist lets you mark each campaign milestone. Progress saves in your browser automatically.",
+      "body": "Our new [campaign progress tracker](campaign-tracker.html) lets you tick off each stage of the prologue and the four faction campaigns as you play. The percentage ring updates as you go, each campaign shows its own progress, and completing one turns it green.\n\nEverything is saved in your own browser — no account, nothing uploaded. Close the tab and come back later; your progress will be waiting. Clearing browser data resets it, and there is no sync because there is no account.\n\nOfficial task names per branch have not been published, so the tracker uses stage milestones rather than invented mission titles. Follow the [recommended campaign order](campaign.html) if you are not sure where to start."
+    },
+    {
       "slug": "faction-quiz-live",
       "title": "Find your faction with our new quiz",
       "tag": "SITE NEWS",

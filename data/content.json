@@ -190,6 +190,11 @@
   "related": {
     "campaign.html": [
       [
+        "campaign-tracker.html",
+        "Interactive",
+        "Progress tracker"
+      ],
+      [
         "coop.html",
         "Campaign",
         "Campaign co-op"
@@ -571,6 +576,23 @@
         "first-hour.html",
         "Beginners",
         "Your first hour"
+      ]
+    ],
+    "campaign-tracker.html": [
+      [
+        "campaign.html",
+        "Campaign",
+        "Campaign order"
+      ],
+      [
+        "faction-quiz.html",
+        "Interactive",
+        "Faction quiz"
+      ],
+      [
+        "coop.html",
+        "Campaign",
+        "Campaign co-op"
       ]
     ]
   }

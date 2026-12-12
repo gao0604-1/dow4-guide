@@ -265,9 +265,9 @@
       toggle.textContent = 'Menu \u2630';
       var logo = headerWrap.querySelector('.logo');
       headerWrap.insertBefore(toggle, nav);
-      if (logo) {
+      if (logo && !logo.querySelector('small')) {
         var small = document.createElement('small');
-        small.textContent = 'Campaign \u00b7 Factions \u00b7 Fixes \u00b7 Guides';
+        small.textContent = 'Explained without the jargon';
         logo.appendChild(small);
       }
       toggle.addEventListener('click', function () {

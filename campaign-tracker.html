@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Campaign Progress Tracker — Dawn of War IV</title>
+<meta name="description" content="Track your Dawn of War IV campaign progress. Tick off each milestone and your progress is saved in your browser — no account, no server.">
+<meta name="msvalidate.01" content="EA212ACD9DE020644DD039C845AEDA1E">
+<link rel="canonical" href="https://gao0604-1.github.io/dow4-guide/campaign-tracker.html">
+<link rel="stylesheet" href="assets/style.css?v=6">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Dawn of War IV Campaign Progress Tracker","description":"A browser-based checklist for tracking progress through the four Dawn of War IV campaigns and the prologue.","applicationCategory":"GameApplication","operatingSystem":"Any","url":"https://gao0604-1.github.io/dow4-guide/campaign-tracker.html"}</script>
+</head>
+<body>
+<header class="header"><div class="wrap">
+<div class="logo">DOW <span>IV</span> Guides<small>Explained without the jargon</small></div>
+<nav class="nav">
+<a href="index.html">Home</a>
+<a href="guides.html">All guides</a>
+<a href="blog.html">Updates</a>
+<a href="campaign.html">Campaign</a>
+<a href="campaign-tracker.html">Progress tracker</a>
+<a href="factions.html">Factions</a>
+<a href="faction-quiz.html">Faction quiz</a>
+<a href="resources-explained.html">Resources</a>
+<a href="fixes.html">Fixes</a>
+<a href="faq.html">FAQ</a>
+</nav>
+</div></header>
+
+<main class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span class="chev">&rsaquo;</span><a href="campaign.html">Campaign</a><span class="chev">&rsaquo;</span><span>Progress tracker</span></nav>
+
+<article class="tracker-page">
+<div class="tag">INTERACTIVE · SAVED IN YOUR BROWSER</div>
+<h1>Dawn of War IV campaign progress tracker</h1>
+<p class="lede">Tick off each milestone as you go. Your progress saves automatically in this browser — close the page, come back tomorrow, and it will still be here. No account, nothing sent anywhere.</p>
+
+<div class="tracker-note"><strong>Good to know:</strong> official task names for each branch have not been published, so this tracker uses <em>stage milestones</em> rather than invented mission titles. Each campaign splits into two paths, so the exact missions you play will differ from another player's. Tick the stages you have actually reached.</div>
+
+<div class="tracker-summary">
+<div class="tracker-ring" id="trackerRing"><div class="tracker-ring-inner"><strong id="ringPct">0%</strong><span>complete</span></div></div>
+<div class="tracker-summary-text">
+<h2 id="summaryTitle">Your journey</h2>
+<p id="summaryLine">0 of 0 milestones done. Start with the prologue if you have not already.</p>
+<div class="tracker-actions">
+<button type="button" class="btn-ghost" id="resetBtn">Reset all progress</button>
+<span id="saveMsg" aria-live="polite"></span>
+</div>
+</div>
+</div>
+
+<div class="tracker-list" id="trackerList"></div>
+
+<div class="tracker-footnote">
+<p><strong>Where your progress lives.</strong> Everything is stored in your own browser (local storage) on this device. We do not collect it, and it is never uploaded. Clearing your browser data or switching devices will reset it — there is no sync because there is no account.</p>
+<p>Not sure which order to play? Follow the <a href="campaign.html">recommended campaign order</a>, or use the <a href="faction-quiz.html">faction quiz</a> to find where you should start.</p>
+</div>
+</article>
+</main>
+
+<footer class="footer"><div class="wrap">
+<div>Dawn of War IV Guides · Independent fan resource · Not affiliated with KING Art or Games Workshop.</div>
+<div><a href="privacy.html">Privacy Policy</a> · <a href="faq.html">FAQ</a> · <a href="guides.html">All guides</a></div>
+</div></footer>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "f8051f443e1441abb2a78e21e8c19d9d"}'></script><!-- End Cloudflare Web Analytics -->
+<script src="assets/site.js?v=6" defer></script>
+<script>
+(function () {
+  "use strict";
+  var KEY = "dow4-campaign-progress-v1";
+  var chapters = [
+    {
+      id: "prologue", num: "00", name: "Prologue", sub: "Two tutorial missions as the Astra Militarum",
+      link: ["campaign.html", "Read the campaign guide"],
+      items: ["Mission 1 — the Blood Ravens return to Kronus", "Mission 2 — the Ork ambush"]
+    },
+    {
+      id: "orks", num: "01", name: "Orks — Da Biggest Boss", sub: "About 18 missions; roughly 14–15 in one run",
+      link: ["factions.html", "About the Orks"],
+      items: ["Opening mission — learn the Ork economy", "Mid-campaign — spread across the wide maps", "Pick a side — local Orks or the invaders from space", "Finish the campaign"]
+    },
+    {
+      id: "admech", num: "02", name: "Adeptus Mechanicus — Cursed Knowledge", sub: "Branching paths; Magos Nulpherus-1 and rivals",
+      link: ["resources-explained.html", "How the network economy works"],
+      items: ["Opening — the expedition digs into the tomb", "Build out the Noosphere Network", "Follow your branch commander", "Finish the campaign"]
+    },
+    {
+      id: "necrons", num: "03", name: "Necrons", sub: "Branching paths; the tomb world wakes",
+      link: ["beat-necrons.html", "How Necrons play"],
+      items: ["Awakening — the intrusion draws them back", "Expand the Power Matrix", "Hold territory and use Resurrection Galleries", "Follow your branch and finish"]
+    },
+    {
+      id: "marines", num: "04", name: "Space Marines — the finale", sub: "Branching paths; Blood Ravens and Dark Angels",
+      link: ["campaign.html", "Why this campaign is last"],
+      items: ["The Blood Ravens arrive at Kronus", "Switch to the Dark Angels missions", "Use orbital reserves and Drop Pods", "Reach the climax and finish the story"]
+    }
+  ];
+
+  var list = document.getElementById("trackerList");
+  var ring = document.getElementById("trackerRing");
+  var ringPct = document.getElementById("ringPct");
+  var summaryLine = document.getElementById("summaryLine");
+  var summaryTitle = document.getElementById("summaryTitle");
+  var saveMsg = document.getElementById("saveMsg");
+  var saved = {};
+  try { saved = JSON.parse(localStorage.getItem(KEY) || "{}") || {}; } catch (e) { saved = {}; }
+
+  chapters.forEach(function (ch) {
+    var sec = document.createElement("section");
+    sec.className = "tracker-chapter";
+    sec.setAttribute("data-chapter", ch.id);
+    var head = '<div class="tc-head"><span class="tc-num">' + ch.num + '</span><div class="tc-title"><h2>' + ch.name + '</h2><p>' + ch.sub + '</p></div><span class="tc-count" data-count="' + ch.id + '">0/' + ch.items.length + '</span></div>';
+    var bar = '<div class="tc-bar"><div data-bar="' + ch.id + '"></div></div>';
+    var ul = '<ul class="tc-items">';
+    ch.items.forEach(function (label, i) {
+      var key = ch.id + "-" + i;
+      var checked = saved[key] ? " checked" : "";
+      ul += '<li><label class="tc-item' + checked + '" data-label="' + key + '"><input type="checkbox" data-key="' + key + '"' + checked + '><span class="tc-box"></span><span class="tc-label">' + label + '</span></label></li>';
+    });
+    ul += "</ul>";
+    var foot = '<a class="tc-link" href="' + ch.link[0] + '">' + ch.link[1] + ' &rarr;</a>';
+    sec.innerHTML = head + bar + ul + foot;
+    list.appendChild(sec);
+  });
+
+  var boxes = Array.prototype.slice.call(document.querySelectorAll('.tc-items input[type="checkbox"]'));
+
+  function store() {
+    var obj = {};
+    boxes.forEach(function (b) { if (b.checked) obj[b.dataset.key] = true; });
+    try { localStorage.setItem(KEY, JSON.stringify(obj)); } catch (e) {}
+  }
+
+  function refresh() {
+    var done = 0;
+    boxes.forEach(function (b) {
+      var lbl = document.querySelector('[data-label="' + b.dataset.key + '"]');
+      if (b.checked) { lbl.classList.add("checked"); done++; }
+      else { lbl.classList.remove("checked"); }
+    });
+    var total = boxes.length;
+    var pct = total ? Math.round(done / total * 100) : 0;
+    ringPct.textContent = pct + "%";
+    ring.style.setProperty("--pct", pct);
+
+    chapters.forEach(function (ch) {
+      var all = Array.prototype.slice.call(document.querySelectorAll('[data-chapter="' + ch.id + '"] input[type="checkbox"]'));
+      var d = all.filter(function (b) { return b.checked; }).length;
+      document.querySelector('[data-count="' + ch.id + '"]').textContent = d + "/" + all.length;
+      document.querySelector('[data-bar="' + ch.id + '"]').style.width = (all.length ? d / all.length * 100 : 0) + "%";
+      var sec = document.querySelector('[data-chapter="' + ch.id + '"]');
+      if (d === all.length) sec.classList.add("complete");
+      else sec.classList.remove("complete");
+    });
+
+    if (done === 0) {
+      summaryTitle.textContent = "Your journey";
+      summaryLine.textContent = "0 of " + total + " milestones done. Start with the prologue if you have not already.";
+    } else if (done === total) {
+      summaryTitle.textContent = "All campaigns complete";
+      summaryLine.textContent = done + " of " + total + " milestones done. You have finished every campaign — nicely done.";
+    } else {
+      summaryTitle.textContent = "Keep going";
+      summaryLine.textContent = done + " of " + total + " milestones done. Progress is saved automatically.";
+    }
+    store();
+  }
+
+  boxes.forEach(function (b) {
+    b.addEventListener("change", function () {
+      refresh();
+      saveMsg.textContent = " Saved";
+      window.setTimeout(function () { saveMsg.textContent = ""; }, 1400);
+    });
+  });
+
+  document.getElementById("resetBtn").addEventListener("click", function () {
+    if (!window.confirm("Reset all campaign progress? This cannot be undone.")) return;
+    boxes.forEach(function (b) { b.checked = false; });
+    refresh();
+    saveMsg.textContent = " Progress cleared";
+    window.setTimeout(function () { saveMsg.textContent = ""; }, 1800);
+  });
+
+  refresh();
+})();
+</script>
+</body>
+</html>

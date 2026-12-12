@@ -270,3 +270,47 @@ article video{max-width:100%;border-radius:8px;margin:14px 0}
 .search-hit span{display:block;color:var(--ink3);font-size:12px;line-height:1.4;margin-top:2px}
 .search-empty{font-size:13px;color:var(--ink3);padding:8px 10px}
 @media(max-width:700px){.search-panel{right:-8px}.search-toggle{padding:7px 9px;font-size:12px}}
+
+/* campaign progress tracker */
+.tracker-page{text-align:left}
+.tracker-note{background:var(--brand-soft);border:1px solid #f0e0b0;border-radius:10px;padding:14px 18px;font-size:14px;color:#6b5206;margin:6px 0 24px}
+.tracker-summary{display:flex;align-items:center;gap:26px;background:var(--dark);color:#fff;border-radius:var(--radius);padding:24px 28px;margin-bottom:26px}
+.tracker-ring{--pct:0;flex:0 0 auto;width:104px;height:104px;border-radius:50%;background:conic-gradient(#e8bf49 calc(var(--pct) * 1%),#2c3342 0);display:flex;align-items:center;justify-content:center;transition:background .3s var(--ease)}
+.tracker-ring-inner{width:82px;height:82px;border-radius:50%;background:var(--dark);display:flex;flex-direction:column;align-items:center;justify-content:center}
+.tracker-ring-inner strong{font-size:24px;line-height:1;font-weight:800;color:#fff}
+.tracker-ring-inner span{font-size:11px;color:#9aa3b8;margin-top:4px}
+.tracker-summary-text h2{font-size:22px;margin-bottom:4px;border:0;padding:0}
+.tracker-summary-text p{color:#b9c0d2;font-size:14px;margin-bottom:14px}
+.tracker-actions{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.tracker-summary .btn-ghost{background:transparent;color:#e8bf49;border-color:#e8bf49;padding:8px 16px;font-size:13px}
+.tracker-summary .btn-ghost:hover{background:#1d2740}
+#saveMsg{font-size:13px;color:#9fe0bd}
+.tracker-list{display:grid;gap:16px}
+.tracker-chapter{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:20px 22px;transition:border-color .2s var(--ease),box-shadow .2s var(--ease)}
+.tracker-chapter.complete{border-color:#9ecfb4;box-shadow:0 0 0 1px rgba(30,122,85,.15)}
+.tc-head{display:flex;align-items:center;gap:14px}
+.tc-num{flex:0 0 auto;width:42px;height:42px;border-radius:10px;background:var(--brand-soft);color:var(--brand-dark);font-size:15px;font-weight:800;display:flex;align-items:center;justify-content:center}
+.tracker-chapter.complete .tc-num{background:#e7f5ee;color:var(--ok)}
+.tc-title{flex:1}
+.tc-title h2{font-size:18px;margin:0;border:0;padding:0}
+.tc-title p{font-size:12.5px;color:var(--ink3);margin:2px 0 0}
+.tc-count{flex:0 0 auto;font-size:13px;font-weight:800;color:var(--brand-dark);background:#f0f2f7;border-radius:99px;padding:4px 12px}
+.tracker-chapter.complete .tc-count{background:#e7f5ee;color:var(--ok)}
+.tc-bar{height:4px;background:#eef1f6;border-radius:99px;overflow:hidden;margin:14px 0 12px}
+.tc-bar>div{height:100%;width:0;background:linear-gradient(90deg,#e8bf49,#a8790a);border-radius:99px;transition:width .3s var(--ease)}
+.tracker-chapter.complete .tc-bar>div{background:var(--ok)}
+.tc-items{list-style:none;margin:0;padding:0}
+.tc-items li{margin-bottom:2px}
+.tc-item{display:flex;align-items:center;gap:12px;padding:9px 10px;border-radius:8px;cursor:pointer;transition:background-color .16s var(--ease)}
+.tc-item:hover{background:#f7f8fb}
+.tc-item input{position:absolute;opacity:0;width:1px;height:1px}
+.tc-box{flex:0 0 auto;width:20px;height:20px;border:2px solid #c3cad8;border-radius:6px;display:flex;align-items:center;justify-content:center;transition:background-color .16s var(--ease),border-color .16s var(--ease)}
+.tc-item.checked .tc-box{background:var(--ok);border-color:var(--ok)}
+.tc-item.checked .tc-box::after{content:"";width:5px;height:9px;border:solid #fff;border-width:0 2px 2px 0;transform:rotate(45deg) translateY(-1px)}
+.tc-item:focus-within{outline:2px solid var(--brand);outline-offset:2px}
+.tc-label{font-size:14.5px;color:var(--ink2)}
+.tc-item.checked .tc-label{color:var(--ink3);text-decoration:line-through}
+.tc-link{display:inline-block;margin-top:12px;font-size:13px;font-weight:700}
+.tracker-footnote{margin-top:26px;padding-top:20px;border-top:1px solid var(--line)}
+.tracker-footnote p{font-size:13px;color:var(--ink3);margin-bottom:8px}
+@media(max-width:700px){.tracker-summary{gap:16px;padding:20px}.tracker-ring{width:84px;height:84px}.tracker-ring-inner{width:66px;height:66px}.tracker-ring-inner strong{font-size:19px}.tc-title h2{font-size:16px}}
