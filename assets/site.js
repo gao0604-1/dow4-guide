@@ -385,6 +385,30 @@
           }
         } catch (err) {}
       }
+
+      // Comments are stored as GitHub Issues. Readers only need a free
+      // GitHub account; no database or third-party tracking is involved.
+      if (!document.querySelector('.comments')) {
+        var comments = document.createElement('section');
+        comments.className = 'comments';
+        var ch = document.createElement('h3');
+        ch.textContent = 'Comments';
+        comments.appendChild(ch);
+        var note = document.createElement('p');
+        note.className = 'section-sub';
+        note.textContent = 'Comments are stored on GitHub. You need a free GitHub account to post. Keep it relevant and be kind.';
+        comments.appendChild(note);
+        var script = document.createElement('script');
+        script.src = 'https://utteranc.es/client.js';
+        script.setAttribute('repo', 'gao0604-1/dow4-guide');
+        script.setAttribute('issue-term', 'url');
+        script.setAttribute('label', 'comments');
+        script.setAttribute('theme', 'github-light');
+        script.setAttribute('crossorigin', 'anonymous');
+        script.async = true;
+        comments.appendChild(script);
+        article.appendChild(comments);
+      }
     }
 
     // 7. Highlight the active sidebar link based on scroll position

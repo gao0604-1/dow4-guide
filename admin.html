@@ -77,8 +77,9 @@ code{background:#eef1f6;padding:1px 5px;border-radius:4px;font-size:12px}
 <label for="body">正文（Markdown）</label>
 <textarea id="body" placeholder="## 小标题&#10;&#10;这里写正文。&#10;&#10;![说明文字](assets/uploads/图片名.png)"></textarea>
 <div>
-<label for="imgFile">上传图片到网站</label>
-<input type="file" id="imgFile" accept="image/*">
+<label for="imgFile">上传图片或短视频到网站</label>
+<input type="file" id="imgFile" accept="image/*,video/*">
+<p class="hint" style="margin-top:6px">图片限 5 MB，短视频限 20 MB。视频会直接放进仓库，长视频建议传 B 站或 YouTube 后在正文里贴链接，网站会更快。</p>
 </div>
 <div class="msg" id="editMsg"></div>
 <button id="publish">保存并发布</button>
@@ -241,13 +242,21 @@ $('publish').onclick=function(){
 $('imgFile').addEventListener('change',function(){
   if(!needToken())return;
   var file=this.files&&this.files[0];if(!file)return;
-  if(file.size>5*1024*1024){show('editMsg','图片请控制在 5 MB 以内。',false);return}
+  var isVideo=file.type.indexOf('video/')===0;
+  var max=isVideo?20*1024*1024:5*1024*1024;
+  if(file.size>max){show('editMsg',(isVideo?'视频':'图片')+'请控制在 '+(isVideo?'20':'5')+' MB 以内。',false);return}
   var safe=Date.now()+'-'+file.name.replace(/[^a-zA-Z0-9._-]/g,'-');
   var reader=new FileReader();
   reader.onload=function(){
     var b64=String(reader.result).split(',')[1];
-    apiFetch(API+BASE+safe,{method:'PUT',body:JSON.stringify({message:'Upload image '+safe,content:b64,branch:BRANCH})})
-      .then(function(){var md='\n\n!['+file.name+']('+BASE+safe+')\n';var t=$('body');t.value+=md;t.focus();show('editMsg','图片已上传并插入正文。',true)})
+    apiFetch(API+BASE+safe,{method:'PUT',body:JSON.stringify({message:'Upload '+(isVideo?'video ':'image ')+safe,content:b64,branch:BRANCH})})
+      .then(function(){
+        var md=isVideo
+          ? '\n\n<video controls playsinline src="'+BASE+safe+'"></video>\n'
+          : '\n\n!['+file.name+']('+BASE+safe+')\n';
+        var t=$('body');t.value+=md;t.focus();
+        show('editMsg',(isVideo?'视频':'图片')+'已上传并插入正文。',true);
+      })
       .catch(function(e){show('editMsg',e.message,false)});
   };
   reader.readAsDataURL(file);
