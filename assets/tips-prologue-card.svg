@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 430" width="900" height="430" role="img" aria-label="Campaign stage tips: the prologue">
+<style>
+  .t{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;fill:#f0f2f7}
+  .g{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;fill:#9aa5bd}
+  .gold{fill:#e8bf49}
+  .card{fill:#1e2636;stroke:#3a465e;stroke-width:2}
+  .hi{fill:#2a2416;stroke:#e8bf49;stroke-width:2}
+  .line{stroke:#3a465e;stroke-width:2}
+</style>
+  <rect width="900" height="430" fill="#141821"/>
+  <text x="450.0" y="30.0" text-anchor="middle" class="gold" style="font-size:11px" font-weight="700">DOW IV FIELD GUIDE</text>
+  <text x="450.0" y="62.0" text-anchor="middle" class="t" style="font-size:24px" font-weight="700">Campaign tips: the prologue</text>
+  <text x="450.0" y="86.0" text-anchor="middle" class="g" style="font-size:13px">Stage 1 of the story · stage-wide guidance</text>
+  <line x1="40" y1="100" x2="860" y2="100" class="line"/>
+  <rect x="30" y="118" width="160" height="58" rx="9" class="hi"/>
+  <text x="110.0" y="153.0" text-anchor="middle" class="gold" style="font-size:12px" font-weight="700">PROLOGUE</text>
+  <rect x="204" y="118" width="160" height="58" rx="9" class="card"/>
+  <text x="284.0" y="153.0" text-anchor="middle" class="g" style="font-size:12px" font-weight="700">ORKS</text>
+  <rect x="378" y="118" width="160" height="58" rx="9" class="card"/>
+  <text x="458.0" y="153.0" text-anchor="middle" class="g" style="font-size:12px" font-weight="700">AD MECH</text>
+  <rect x="552" y="118" width="160" height="58" rx="9" class="card"/>
+  <text x="632.0" y="153.0" text-anchor="middle" class="g" style="font-size:12px" font-weight="700">NECRONS</text>
+  <rect x="726" y="118" width="160" height="58" rx="9" class="card"/>
+  <text x="806.0" y="153.0" text-anchor="middle" class="g" style="font-size:12px" font-weight="700">MARINES</text>
+  <rect x="50" y="200" width="800" height="48" rx="9" class="card"/>
+  <text x="70.0" y="230.0" text-anchor="start" class="gold" style="font-size:14px" font-weight="700">1</text>
+  <text x="100.0" y="230.0" text-anchor="start" class="t" style="font-size:13px" font-weight="700">Play both tutorial missions</text>
+  <text x="820.0" y="230.0" text-anchor="end" class="g" style="font-size:11px">Even if you know the series</text>
+  <rect x="50" y="258" width="800" height="48" rx="9" class="card"/>
+  <text x="70.0" y="288.0" text-anchor="start" class="gold" style="font-size:14px" font-weight="700">2</text>
+  <text x="100.0" y="288.0" text-anchor="start" class="t" style="font-size:13px" font-weight="700">Learn the capture flow</text>
+  <text x="820.0" y="288.0" text-anchor="end" class="g" style="font-size:11px">Hold the point, not just kill</text>
+  <rect x="50" y="316" width="800" height="48" rx="9" class="card"/>
+  <text x="70.0" y="346.0" text-anchor="start" class="gold" style="font-size:14px" font-weight="700">3</text>
+  <text x="100.0" y="346.0" text-anchor="start" class="t" style="font-size:13px" font-weight="700">Notice contesting</text>
+  <text x="820.0" y="346.0" text-anchor="end" class="g" style="font-size:11px">An enemy on the point stops capture</text>
+  <text x="450.0" y="406.0" text-anchor="middle" class="gold" style="font-size:11px">Full stage tips: campaign-tips-prologue.html · Mission names are not officially confirmed</text>
+</svg>

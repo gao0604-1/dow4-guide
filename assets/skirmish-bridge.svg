@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 405" width="900" height="405" role="img" aria-label="Skirmish is the bridge">
+<style>
+  .t{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;fill:#f0f2f7}
+  .g{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;fill:#9aa5bd}
+  .gold{fill:#e8bf49}
+  .card{fill:#1e2636;stroke:#3a465e;stroke-width:2}
+  .hi{fill:#2a2416;stroke:#e8bf49;stroke-width:2}
+  .line{stroke:#3a465e;stroke-width:2}
+  .a{stroke:#e8bf49;stroke-width:2;fill:none}
+</style>
+  <rect width="900" height="405" fill="#141821"/>
+  <text x="450.0" y="30.0" text-anchor="middle" class="gold" style="font-size:11px" font-weight="700">DOW IV FIELD GUIDE</text>
+  <text x="450.0" y="62.0" text-anchor="middle" class="t" style="font-size:25px" font-weight="700">Skirmish is the bridge</text>
+  <text x="450.0" y="86.0" text-anchor="middle" class="g" style="font-size:13px">One focused job per match before real opponents</text>
+  <line x1="40" y1="100" x2="860" y2="100" class="line"/>
+  <rect x="56.0" y="118" width="388.0" height="104" rx="10" class="hi"/>
+  <text x="74.0" y="144.0" text-anchor="start" class="gold" style="font-size:10px" font-weight="700">01</text>
+  <text x="74.0" y="168.0" text-anchor="start" class="t" style="font-size:14px" font-weight="700">Pick a difficulty</text>
+  <text x="74.0" y="192.0" text-anchor="start" class="g" style="font-size:11px">Hard enough to learn, not to crush you</text>
+  <rect x="456.0" y="118" width="388.0" height="104" rx="10" class="card"/>
+  <text x="474.0" y="144.0" text-anchor="start" class="gold" style="font-size:10px" font-weight="700">02</text>
+  <text x="474.0" y="168.0" text-anchor="start" class="t" style="font-size:14px" font-weight="700">One job per match</text>
+  <text x="474.0" y="192.0" text-anchor="start" class="g" style="font-size:11px">Practise one thing at a time</text>
+  <rect x="56.0" y="236" width="388.0" height="104" rx="10" class="card"/>
+  <text x="74.0" y="262.0" text-anchor="start" class="gold" style="font-size:10px" font-weight="700">03</text>
+  <text x="74.0" y="286.0" text-anchor="start" class="t" style="font-size:14px" font-weight="700">Stick to one faction</text>
+  <text x="74.0" y="310.0" text-anchor="start" class="g" style="font-size:11px">Learn its rhythm properly</text>
+  <rect x="456.0" y="236" width="388.0" height="104" rx="10" class="card"/>
+  <text x="474.0" y="262.0" text-anchor="start" class="gold" style="font-size:10px" font-weight="700">04</text>
+  <text x="474.0" y="286.0" text-anchor="start" class="t" style="font-size:14px" font-weight="700">Know when you are ready</text>
+  <text x="474.0" y="310.0" text-anchor="start" class="g" style="font-size:11px">Then try your first real match</text>
+  <text x="450.0" y="383.0" text-anchor="middle" class="gold" style="font-size:11px">Full guide: skirmish-setup.html</text>
+</svg>

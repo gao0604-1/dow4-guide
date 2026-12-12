@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 287" width="900" height="287" role="img" aria-label="Space Marine units: what each is for">
+<style>
+  .t{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;fill:#f0f2f7}
+  .g{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;fill:#9aa5bd}
+  .gold{fill:#e8bf49}
+  .card{fill:#1e2636;stroke:#3a465e;stroke-width:2}
+  .hi{fill:#2a2416;stroke:#e8bf49;stroke-width:2}
+  .line{stroke:#3a465e;stroke-width:2}
+</style>
+  <rect width="900" height="287" fill="#141821"/>
+  <text x="450.0" y="30.0" text-anchor="middle" class="gold" style="font-size:11px" font-weight="700">DOW IV FIELD GUIDE</text>
+  <text x="450.0" y="62.0" text-anchor="middle" class="t" style="font-size:25px" font-weight="700">Space Marine units: what each is for</text>
+  <text x="450.0" y="86.0" text-anchor="middle" class="g" style="font-size:13px">Pay more, field fewer — every role counts</text>
+  <line x1="40" y1="100" x2="860" y2="100" class="line"/>
+  <rect x="56.0" y="118" width="254.7" height="104" rx="10" class="hi"/>
+  <text x="74.0" y="144.0" text-anchor="start" class="gold" style="font-size:10px" font-weight="700">CORE</text>
+  <text x="74.0" y="168.0" text-anchor="start" class="t" style="font-size:14px" font-weight="700">Tactical Squad</text>
+  <text x="74.0" y="192.0" text-anchor="start" class="g" style="font-size:11px">Core infantry; high for a line unit</text>
+  <rect x="322.7" y="118" width="254.7" height="104" rx="10" class="card"/>
+  <text x="340.7" y="144.0" text-anchor="start" class="gold" style="font-size:10px" font-weight="700">MELEE</text>
+  <text x="340.7" y="168.0" text-anchor="start" class="t" style="font-size:14px" font-weight="700">Assault Squad</text>
+  <text x="340.7" y="192.0" text-anchor="start" class="g" style="font-size:11px">Disruption; situational</text>
+  <rect x="589.3" y="118" width="254.7" height="104" rx="10" class="card"/>
+  <text x="607.3" y="144.0" text-anchor="start" class="gold" style="font-size:10px" font-weight="700">HEAVY</text>
+  <text x="607.3" y="168.0" text-anchor="start" class="t" style="font-size:14px" font-weight="700">Devastator Squad</text>
+  <text x="607.3" y="192.0" text-anchor="start" class="g" style="font-size:11px">Heavy ranged; high cost</text>
+  <text x="450.0" y="265.0" text-anchor="middle" class="gold" style="font-size:11px">Full detail: units-space-marines.html</text>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 405" width="900" height="405" role="img" aria-label="How to play Space Marines">
+<style>
+  .t{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;fill:#f0f2f7}
+  .g{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;fill:#9aa5bd}
+  .gold{fill:#e8bf49}
+  .card{fill:#1e2636;stroke:#3a465e;stroke-width:2}
+  .hi{fill:#2a2416;stroke:#e8bf49;stroke-width:2}
+  .line{stroke:#3a465e;stroke-width:2}
+</style>
+  <rect width="900" height="405" fill="#141821"/>
+  <text x="450.0" y="30.0" text-anchor="middle" class="gold" style="font-size:11px" font-weight="700">DOW IV FIELD GUIDE</text>
+  <text x="450.0" y="62.0" text-anchor="middle" class="t" style="font-size:25px" font-weight="700">How to play Space Marines</text>
+  <text x="450.0" y="86.0" text-anchor="middle" class="g" style="font-size:13px">Few units, each one matters — patience wins</text>
+  <line x1="40" y1="100" x2="860" y2="100" class="line"/>
+  <rect x="56.0" y="118" width="388.0" height="104" rx="10" class="hi"/>
+  <text x="74.0" y="144.0" text-anchor="start" class="gold" style="font-size:10px" font-weight="700">RULE 1</text>
+  <text x="74.0" y="168.0" text-anchor="start" class="t" style="font-size:14px" font-weight="700">Make every squad count</text>
+  <text x="74.0" y="192.0" text-anchor="start" class="g" style="font-size:11px">Losing one is a real setback</text>
+  <rect x="456.0" y="118" width="388.0" height="104" rx="10" class="card"/>
+  <text x="474.0" y="144.0" text-anchor="start" class="gold" style="font-size:10px" font-weight="700">RULE 2</text>
+  <text x="474.0" y="168.0" text-anchor="start" class="t" style="font-size:14px" font-weight="700">Position before firing</text>
+  <text x="474.0" y="192.0" text-anchor="start" class="g" style="font-size:11px">Get into cover first</text>
+  <rect x="56.0" y="236" width="388.0" height="104" rx="10" class="card"/>
+  <text x="74.0" y="262.0" text-anchor="start" class="gold" style="font-size:10px" font-weight="700">RULE 3</text>
+  <text x="74.0" y="286.0" text-anchor="start" class="t" style="font-size:14px" font-weight="700">Do not feed units in</text>
+  <text x="74.0" y="310.0" text-anchor="start" class="g" style="font-size:11px">Move together, not one at a time</text>
+  <rect x="456.0" y="236" width="388.0" height="104" rx="10" class="card"/>
+  <text x="474.0" y="262.0" text-anchor="start" class="gold" style="font-size:10px" font-weight="700">RULE 4</text>
+  <text x="474.0" y="286.0" text-anchor="start" class="t" style="font-size:14px" font-weight="700">Pick your fights</text>
+  <text x="474.0" y="310.0" text-anchor="start" class="g" style="font-size:11px">Decline bad early engagements</text>
+  <text x="450.0" y="383.0" text-anchor="middle" class="gold" style="font-size:11px">Full guide: play-space-marines.html</text>
+</svg>
