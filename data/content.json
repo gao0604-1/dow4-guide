@@ -1,1060 +1,1129 @@
 {
-  "_readme": "本地内容数据文件。改完保存后刷新页面即可看到新内容（本地预览建议按 Command+Shift+R 强制刷新）。字段说明：homeCards = 首页 Start here 四张卡；strategyCards = 首页 Multiplayer & strategy 卡片；quickAnswers = 首页 Quick answers；faqPage = FAQ 页面的问答；campaignAtAGlance = 战役速览表格；related = 每篇文章底部的相关阅读。卡片字段 tag/title/desc/href；问答字段 q/a，可选 link.text + link.href；表格 columns + rows；related 里每个条目是 [文件名, 小标签, 标题]。如果 JSON 写错或某个字段被删掉，页面会自动继续显示 HTML 里原有的兜底内容，不会空白。不要改字段名，只改引号里的文字即可。",
-  "version": 1,
-  "homeCards": [
-    {
-      "tag": "CAMPAIGN",
-      "title": "Campaign order and prologue: what to play first",
-      "desc": "Four faction campaigns, 70+ missions, two branches each. The correct play order, what the prologue teaches, and where co-op fits.",
-      "href": "campaign.html"
-    },
-    {
-      "tag": "FACTIONS",
-      "title": "All four factions and how each one plays",
-      "desc": "Space Marines, Orks, Necrons and Adeptus Mechanicus — commanders, economy, signature mechanics and which is easiest to learn.",
-      "href": "factions.html"
-    },
-    {
-      "tag": "FIXES",
-      "title": "Connection Error 32, crashes and low FPS: fixed",
-      "desc": "Launch-week solutions that work: Day 1 Patch, driver versions, the settings that stop stutter, and what has no fix yet.",
-      "href": "fixes.html"
-    },
-    {
-      "tag": "BEGINNERS",
-      "title": "20 things to know before your first match",
-      "desc": "Resource points, cover, retreat timing, faction economy — the fundamentals that decide whether you win or get steamrolled.",
-      "href": "beginner-tips.html"
-    }
-  ],
-  "strategyCards": [
-    {
-      "tag": "ECONOMY",
-      "title": "Resources explained: Requisition, Power, Waaagh & Dominion",
-      "desc": "Income rates, supply cost and every point upgrade by faction, with exact numbers.",
-      "href": "resources-explained.html"
-    },
-    {
-      "tag": "DATA",
-      "title": "Unit costs and squad HP for all four factions",
-      "desc": "Every unit's cost, health and recruitment requirement in Skirmish and multiplayer.",
-      "href": "unit-costs.html"
-    },
-    {
-      "tag": "COUNTER",
-      "title": "How to beat Necrons",
-      "desc": "Pull them off the Power Matrix, kill Tomb Pylons, and a plan for each faction.",
-      "href": "beat-necrons.html"
-    },
-    {
-      "tag": "COUNTER",
-      "title": "How to counter the Ork early rush",
-      "desc": "The first four minutes, the threat table and four rules that work for any faction.",
-      "href": "ork-rush.html"
-    },
-    {
-      "tag": "BUYING",
-      "title": "Commander vs Standard Edition",
-      "desc": "Price, early unlock and the two 2027 expansions — which edition is actually worth it.",
-      "href": "editions.html"
-    }
-  ],
-  "quickAnswers": [
-    {
-      "q": "What order should I play the Dawn of War IV campaigns?",
-      "a": "Prologue first, then Orks, Adeptus Mechanicus, Necrons, and Space Marines last. This preserves the story and makes the Space Marine finale land properly."
-    },
-    {
-      "q": "Which faction is easiest for a beginner?",
-      "a": "Orks. Their units and buildings are the cheapest in the game, and almost any Ork infantry can build. Space Marines are the opposite — fewer, expensive units where every loss hurts."
-    },
-    {
-      "q": "How do I fix Dawn of War IV crashing on launch?",
-      "a": "Install the Day 1 Patch first — it fixes an unexpected error in skirmish and multiplayer. Then verify game files, update your GPU driver, and check you meet the 16 GB RAM / 6 GB VRAM / SSD minimum."
-    },
-    {
-      "q": "Why does Dawn of War IV run slowly in big battles?",
-      "a": "The game is CPU-limited and uses Unity with DirectX 11, so only a few threads get used. Lower Post Processing, enable DLSS or FSR, and cap your frame rate at 60 externally. More detail on the",
-      "link": {
-        "text": "fixes page",
-        "href": "fixes.html"
-      }
-    },
-    {
-      "q": "Is co-op available in the campaign?",
-      "a": "Yes. All four campaigns support two-player online co-op, though campaign progress is saved for the host only."
-    }
-  ],
-  "faqPage": [
-    {
-      "q": "When did Dawn of War IV release?",
-      "a": "December 3, 2026 worldwide. Commander Edition owners could play from November 30, 2026, and received Hotfix 1.0.3 on December 1."
-    },
-    {
-      "q": "What platforms is it on?",
-      "a": "PC at launch, published by Deep Silver / PLAION and developed by KING Art."
-    },
-    {
-      "q": "What is the correct campaign order?",
-      "a": "Prologue, then Orks, Adeptus Mechanicus, Necrons, and Space Marines last. This preserves the story and avoids spoilers. See the",
-      "link": {
-        "text": "campaign guide",
-        "href": "campaign.html"
-      }
-    },
-    {
-      "q": "How many missions are there?",
-      "a": "Over 70 missions across four faction campaigns and a two-mission prologue. Each campaign branches into two paths, so one playthrough does not show everything."
-    },
-    {
-      "q": "What factions are in the game?",
-      "a": "Space Marines (Blood Ravens and Dark Angels), Orks, Necrons and Adeptus Mechanicus. Tyranids, Eldar and Chaos are not in the game at launch."
-    },
-    {
-      "q": "Which faction is easiest for beginners?",
-      "a": "Orks. Their units and buildings are the cheapest and almost any Ork infantry can build. Space Marines are the opposite — fewer, expensive units where every loss hurts."
-    },
-    {
-      "q": "Does Dawn of War IV have co-op?",
-      "a": "Yes. All four campaigns support two-player online co-op, though campaign progress is saved for the host only."
-    },
-    {
-      "q": "Is there skirmish or multiplayer?",
-      "a": "Yes. The game includes Last Stand, Skirmish and multiplayer modes alongside the campaigns."
-    },
-    {
-      "q": "How do I fix Connection Error 32?",
-      "a": "Restart Steam, install the Day 1 Patch and make sure every player has the same version. It is a synchronization error on the game side, not your internet. More in the",
-      "link": {
-        "text": "fixes guide",
-        "href": "fixes.html"
-      }
-    },
-    {
-      "q": "Why is the game running slowly?",
-      "a": "It is mainly CPU-limited and uses Unity with DirectX 11. Lower Post Processing, use DLSS or FSR, update drivers and cap the frame rate externally."
-    },
-    {
-      "q": "What are the minimum system requirements?",
-      "a": "Windows 11 64-bit, Intel Core i5-10600K or Ryzen 5 2600X, 16 GB RAM, GTX 1660 or RX 5700 with more than 6 GB VRAM, and a 125 GB SSD."
-    },
-    {
-      "q": "Is Steam Deck supported?",
-      "a": "No. Steam marks the game as unsupported on Steam Deck."
-    },
-    {
-      "q": "Is this site official?",
-      "a": "No. Dawn of War IV Guides is an independent fan resource and is not affiliated with KING Art, Deep Silver, PLAION or Games Workshop."
-    }
-  ],
-  "campaignAtAGlance": {
-    "columns": [
-      "Campaign",
-      "Missions",
-      "You command",
-      "Best for"
-    ],
-    "rows": [
-      [
-        "Prologue",
-        "2",
-        "Astra Militarum",
-        "Learning the interface"
-      ],
-      [
-        "Orks",
-        "~18 (about 14–15 per run)",
-        "Gorgutz, Guzcutta",
-        "First full campaign, easiest faction"
-      ],
-      [
-        "Adeptus Mechanicus",
-        "Branching",
-        "Nulpherus-1, Sek-Ix-23, Potentia Delta-9",
-        "Players who like positioning"
-      ],
-      [
-        "Necrons",
-        "Branching",
-        "Thothmek, Ahmnok",
-        "Playing the patient, defensive side"
-      ],
-      [
-        "Space Marines",
-        "Branching",
-        "Cyrus, Orion, Ezrael, Astoran",
-        "The story payoff"
-      ]
-    ]
+ "_readme": "本地内容数据文件。改完保存后刷新页面即可看到新内容（本地预览建议按 Command+Shift+R 强制刷新）。字段说明：homeCards = 首页 Start here 四张卡；strategyCards = 首页 Multiplayer & strategy 卡片；quickAnswers = 首页 Quick answers；faqPage = FAQ 页面的问答；campaignAtAGlance = 战役速览表格；related = 每篇文章底部的相关阅读。卡片字段 tag/title/desc/href；问答字段 q/a，可选 link.text + link.href；表格 columns + rows；related 里每个条目是 [文件名, 小标签, 标题]。如果 JSON 写错或某个字段被删掉，页面会自动继续显示 HTML 里原有的兜底内容，不会空白。不要改字段名，只改引号里的文字即可。",
+ "version": 1,
+ "homeCards": [
+  {
+   "tag": "CAMPAIGN",
+   "title": "Campaign order and prologue: what to play first",
+   "desc": "Four faction campaigns, 70+ missions, two branches each. The correct play order, what the prologue teaches, and where co-op fits.",
+   "href": "campaign.html"
   },
-  "related": {
-    "campaign.html": [
-      [
-        "campaign-tracker.html",
-        "Interactive",
-        "Progress tracker"
-      ],
-      [
-        "coop.html",
-        "Campaign",
-        "Campaign co-op"
-      ],
-      [
-        "factions.html",
-        "Guides",
-        "All four factions"
-      ],
-      [
-        "beginner-tips.html",
-        "Beginners",
-        "20 beginner tips"
-      ],
-      [
-        "editions.html",
-        "Buying",
-        "Which edition to buy"
-      ],
-      [
-        "campaign-tips-prologue.html",
-        "Tips",
-        "Prologue tips"
-      ],
-      [
-        "campaign-tips-orks.html",
-        "Tips",
-        "Ork campaign tips"
-      ],
-      [
-        "campaign-tips-space-marines.html",
-        "Tips",
-        "Finale tips"
-      ]
-    ],
-    "factions.html": [
-      [
-        "faction-quiz.html",
-        "Interactive",
-        "Faction quiz"
-      ],
-      [
-        "faction-picker.html",
-        "Factions",
-        "Which faction to pick"
-      ],
-      [
-        "resources-explained.html",
-        "Economy",
-        "Resources explained"
-      ],
-      [
-        "unit-costs.html",
-        "Data",
-        "Unit costs & HP"
-      ],
-      [
-        "beginner-tips.html",
-        "Beginners",
-        "20 beginner tips"
-      ],
-      [
-        "play-orks.html",
-        "Faction",
-        "Play Orks"
-      ],
-      [
-        "play-space-marines.html",
-        "Faction",
-        "Play Space Marines"
-      ],
-      [
-        "play-necrons.html",
-        "Faction",
-        "Play Necrons"
-      ],
-      [
-        "play-admech.html",
-        "Faction",
-        "Play AdMech"
-      ]
-    ],
-    "resources-explained.html": [
-      [
-        "unit-costs.html",
-        "Data",
-        "Unit costs & HP"
-      ],
-      [
-        "factions.html",
-        "Guides",
-        "All four factions"
-      ],
-      [
-        "ork-rush.html",
-        "Counters",
-        "Counter the Ork rush"
-      ]
-    ],
-    "unit-costs.html": [
-      [
-        "resources-explained.html",
-        "Economy",
-        "Resources explained"
-      ],
-      [
-        "factions.html",
-        "Guides",
-        "All four factions"
-      ],
-      [
-        "beat-necrons.html",
-        "Counters",
-        "Beat Necrons"
-      ],
-      [
-        "units-orks.html",
-        "Units",
-        "Ork units"
-      ],
-      [
-        "units-space-marines.html",
-        "Units",
-        "Space Marine units"
-      ],
-      [
-        "units-necrons.html",
-        "Units",
-        "Necron units"
-      ],
-      [
-        "units-admech.html",
-        "Units",
-        "AdMech units"
-      ]
-    ],
-    "beat-necrons.html": [
-      [
-        "ork-rush.html",
-        "Counters",
-        "Counter the Ork rush"
-      ],
-      [
-        "resources-explained.html",
-        "Economy",
-        "Resources explained"
-      ],
-      [
-        "factions.html",
-        "Guides",
-        "All four factions"
-      ]
-    ],
-    "ork-rush.html": [
-      [
-        "beat-necrons.html",
-        "Counters",
-        "Beat Necrons"
-      ],
-      [
-        "beginner-tips.html",
-        "Beginners",
-        "20 beginner tips"
-      ],
-      [
-        "factions.html",
-        "Guides",
-        "All four factions"
-      ]
-    ],
-    "editions.html": [
-      [
-        "campaign.html",
-        "Guides",
-        "Campaign order"
-      ],
-      [
-        "faq.html",
-        "Help",
-        "FAQ"
-      ],
-      [
-        "beginner-tips.html",
-        "Beginners",
-        "20 beginner tips"
-      ]
-    ],
-    "fixes.html": [
-      [
-        "performance-settings.html",
-        "Performance",
-        "Graphics settings explained"
-      ],
-      [
-        "faq.html",
-        "Help",
-        "FAQ"
-      ],
-      [
-        "beginner-tips.html",
-        "Beginners",
-        "20 beginner tips"
-      ],
-      [
-        "campaign.html",
-        "Guides",
-        "Campaign order"
-      ]
-    ],
-    "beginner-tips.html": [
-      [
-        "learning-path.html",
-        "Start here",
-        "Learning path"
-      ],
-      [
-        "melee-retreat.html",
-        "Strategy",
-        "Melee & retreat"
-      ],
-      [
-        "first-hour.html",
-        "Beginners",
-        "Your first hour"
-      ],
-      [
-        "campaign.html",
-        "Guides",
-        "Campaign order"
-      ],
-      [
-        "factions.html",
-        "Guides",
-        "All four factions"
-      ],
-      [
-        "resources-explained.html",
-        "Economy",
-        "Resources explained"
-      ]
-    ],
-    "faq.html": [
-      [
-        "fixes.html",
-        "Support",
-        "Fixes & performance"
-      ],
-      [
-        "campaign.html",
-        "Guides",
-        "Campaign order"
-      ],
-      [
-        "factions.html",
-        "Guides",
-        "All four factions"
-      ]
-    ],
-    "glossary.html": [
-      [
-        "resources-explained.html",
-        "Economy",
-        "Resources explained"
-      ],
-      [
-        "beginner-tips.html",
-        "Beginners",
-        "20 beginner tips"
-      ],
-      [
-        "factions.html",
-        "Guides",
-        "All four factions"
-      ]
-    ],
-    "first-hour.html": [
-      [
-        "learning-path.html",
-        "Start here",
-        "Learning path"
-      ],
-      [
-        "beginner-tips.html",
-        "Beginners",
-        "20 beginner tips"
-      ],
-      [
-        "campaign.html",
-        "Campaign",
-        "Campaign order"
-      ],
-      [
-        "faction-picker.html",
-        "Factions",
-        "Which faction to pick"
-      ]
-    ],
-    "coop.html": [
-      [
-        "campaign.html",
-        "Campaign",
-        "Campaign order"
-      ],
-      [
-        "faq.html",
-        "Help",
-        "FAQ"
-      ],
-      [
-        "first-hour.html",
-        "Beginners",
-        "Your first hour"
-      ]
-    ],
-    "faction-picker.html": [
-      [
-        "learning-path.html",
-        "Start here",
-        "Learning path"
-      ],
-      [
-        "faction-quiz.html",
-        "Interactive",
-        "Faction quiz"
-      ],
-      [
-        "factions.html",
-        "Guides",
-        "All four factions"
-      ],
-      [
-        "unit-costs.html",
-        "Data",
-        "Unit costs & HP"
-      ],
-      [
-        "first-hour.html",
-        "Beginners",
-        "Your first hour"
-      ]
-    ],
-    "performance-settings.html": [
-      [
-        "fixes.html",
-        "Support",
-        "Fixes & performance"
-      ],
-      [
-        "patches.html",
-        "Updates",
-        "Patch tracker"
-      ],
-      [
-        "faq.html",
-        "Help",
-        "FAQ"
-      ]
-    ],
-    "reading-the-battle.html": [
-      [
-        "pick-your-fight.html",
-        "Strategy",
-        "Picking your fights"
-      ],
-      [
-        "melee-retreat.html",
-        "Strategy",
-        "Melee & retreat"
-      ],
-      [
-        "mistakes.html",
-        "Strategy",
-        "7 losing mistakes"
-      ],
-      [
-        "resources-explained.html",
-        "Economy",
-        "Resources explained"
-      ],
-      [
-        "unit-costs.html",
-        "Data",
-        "Unit costs & HP"
-      ]
-    ],
-    "mistakes.html": [
-      [
-        "reading-the-battle.html",
-        "Strategy",
-        "Read the battle"
-      ]
-    ],
-    "melee-retreat.html": [
-      [
-        "beginner-tips.html",
-        "Beginners",
-        "20 beginner tips"
-      ],
-      [
-        "reading-the-battle.html",
-        "Strategy",
-        "Read the battle"
-      ],
-      [
-        "pick-your-fight.html",
-        "Strategy",
-        "Picking your fights"
-      ],
-      [
-        "faction-picker.html",
-        "Factions",
-        "Which faction to pick"
-      ]
-    ],
-    "pick-your-fight.html": [
-      [
-        "reading-the-battle.html",
-        "Strategy",
-        "Read the battle"
-      ],
-      [
-        "melee-retreat.html",
-        "Strategy",
-        "Melee & retreat"
-      ],
-      [
-        "ork-rush.html",
-        "Counters",
-        "Counter the Ork rush"
-      ],
-      [
-        "mistakes.html",
-        "Strategy",
-        "7 losing mistakes"
-      ]
-    ],
-    "faction-quiz.html": [
-      [
-        "factions.html",
-        "Guides",
-        "All four factions"
-      ],
-      [
-        "faction-picker.html",
-        "Factions",
-        "Which faction to pick"
-      ],
-      [
-        "first-hour.html",
-        "Beginners",
-        "Your first hour"
-      ]
-    ],
-    "campaign-tracker.html": [
-      [
-        "campaign.html",
-        "Campaign",
-        "Campaign order"
-      ],
-      [
-        "faction-quiz.html",
-        "Interactive",
-        "Faction quiz"
-      ],
-      [
-        "coop.html",
-        "Campaign",
-        "Campaign co-op"
-      ]
-    ],
-    "learning-path.html": [
-      [
-        "first-hour.html",
-        "Start here",
-        "Your first hour"
-      ],
-      [
-        "faction-quiz.html",
-        "Interactive",
-        "Faction quiz"
-      ],
-      [
-        "economy-habits.html",
-        "Economy",
-        "Economy habits"
-      ]
-    ],
-    "economy-habits.html": [
-      [
-        "learning-path.html",
-        "Start here",
-        "Learning path"
-      ],
-      [
-        "resources-explained.html",
-        "Economy",
-        "Resources explained"
-      ],
-      [
-        "first-multiplayer.html",
-        "Multiplayer",
-        "First multiplayer match"
-      ]
-    ],
-    "scouting.html": [
-      [
-        "reading-the-battle.html",
-        "Strategy",
-        "Read the battle"
-      ],
-      [
-        "army-control.html",
-        "Strategy",
-        "Army control"
-      ],
-      [
-        "learning-path.html",
-        "Start here",
-        "Learning path"
-      ]
-    ],
-    "army-control.html": [
-      [
-        "reading-the-battle.html",
-        "Strategy",
-        "Read the battle"
-      ],
-      [
-        "scouting.html",
-        "Strategy",
-        "Scouting"
-      ],
-      [
-        "melee-retreat.html",
-        "Strategy",
-        "Melee & retreat"
-      ]
-    ],
-    "first-multiplayer.html": [
-      [
-        "learning-path.html",
-        "Start here",
-        "Learning path"
-      ],
-      [
-        "faction-quiz.html",
-        "Interactive",
-        "Faction quiz"
-      ],
-      [
-        "economy-habits.html",
-        "Economy",
-        "Economy habits"
-      ]
-    ],
-    "play-orks.html": [
-      [
-        "faction-quiz.html",
-        "Interactive",
-        "Faction quiz"
-      ],
-      [
-        "ork-rush.html",
-        "Counters",
-        "Counter the Ork rush"
-      ],
-      [
-        "play-space-marines.html",
-        "Faction",
-        "Play Space Marines"
-      ]
-    ],
-    "play-space-marines.html": [
-      [
-        "unit-costs.html",
-        "Data",
-        "Unit costs & HP"
-      ],
-      [
-        "play-orks.html",
-        "Faction",
-        "Play Orks"
-      ],
-      [
-        "beat-necrons.html",
-        "Counters",
-        "Beat Necrons"
-      ]
-    ],
-    "play-necrons.html": [
-      [
-        "beat-necrons.html",
-        "Counters",
-        "Beat Necrons"
-      ],
-      [
-        "play-space-marines.html",
-        "Faction",
-        "Play Space Marines"
-      ],
-      [
-        "factions.html",
-        "Guides",
-        "All four factions"
-      ]
-    ],
-    "play-admech.html": [
-      [
-        "resources-explained.html",
-        "Economy",
-        "Resources explained"
-      ],
-      [
-        "factions.html",
-        "Guides",
-        "All four factions"
-      ],
-      [
-        "play-necrons.html",
-        "Faction",
-        "Play Necrons"
-      ]
-    ],
-    "last-stand.html": [
-      [
-        "skirmish-setup.html",
-        "Practice",
-        "Skirmish setup"
-      ],
-      [
-        "editions.html",
-        "Buying",
-        "Which edition"
-      ],
-      [
-        "patches.html",
-        "Updates",
-        "Patch tracker"
-      ]
-    ],
-    "skirmish-setup.html": [
-      [
-        "first-multiplayer.html",
-        "Multiplayer",
-        "First multiplayer match"
-      ],
-      [
-        "faction-quiz.html",
-        "Interactive",
-        "Faction quiz"
-      ],
-      [
-        "learning-path.html",
-        "Start here",
-        "Learning path"
-      ]
-    ],
-    "units-orks.html": [
-      [
-        "unit-costs.html",
-        "Data",
-        "Unit costs"
-      ],
-      [
-        "play-orks.html",
-        "Faction",
-        "Play Orks"
-      ],
-      [
-        "campaign-tips-orks.html",
-        "Campaign",
-        "Ork campaign"
-      ]
-    ],
-    "units-space-marines.html": [
-      [
-        "unit-costs.html",
-        "Data",
-        "Unit costs"
-      ],
-      [
-        "play-space-marines.html",
-        "Faction",
-        "Play Space Marines"
-      ],
-      [
-        "campaign-tips-space-marines.html",
-        "Campaign",
-        "Space Marine finale"
-      ]
-    ],
-    "units-necrons.html": [
-      [
-        "unit-costs.html",
-        "Data",
-        "Unit costs"
-      ],
-      [
-        "play-necrons.html",
-        "Faction",
-        "Play Necrons"
-      ],
-      [
-        "beat-necrons.html",
-        "Counters",
-        "Beat Necrons"
-      ]
-    ],
-    "units-admech.html": [
-      [
-        "unit-costs.html",
-        "Data",
-        "Unit costs"
-      ],
-      [
-        "play-admech.html",
-        "Faction",
-        "Play AdMech"
-      ],
-      [
-        "resources-explained.html",
-        "Economy",
-        "Resources"
-      ]
-    ],
-    "recovery-rush.html": [
-      [
-        "ork-rush.html",
-        "Counters",
-        "Ork rush"
-      ],
-      [
-        "recovery-lategame.html",
-        "Review",
-        "Time against you"
-      ],
-      [
-        "pick-your-fight.html",
-        "Strategy",
-        "Picking fights"
-      ]
-    ],
-    "recovery-lategame.html": [
-      [
-        "recovery-rush.html",
-        "Review",
-        "Recover from a rush"
-      ],
-      [
-        "play-necrons.html",
-        "Faction",
-        "Play Necrons"
-      ],
-      [
-        "beat-necrons.html",
-        "Counters",
-        "Beat Necrons"
-      ]
-    ],
-    "recovery-tugofwar.html": [
-      [
-        "recovery-rush.html",
-        "Review",
-        "Recover from a rush"
-      ],
-      [
-        "economy-habits.html",
-        "Economy",
-        "Economy habits"
-      ],
-      [
-        "pick-your-fight.html",
-        "Strategy",
-        "Picking fights"
-      ]
-    ],
-    "campaign-tips-prologue.html": [
-      [
-        "campaign.html",
-        "Campaign",
-        "Campaign order"
-      ],
-      [
-        "first-hour.html",
-        "Beginners",
-        "Your first hour"
-      ],
-      [
-        "campaign-tips-orks.html",
-        "Campaign",
-        "Ork campaign"
-      ]
-    ],
-    "campaign-tips-orks.html": [
-      [
-        "campaign.html",
-        "Campaign",
-        "Campaign order"
-      ],
-      [
-        "play-orks.html",
-        "Faction",
-        "Play Orks"
-      ],
-      [
-        "campaign-tips-admech.html",
-        "Campaign",
-        "AdMech campaign"
-      ]
-    ],
-    "campaign-tips-admech.html": [
-      [
-        "campaign.html",
-        "Campaign",
-        "Campaign order"
-      ],
-      [
-        "play-admech.html",
-        "Faction",
-        "Play AdMech"
-      ],
-      [
-        "campaign-tips-necrons.html",
-        "Campaign",
-        "Necron campaign"
-      ]
-    ],
-    "campaign-tips-necrons.html": [
-      [
-        "campaign.html",
-        "Campaign",
-        "Campaign order"
-      ],
-      [
-        "play-necrons.html",
-        "Faction",
-        "Play Necrons"
-      ],
-      [
-        "campaign-tips-space-marines.html",
-        "Campaign",
-        "Space Marine finale"
-      ]
-    ],
-    "campaign-tips-space-marines.html": [
-      [
-        "campaign.html",
-        "Campaign",
-        "Campaign order"
-      ],
-      [
-        "play-space-marines.html",
-        "Faction",
-        "Play Space Marines"
-      ],
-      [
-        "learning-path.html",
-        "Start here",
-        "Learning path"
-      ]
-    ]
+  {
+   "tag": "FACTIONS",
+   "title": "All four factions and how each one plays",
+   "desc": "Space Marines, Orks, Necrons and Adeptus Mechanicus — commanders, economy, signature mechanics and which is easiest to learn.",
+   "href": "factions.html"
+  },
+  {
+   "tag": "FIXES",
+   "title": "Connection Error 32, crashes and low FPS: fixed",
+   "desc": "Launch-week solutions that work: Day 1 Patch, driver versions, the settings that stop stutter, and what has no fix yet.",
+   "href": "fixes.html"
+  },
+  {
+   "tag": "BEGINNERS",
+   "title": "20 things to know before your first match",
+   "desc": "Resource points, cover, retreat timing, faction economy — the fundamentals that decide whether you win or get steamrolled.",
+   "href": "beginner-tips.html"
   }
+ ],
+ "strategyCards": [
+  {
+   "tag": "ECONOMY",
+   "title": "Resources explained: Requisition, Power, Waaagh & Dominion",
+   "desc": "Income rates, supply cost and every point upgrade by faction, with exact numbers.",
+   "href": "resources-explained.html"
+  },
+  {
+   "tag": "DATA",
+   "title": "Unit costs and squad HP for all four factions",
+   "desc": "Every unit's cost, health and recruitment requirement in Skirmish and multiplayer.",
+   "href": "unit-costs.html"
+  },
+  {
+   "tag": "COUNTER",
+   "title": "How to beat Necrons",
+   "desc": "Pull them off the Power Matrix, kill Tomb Pylons, and a plan for each faction.",
+   "href": "beat-necrons.html"
+  },
+  {
+   "tag": "COUNTER",
+   "title": "How to counter the Ork early rush",
+   "desc": "The first four minutes, the threat table and four rules that work for any faction.",
+   "href": "ork-rush.html"
+  },
+  {
+   "tag": "BUYING",
+   "title": "Commander vs Standard Edition",
+   "desc": "Price, early unlock and the two 2027 expansions — which edition is actually worth it.",
+   "href": "editions.html"
+  }
+ ],
+ "quickAnswers": [
+  {
+   "q": "What order should I play the Dawn of War IV campaigns?",
+   "a": "Prologue first, then Orks, Adeptus Mechanicus, Necrons, and Space Marines last. This preserves the story and makes the Space Marine finale land properly."
+  },
+  {
+   "q": "Which faction is easiest for a beginner?",
+   "a": "Orks. Their units and buildings are the cheapest in the game, and almost any Ork infantry can build. Space Marines are the opposite — fewer, expensive units where every loss hurts."
+  },
+  {
+   "q": "How do I fix Dawn of War IV crashing on launch?",
+   "a": "Install the Day 1 Patch first — it fixes an unexpected error in skirmish and multiplayer. Then verify game files, update your GPU driver, and check you meet the 16 GB RAM / 6 GB VRAM / SSD minimum."
+  },
+  {
+   "q": "Why does Dawn of War IV run slowly in big battles?",
+   "a": "The game is CPU-limited and uses Unity with DirectX 11, so only a few threads get used. Lower Post Processing, enable DLSS or FSR, and cap your frame rate at 60 externally. More detail on the",
+   "link": {
+    "text": "fixes page",
+    "href": "fixes.html"
+   }
+  },
+  {
+   "q": "Is co-op available in the campaign?",
+   "a": "Yes. All four campaigns support two-player online co-op, though campaign progress is saved for the host only."
+  }
+ ],
+ "faqPage": [
+  {
+   "q": "When did Dawn of War IV release?",
+   "a": "December 3, 2026 worldwide. Commander Edition owners could play from November 30, 2026, and received Hotfix 1.0.3 on December 1."
+  },
+  {
+   "q": "What platforms is it on?",
+   "a": "PC at launch, published by Deep Silver / PLAION and developed by KING Art."
+  },
+  {
+   "q": "What is the correct campaign order?",
+   "a": "Prologue, then Orks, Adeptus Mechanicus, Necrons, and Space Marines last. This preserves the story and avoids spoilers. See the",
+   "link": {
+    "text": "campaign guide",
+    "href": "campaign.html"
+   }
+  },
+  {
+   "q": "How many missions are there?",
+   "a": "Over 70 missions across four faction campaigns and a two-mission prologue. Each campaign branches into two paths, so one playthrough does not show everything."
+  },
+  {
+   "q": "What factions are in the game?",
+   "a": "Space Marines (Blood Ravens and Dark Angels), Orks, Necrons and Adeptus Mechanicus. Tyranids, Eldar and Chaos are not in the game at launch."
+  },
+  {
+   "q": "Which faction is easiest for beginners?",
+   "a": "Orks. Their units and buildings are the cheapest and almost any Ork infantry can build. Space Marines are the opposite — fewer, expensive units where every loss hurts."
+  },
+  {
+   "q": "Does Dawn of War IV have co-op?",
+   "a": "Yes. All four campaigns support two-player online co-op, though campaign progress is saved for the host only."
+  },
+  {
+   "q": "Is there skirmish or multiplayer?",
+   "a": "Yes. The game includes Last Stand, Skirmish and multiplayer modes alongside the campaigns."
+  },
+  {
+   "q": "How do I fix Connection Error 32?",
+   "a": "Restart Steam, install the Day 1 Patch and make sure every player has the same version. It is a synchronization error on the game side, not your internet. More in the",
+   "link": {
+    "text": "fixes guide",
+    "href": "fixes.html"
+   }
+  },
+  {
+   "q": "Why is the game running slowly?",
+   "a": "It is mainly CPU-limited and uses Unity with DirectX 11. Lower Post Processing, use DLSS or FSR, update drivers and cap the frame rate externally."
+  },
+  {
+   "q": "What are the minimum system requirements?",
+   "a": "Windows 11 64-bit, Intel Core i5-10600K or Ryzen 5 2600X, 16 GB RAM, GTX 1660 or RX 5700 with more than 6 GB VRAM, and a 125 GB SSD."
+  },
+  {
+   "q": "Is Steam Deck supported?",
+   "a": "No. Steam marks the game as unsupported on Steam Deck."
+  },
+  {
+   "q": "Is this site official?",
+   "a": "No. Dawn of War IV Guides is an independent fan resource and is not affiliated with KING Art, Deep Silver, PLAION or Games Workshop."
+  }
+ ],
+ "campaignAtAGlance": {
+  "columns": [
+   "Campaign",
+   "Missions",
+   "You command",
+   "Best for"
+  ],
+  "rows": [
+   [
+    "Prologue",
+    "2",
+    "Astra Militarum",
+    "Learning the interface"
+   ],
+   [
+    "Orks",
+    "~18 (about 14–15 per run)",
+    "Gorgutz, Guzcutta",
+    "First full campaign, easiest faction"
+   ],
+   [
+    "Adeptus Mechanicus",
+    "Branching",
+    "Nulpherus-1, Sek-Ix-23, Potentia Delta-9",
+    "Players who like positioning"
+   ],
+   [
+    "Necrons",
+    "Branching",
+    "Thothmek, Ahmnok",
+    "Playing the patient, defensive side"
+   ],
+   [
+    "Space Marines",
+    "Branching",
+    "Cyrus, Orion, Ezrael, Astoran",
+    "The story payoff"
+   ]
+  ]
+ },
+ "related": {
+  "campaign.html": [
+   [
+    "campaign-tracker.html",
+    "Interactive",
+    "Progress tracker"
+   ],
+   [
+    "coop.html",
+    "Campaign",
+    "Campaign co-op"
+   ],
+   [
+    "factions.html",
+    "Guides",
+    "All four factions"
+   ],
+   [
+    "beginner-tips.html",
+    "Beginners",
+    "20 beginner tips"
+   ],
+   [
+    "editions.html",
+    "Buying",
+    "Which edition to buy"
+   ],
+   [
+    "campaign-tips-prologue.html",
+    "Tips",
+    "Prologue tips"
+   ],
+   [
+    "campaign-tips-orks.html",
+    "Tips",
+    "Ork campaign tips"
+   ],
+   [
+    "campaign-tips-space-marines.html",
+    "Tips",
+    "Finale tips"
+   ]
+  ],
+  "factions.html": [
+   [
+    "faction-quiz.html",
+    "Interactive",
+    "Faction quiz"
+   ],
+   [
+    "faction-picker.html",
+    "Factions",
+    "Which faction to pick"
+   ],
+   [
+    "resources-explained.html",
+    "Economy",
+    "Resources explained"
+   ],
+   [
+    "unit-costs.html",
+    "Data",
+    "Unit costs & HP"
+   ],
+   [
+    "beginner-tips.html",
+    "Beginners",
+    "20 beginner tips"
+   ],
+   [
+    "play-orks.html",
+    "Faction",
+    "Play Orks"
+   ],
+   [
+    "play-space-marines.html",
+    "Faction",
+    "Play Space Marines"
+   ],
+   [
+    "play-necrons.html",
+    "Faction",
+    "Play Necrons"
+   ],
+   [
+    "play-admech.html",
+    "Faction",
+    "Play AdMech"
+   ],
+   [
+    "beat-admech.html",
+    "Counter",
+    "Beat Mechanicus"
+   ]
+  ],
+  "resources-explained.html": [
+   [
+    "unit-costs.html",
+    "Data",
+    "Unit costs & HP"
+   ],
+   [
+    "factions.html",
+    "Guides",
+    "All four factions"
+   ],
+   [
+    "ork-rush.html",
+    "Counters",
+    "Counter the Ork rush"
+   ]
+  ],
+  "unit-costs.html": [
+   [
+    "resources-explained.html",
+    "Economy",
+    "Resources explained"
+   ],
+   [
+    "factions.html",
+    "Guides",
+    "All four factions"
+   ],
+   [
+    "beat-necrons.html",
+    "Counters",
+    "Beat Necrons"
+   ],
+   [
+    "units-orks.html",
+    "Units",
+    "Ork units"
+   ],
+   [
+    "units-space-marines.html",
+    "Units",
+    "Space Marine units"
+   ],
+   [
+    "units-necrons.html",
+    "Units",
+    "Necron units"
+   ],
+   [
+    "units-admech.html",
+    "Units",
+    "AdMech units"
+   ]
+  ],
+  "beat-necrons.html": [
+   [
+    "ork-rush.html",
+    "Counters",
+    "Counter the Ork rush"
+   ],
+   [
+    "resources-explained.html",
+    "Economy",
+    "Resources explained"
+   ],
+   [
+    "factions.html",
+    "Guides",
+    "All four factions"
+   ],
+   [
+    "beat-space-marines.html",
+    "Counter",
+    "Beat Space Marines"
+   ]
+  ],
+  "ork-rush.html": [
+   [
+    "beat-necrons.html",
+    "Counters",
+    "Beat Necrons"
+   ],
+   [
+    "beginner-tips.html",
+    "Beginners",
+    "20 beginner tips"
+   ],
+   [
+    "factions.html",
+    "Guides",
+    "All four factions"
+   ],
+   [
+    "beat-admech.html",
+    "Counter",
+    "Beat Mechanicus"
+   ]
+  ],
+  "editions.html": [
+   [
+    "campaign.html",
+    "Guides",
+    "Campaign order"
+   ],
+   [
+    "faq.html",
+    "Help",
+    "FAQ"
+   ],
+   [
+    "beginner-tips.html",
+    "Beginners",
+    "20 beginner tips"
+   ]
+  ],
+  "fixes.html": [
+   [
+    "performance-settings.html",
+    "Performance",
+    "Graphics settings explained"
+   ],
+   [
+    "faq.html",
+    "Help",
+    "FAQ"
+   ],
+   [
+    "beginner-tips.html",
+    "Beginners",
+    "20 beginner tips"
+   ],
+   [
+    "campaign.html",
+    "Guides",
+    "Campaign order"
+   ]
+  ],
+  "beginner-tips.html": [
+   [
+    "learning-path.html",
+    "Start here",
+    "Learning path"
+   ],
+   [
+    "melee-retreat.html",
+    "Strategy",
+    "Melee & retreat"
+   ],
+   [
+    "first-hour.html",
+    "Beginners",
+    "Your first hour"
+   ],
+   [
+    "campaign.html",
+    "Guides",
+    "Campaign order"
+   ],
+   [
+    "factions.html",
+    "Guides",
+    "All four factions"
+   ],
+   [
+    "resources-explained.html",
+    "Economy",
+    "Resources explained"
+   ]
+  ],
+  "faq.html": [
+   [
+    "fixes.html",
+    "Support",
+    "Fixes & performance"
+   ],
+   [
+    "campaign.html",
+    "Guides",
+    "Campaign order"
+   ],
+   [
+    "factions.html",
+    "Guides",
+    "All four factions"
+   ]
+  ],
+  "glossary.html": [
+   [
+    "resources-explained.html",
+    "Economy",
+    "Resources explained"
+   ],
+   [
+    "beginner-tips.html",
+    "Beginners",
+    "20 beginner tips"
+   ],
+   [
+    "factions.html",
+    "Guides",
+    "All four factions"
+   ]
+  ],
+  "first-hour.html": [
+   [
+    "learning-path.html",
+    "Start here",
+    "Learning path"
+   ],
+   [
+    "beginner-tips.html",
+    "Beginners",
+    "20 beginner tips"
+   ],
+   [
+    "campaign.html",
+    "Campaign",
+    "Campaign order"
+   ],
+   [
+    "faction-picker.html",
+    "Factions",
+    "Which faction to pick"
+   ]
+  ],
+  "coop.html": [
+   [
+    "campaign.html",
+    "Campaign",
+    "Campaign order"
+   ],
+   [
+    "faq.html",
+    "Help",
+    "FAQ"
+   ],
+   [
+    "first-hour.html",
+    "Beginners",
+    "Your first hour"
+   ]
+  ],
+  "faction-picker.html": [
+   [
+    "learning-path.html",
+    "Start here",
+    "Learning path"
+   ],
+   [
+    "faction-quiz.html",
+    "Interactive",
+    "Faction quiz"
+   ],
+   [
+    "factions.html",
+    "Guides",
+    "All four factions"
+   ],
+   [
+    "unit-costs.html",
+    "Data",
+    "Unit costs & HP"
+   ],
+   [
+    "first-hour.html",
+    "Beginners",
+    "Your first hour"
+   ]
+  ],
+  "performance-settings.html": [
+   [
+    "fixes.html",
+    "Support",
+    "Fixes & performance"
+   ],
+   [
+    "patches.html",
+    "Updates",
+    "Patch tracker"
+   ],
+   [
+    "faq.html",
+    "Help",
+    "FAQ"
+   ]
+  ],
+  "reading-the-battle.html": [
+   [
+    "pick-your-fight.html",
+    "Strategy",
+    "Picking your fights"
+   ],
+   [
+    "melee-retreat.html",
+    "Strategy",
+    "Melee & retreat"
+   ],
+   [
+    "mistakes.html",
+    "Strategy",
+    "7 losing mistakes"
+   ],
+   [
+    "resources-explained.html",
+    "Economy",
+    "Resources explained"
+   ],
+   [
+    "unit-costs.html",
+    "Data",
+    "Unit costs & HP"
+   ]
+  ],
+  "mistakes.html": [
+   [
+    "reading-the-battle.html",
+    "Strategy",
+    "Read the battle"
+   ]
+  ],
+  "melee-retreat.html": [
+   [
+    "beginner-tips.html",
+    "Beginners",
+    "20 beginner tips"
+   ],
+   [
+    "reading-the-battle.html",
+    "Strategy",
+    "Read the battle"
+   ],
+   [
+    "pick-your-fight.html",
+    "Strategy",
+    "Picking your fights"
+   ],
+   [
+    "faction-picker.html",
+    "Factions",
+    "Which faction to pick"
+   ]
+  ],
+  "pick-your-fight.html": [
+   [
+    "reading-the-battle.html",
+    "Strategy",
+    "Read the battle"
+   ],
+   [
+    "melee-retreat.html",
+    "Strategy",
+    "Melee & retreat"
+   ],
+   [
+    "ork-rush.html",
+    "Counters",
+    "Counter the Ork rush"
+   ],
+   [
+    "mistakes.html",
+    "Strategy",
+    "7 losing mistakes"
+   ]
+  ],
+  "faction-quiz.html": [
+   [
+    "factions.html",
+    "Guides",
+    "All four factions"
+   ],
+   [
+    "faction-picker.html",
+    "Factions",
+    "Which faction to pick"
+   ],
+   [
+    "first-hour.html",
+    "Beginners",
+    "Your first hour"
+   ]
+  ],
+  "campaign-tracker.html": [
+   [
+    "campaign.html",
+    "Campaign",
+    "Campaign order"
+   ],
+   [
+    "faction-quiz.html",
+    "Interactive",
+    "Faction quiz"
+   ],
+   [
+    "coop.html",
+    "Campaign",
+    "Campaign co-op"
+   ]
+  ],
+  "learning-path.html": [
+   [
+    "first-hour.html",
+    "Start here",
+    "Your first hour"
+   ],
+   [
+    "faction-quiz.html",
+    "Interactive",
+    "Faction quiz"
+   ],
+   [
+    "economy-habits.html",
+    "Economy",
+    "Economy habits"
+   ]
+  ],
+  "economy-habits.html": [
+   [
+    "learning-path.html",
+    "Start here",
+    "Learning path"
+   ],
+   [
+    "resources-explained.html",
+    "Economy",
+    "Resources explained"
+   ],
+   [
+    "first-multiplayer.html",
+    "Multiplayer",
+    "First multiplayer match"
+   ]
+  ],
+  "scouting.html": [
+   [
+    "reading-the-battle.html",
+    "Strategy",
+    "Read the battle"
+   ],
+   [
+    "army-control.html",
+    "Strategy",
+    "Army control"
+   ],
+   [
+    "learning-path.html",
+    "Start here",
+    "Learning path"
+   ]
+  ],
+  "army-control.html": [
+   [
+    "reading-the-battle.html",
+    "Strategy",
+    "Read the battle"
+   ],
+   [
+    "scouting.html",
+    "Strategy",
+    "Scouting"
+   ],
+   [
+    "melee-retreat.html",
+    "Strategy",
+    "Melee & retreat"
+   ]
+  ],
+  "first-multiplayer.html": [
+   [
+    "learning-path.html",
+    "Start here",
+    "Learning path"
+   ],
+   [
+    "faction-quiz.html",
+    "Interactive",
+    "Faction quiz"
+   ],
+   [
+    "economy-habits.html",
+    "Economy",
+    "Economy habits"
+   ]
+  ],
+  "play-orks.html": [
+   [
+    "faction-quiz.html",
+    "Interactive",
+    "Faction quiz"
+   ],
+   [
+    "ork-rush.html",
+    "Counters",
+    "Counter the Ork rush"
+   ],
+   [
+    "play-space-marines.html",
+    "Faction",
+    "Play Space Marines"
+   ]
+  ],
+  "play-space-marines.html": [
+   [
+    "unit-costs.html",
+    "Data",
+    "Unit costs & HP"
+   ],
+   [
+    "play-orks.html",
+    "Faction",
+    "Play Orks"
+   ],
+   [
+    "beat-necrons.html",
+    "Counters",
+    "Beat Necrons"
+   ]
+  ],
+  "play-necrons.html": [
+   [
+    "beat-necrons.html",
+    "Counters",
+    "Beat Necrons"
+   ],
+   [
+    "play-space-marines.html",
+    "Faction",
+    "Play Space Marines"
+   ],
+   [
+    "factions.html",
+    "Guides",
+    "All four factions"
+   ]
+  ],
+  "play-admech.html": [
+   [
+    "resources-explained.html",
+    "Economy",
+    "Resources explained"
+   ],
+   [
+    "factions.html",
+    "Guides",
+    "All four factions"
+   ],
+   [
+    "play-necrons.html",
+    "Faction",
+    "Play Necrons"
+   ]
+  ],
+  "last-stand.html": [
+   [
+    "skirmish-setup.html",
+    "Practice",
+    "Skirmish setup"
+   ],
+   [
+    "editions.html",
+    "Buying",
+    "Which edition"
+   ],
+   [
+    "patches.html",
+    "Updates",
+    "Patch tracker"
+   ]
+  ],
+  "skirmish-setup.html": [
+   [
+    "first-multiplayer.html",
+    "Multiplayer",
+    "First multiplayer match"
+   ],
+   [
+    "faction-quiz.html",
+    "Interactive",
+    "Faction quiz"
+   ],
+   [
+    "learning-path.html",
+    "Start here",
+    "Learning path"
+   ]
+  ],
+  "units-orks.html": [
+   [
+    "unit-costs.html",
+    "Data",
+    "Unit costs"
+   ],
+   [
+    "play-orks.html",
+    "Faction",
+    "Play Orks"
+   ],
+   [
+    "campaign-tips-orks.html",
+    "Campaign",
+    "Ork campaign"
+   ]
+  ],
+  "units-space-marines.html": [
+   [
+    "unit-costs.html",
+    "Data",
+    "Unit costs"
+   ],
+   [
+    "play-space-marines.html",
+    "Faction",
+    "Play Space Marines"
+   ],
+   [
+    "campaign-tips-space-marines.html",
+    "Campaign",
+    "Space Marine finale"
+   ]
+  ],
+  "units-necrons.html": [
+   [
+    "unit-costs.html",
+    "Data",
+    "Unit costs"
+   ],
+   [
+    "play-necrons.html",
+    "Faction",
+    "Play Necrons"
+   ],
+   [
+    "beat-necrons.html",
+    "Counters",
+    "Beat Necrons"
+   ]
+  ],
+  "units-admech.html": [
+   [
+    "unit-costs.html",
+    "Data",
+    "Unit costs"
+   ],
+   [
+    "play-admech.html",
+    "Faction",
+    "Play AdMech"
+   ],
+   [
+    "resources-explained.html",
+    "Economy",
+    "Resources"
+   ]
+  ],
+  "recovery-rush.html": [
+   [
+    "ork-rush.html",
+    "Counters",
+    "Ork rush"
+   ],
+   [
+    "recovery-lategame.html",
+    "Review",
+    "Time against you"
+   ],
+   [
+    "pick-your-fight.html",
+    "Strategy",
+    "Picking fights"
+   ]
+  ],
+  "recovery-lategame.html": [
+   [
+    "recovery-rush.html",
+    "Review",
+    "Recover from a rush"
+   ],
+   [
+    "play-necrons.html",
+    "Faction",
+    "Play Necrons"
+   ],
+   [
+    "beat-necrons.html",
+    "Counters",
+    "Beat Necrons"
+   ]
+  ],
+  "recovery-tugofwar.html": [
+   [
+    "recovery-rush.html",
+    "Review",
+    "Recover from a rush"
+   ],
+   [
+    "economy-habits.html",
+    "Economy",
+    "Economy habits"
+   ],
+   [
+    "pick-your-fight.html",
+    "Strategy",
+    "Picking fights"
+   ]
+  ],
+  "campaign-tips-prologue.html": [
+   [
+    "campaign.html",
+    "Campaign",
+    "Campaign order"
+   ],
+   [
+    "first-hour.html",
+    "Beginners",
+    "Your first hour"
+   ],
+   [
+    "campaign-tips-orks.html",
+    "Campaign",
+    "Ork campaign"
+   ]
+  ],
+  "campaign-tips-orks.html": [
+   [
+    "campaign.html",
+    "Campaign",
+    "Campaign order"
+   ],
+   [
+    "play-orks.html",
+    "Faction",
+    "Play Orks"
+   ],
+   [
+    "campaign-tips-admech.html",
+    "Campaign",
+    "AdMech campaign"
+   ]
+  ],
+  "campaign-tips-admech.html": [
+   [
+    "campaign.html",
+    "Campaign",
+    "Campaign order"
+   ],
+   [
+    "play-admech.html",
+    "Faction",
+    "Play AdMech"
+   ],
+   [
+    "campaign-tips-necrons.html",
+    "Campaign",
+    "Necron campaign"
+   ]
+  ],
+  "campaign-tips-necrons.html": [
+   [
+    "campaign.html",
+    "Campaign",
+    "Campaign order"
+   ],
+   [
+    "play-necrons.html",
+    "Faction",
+    "Play Necrons"
+   ],
+   [
+    "campaign-tips-space-marines.html",
+    "Campaign",
+    "Space Marine finale"
+   ]
+  ],
+  "campaign-tips-space-marines.html": [
+   [
+    "campaign.html",
+    "Campaign",
+    "Campaign order"
+   ],
+   [
+    "play-space-marines.html",
+    "Faction",
+    "Play Space Marines"
+   ],
+   [
+    "learning-path.html",
+    "Start here",
+    "Learning path"
+   ]
+  ],
+  "beat-space-marines.html": [
+   [
+    "beat-necrons.html",
+    "Counter",
+    "Beat Necrons"
+   ],
+   [
+    "ork-rush.html",
+    "Counter",
+    "Beat Orks"
+   ],
+   [
+    "beat-admech.html",
+    "Counter",
+    "Beat Mechanicus"
+   ],
+   [
+    "unit-costs.html",
+    "Units",
+    "Unit costs & HP"
+   ],
+   [
+    "factions.html",
+    "Guides",
+    "All four factions"
+   ]
+  ],
+  "beat-admech.html": [
+   [
+    "beat-space-marines.html",
+    "Counter",
+    "Beat Space Marines"
+   ],
+   [
+    "beat-necrons.html",
+    "Counter",
+    "Beat Necrons"
+   ],
+   [
+    "ork-rush.html",
+    "Counter",
+    "Beat Orks"
+   ],
+   [
+    "resources-explained.html",
+    "Economy",
+    "Resources explained"
+   ],
+   [
+    "factions.html",
+    "Guides",
+    "All four factions"
+   ]
+  ]
+ }
 }

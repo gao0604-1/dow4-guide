@@ -60,6 +60,8 @@
     ['first-multiplayer.html', 'From campaign to multiplayer'],
     ['ork-rush.html', 'Counter the Ork rush'],
     ['beat-necrons.html', 'Beating Necrons'],
+    ['beat-space-marines.html', 'Beating Space Marines'],
+    ['beat-admech.html', 'Beating the Mechanicus'],
     ['mistakes.html', '7 losing mistakes'],
     ['skirmish-setup.html', 'Skirmish practice'],
     ['last-stand.html', 'Last Stand mode'],
