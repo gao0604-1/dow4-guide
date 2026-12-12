@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 340" width="900" height="340" role="img" aria-label="Dawn of War IV resource flow">
+  <style>
+    .t{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;fill:#14233a}
+    .s{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;fill:#5c6270;font-size:13px}
+    .box{fill:#fff;stroke:#c7d2e4;stroke-width:2}
+    .line{stroke:#1b4d89;stroke-width:2;fill:none}
+  </style>
+  <rect width="900" height="340" fill="#f6f8fc"/>
+  <text x="450" y="40" text-anchor="middle" class="t" font-size="24" font-weight="700">Where your army comes from</text>
+  <text x="450" y="64" text-anchor="middle" class="s">Three inputs, one output: a supported army.</text>
+
+  <rect x="50" y="110" width="200" height="86" rx="12" class="box"/>
+  <text x="150" y="142" text-anchor="middle" class="t" font-size="17" font-weight="700">Capture points</text>
+  <text x="150" y="166" text-anchor="middle" class="s">Map control</text>
+  <text x="150" y="184" text-anchor="middle" class="s">Steady income</text>
+
+  <rect x="350" y="110" width="200" height="86" rx="12" class="box"/>
+  <text x="450" y="142" text-anchor="middle" class="t" font-size="17" font-weight="700">Requisition</text>
+  <text x="450" y="166" text-anchor="middle" class="s">Recruit units</text>
+  <text x="450" y="184" text-anchor="middle" class="s">Build structures</text>
+
+  <rect x="650" y="110" width="200" height="86" rx="12" class="box"/>
+  <text x="750" y="142" text-anchor="middle" class="t" font-size="17" font-weight="700">Power</text>
+  <text x="750" y="166" text-anchor="middle" class="s">Faction generation</text>
+  <text x="750" y="184" text-anchor="middle" class="s">Advanced units</text>
+
+  <path d="M250 153 H345 M345 153 l-8 -5 M345 153 l-8 5" class="line"/>
+  <path d="M550 153 H645 M645 153 l-8 -5 M645 153 l-8 5" class="line"/>
+
+  <rect x="300" y="245" width="300" height="62" rx="12" class="box" stroke="#1b4d89"/>
+  <text x="450" y="272" text-anchor="middle" class="t" font-size="17" font-weight="700">Supported army</text>
+  <text x="450" y="294" text-anchor="middle" class="s">Production never stops · cover used · retreats early</text>
+  <path d="M450 196 V240 M450 240 l-6 -8 M450 240 l6 -8" class="line"/>
+  <text x="450" y="330" text-anchor="middle" class="s">Original diagram — see resources-explained.html and beginner-tips.html</text>
+</svg>

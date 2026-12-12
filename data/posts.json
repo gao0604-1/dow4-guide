@@ -1,3 +1,28 @@
 {
-  "posts": []
+  "posts": [
+    {
+      "slug": "six-new-original-guides",
+      "title": "Six new original guides are live",
+      "tag": "SITE NEWS",
+      "date": "2026-12-12",
+      "summary": "We added six practical guides written from verified information, with no invented numbers or copied tier lists.",
+      "body": "We have published six new guides on this site. They are original writing built on the official store pages, patch notes and published previews already referenced across our guides. No invented statistics, no copied tier lists.\n\n- [The Dawn of War IV glossary](glossary.html) translates the terms you hear in matches into plain English.\n- [Your first hour](first-hour.html) gives you a calm plan for the prologue and your first skirmishes.\n- [Campaign co-op explained](coop.html) answers the question people ask most: whose progress is saved?\n- [Which faction should you play?](faction-picker.html) helps you choose by play style instead of a made-up ranking.\n- [Graphics settings explained](performance-settings.html) separates published facts from personal FPS claims.\n- [How to read a battle](reading-the-battle.html) gives you a ten-second scan you can repeat all match.\n\nEvery page states when it was last checked and includes a short editorial note. If you spot something that needs correcting, leave a comment below — this site gets better when readers tell us what is unclear."
+    },
+    {
+      "slug": "comments-are-open",
+      "title": "Comments are open on every guide",
+      "tag": "SITE NEWS",
+      "date": "2026-12-12",
+      "summary": "You can now leave a comment at the bottom of any guide using a free GitHub account.",
+      "body": "Comments are now enabled on every guide page. They are stored as GitHub Issues through utterances, which means no database, no advertising tracker and no account system for us to maintain.\n\nYou need a free GitHub account to post. Sign in at the bottom of any guide, write your comment, and preview it before sending.\n\nA few ground rules: keep it about the guide, do not post spoilers without warning, and if you think a fact is wrong, say which patch or official source you are using. Corrections are welcome — guesses presented as facts are not."
+    },
+    {
+      "slug": "how-we-keep-this-site-accurate",
+      "title": "How we keep this site accurate",
+      "tag": "EDITORIAL",
+      "date": "2026-12-12",
+      "summary": "What counts as a source here, why we mark community practice, and what we do when a patch changes an old guide.",
+      "body": "This is an independent fan site. We do not have access to the game's internal data, so we do not publish numbers we cannot support.\n\n**What we use as sources:** official store pages, published patch notes, developer posts and previews that were available at launch. When a guide relies on one of those, we say so.\n\n**What we label as community practice:** advice about habits, retreat timing and how to read a battle. These are analysis, not official rules. You will see that label on the newer guides.\n\n**What we avoid:** exact damage or income figures presented as permanent facts, and tier lists that claim to be definitive. Patches change balance; a number that was true in December may be wrong next month.\n\n**When something changes:** the patch tracker records official changes, and affected guides are reviewed. If you find an outdated claim, tell us in the comments with the patch number and we will correct it.\n\nThat is the whole policy. It is deliberately boring, because a guide site is only useful when you can trust it."
+    }
+  ]
 }

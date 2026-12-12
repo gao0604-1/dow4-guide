@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 300" width="900" height="300" role="img" aria-label="Recommended Dawn of War IV campaign order">
+  <style>
+    .t{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;fill:#14233a}
+    .s{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;fill:#5c6270;font-size:13px}
+    .b{fill:#ffffff;stroke:#c7d2e4;stroke-width:2}
+    .n{fill:#1b4d89}
+    .a{stroke:#1b4d89;stroke-width:2;fill:none}
+  </style>
+  <rect width="900" height="300" fill="#f6f8fc"/>
+  <text x="450" y="40" text-anchor="middle" class="t" font-size="24" font-weight="700">Recommended campaign order</text>
+  <text x="450" y="64" text-anchor="middle" class="s">Prologue first, Space Marines last — this preserves the story.</text>
+  <g>
+    <rect x="30" y="110" width="140" height="86" rx="12" class="b"/>
+    <text x="100" y="142" text-anchor="middle" class="t" font-size="16" font-weight="700">Prologue</text>
+    <text x="100" y="164" text-anchor="middle" class="s">2 tutorial missions</text>
+    <text x="100" y="182" text-anchor="middle" class="s">Learn capture flow</text>
+  </g>
+  <g>
+    <rect x="205" y="110" width="140" height="86" rx="12" class="b"/>
+    <text x="275" y="142" text-anchor="middle" class="t" font-size="16" font-weight="700">Orks</text>
+    <text x="275" y="164" text-anchor="middle" class="s">Cheap units</text>
+    <text x="275" y="182" text-anchor="middle" class="s">Easiest full campaign</text>
+  </g>
+  <g>
+    <rect x="380" y="110" width="140" height="86" rx="12" class="b"/>
+    <text x="450" y="142" text-anchor="middle" class="t" font-size="16" font-weight="700">Adeptus Mechanicus</text>
+    <text x="450" y="164" text-anchor="middle" class="s">Positioning</text>
+    <text x="450" y="182" text-anchor="middle" class="s">Hold ground</text>
+  </g>
+  <g>
+    <rect x="555" y="110" width="140" height="86" rx="12" class="b"/>
+    <text x="625" y="142" text-anchor="middle" class="t" font-size="16" font-weight="700">Necrons</text>
+    <text x="625" y="164" text-anchor="middle" class="s">Patient defence</text>
+    <text x="625" y="182" text-anchor="middle" class="s">Infrastructure</text>
+  </g>
+  <g>
+    <rect x="730" y="110" width="140" height="86" rx="12" class="b" stroke="#1b4d89"/>
+    <text x="800" y="142" text-anchor="middle" class="t" font-size="16" font-weight="700">Space Marines</text>
+    <text x="800" y="164" text-anchor="middle" class="s">The story payoff</text>
+    <text x="800" y="182" text-anchor="middle" class="s">Play last</text>
+  </g>
+  <path d="M170 153 H200 M200 153 l-8 -5 M200 153 l-8 5" class="a"/>
+  <path d="M345 153 H375 M375 153 l-8 -5 M375 153 l-8 5" class="a"/>
+  <path d="M520 153 H550 M550 153 l-8 -5 M550 153 l-8 5" class="a"/>
+  <path d="M695 153 H725 M725 153 l-8 -5 M725 153 l-8 5" class="a"/>
+  <text x="450" y="245" text-anchor="middle" class="s">Each faction campaign branches into two paths on the world map.</text>
+  <text x="450" y="268" text-anchor="middle" class="s">Full details: campaign.html</text>
+</svg>
