@@ -1,6 +1,14 @@
 {
   "posts": [
     {
+      "slug": "pick-your-fight-guide",
+      "title": "New guide: picking your fights",
+      "tag": "NEW GUIDE",
+      "date": "2026-12-12",
+      "summary": "When to walk away from a capture point, and how to make the other player attack into you.",
+      "body": "This week's busiest Steam discussion was about Beast Snagga Boyz, but the most useful line in it was a question: why are you fighting them on their point? That question is the starting point for a new strategy guide.\n\nThe guide treats every engagement as a spending decision, gives three questions to ask before you commit, and collects the practical ways players make the other side attack into them — leave the point that is already lost, hit somewhere undefended, keep a covering squad, and save mobility for the counterattack. It also says plainly when you should take the bad fight anyway.\n\nAs always, habits and timing are labelled as community practice, and no balance numbers or unconfirmed units are claimed.\n\nRead it here: [Pick your fights](pick-your-fight.html)"
+    },
+    {
       "slug": "melee-retreat-guide",
       "title": "Melee control and retreat, explained",
       "tag": "NEW GUIDE",

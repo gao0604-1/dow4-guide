@@ -470,6 +470,11 @@
     ],
     "reading-the-battle.html": [
       [
+        "pick-your-fight.html",
+        "Strategy",
+        "Picking your fights"
+      ],
+      [
         "melee-retreat.html",
         "Strategy",
         "Melee & retreat"
@@ -509,9 +514,36 @@
         "Read the battle"
       ],
       [
+        "pick-your-fight.html",
+        "Strategy",
+        "Picking your fights"
+      ],
+      [
         "faction-picker.html",
         "Factions",
         "Which faction to pick"
+      ]
+    ],
+    "pick-your-fight.html": [
+      [
+        "reading-the-battle.html",
+        "Strategy",
+        "Read the battle"
+      ],
+      [
+        "melee-retreat.html",
+        "Strategy",
+        "Melee & retreat"
+      ],
+      [
+        "ork-rush.html",
+        "Counters",
+        "Counter the Ork rush"
+      ],
+      [
+        "mistakes.html",
+        "Strategy",
+        "7 losing mistakes"
       ]
     ]
   }
