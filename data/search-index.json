@@ -208,5 +208,77 @@
     "u": "skirmish-setup.html",
     "d": "How to set up skirmish matches to practise deliberately: difficulty, one job per match and readiness for multiplayer.",
     "k": "skirmish practice setup ai difficulty training one job multiplayer ready versus"
+  },
+  {
+    "t": "Ork units explained",
+    "u": "units-orks.html",
+    "d": "Slugga Boyz, Shoota Boyz and Nobz: what each Ork unit is for and when to build it.",
+    "k": "ork units slugga boyz shoota boyz nobz line infantry elite melee unit guide role"
+  },
+  {
+    "t": "Space Marine units explained",
+    "u": "units-space-marines.html",
+    "d": "Tactical Squad, Assault Squad and Devastator Squad: roles and when to build each.",
+    "k": "space marine units tactical squad assault squad devastator squad unit guide role"
+  },
+  {
+    "t": "Necron units explained",
+    "u": "units-necrons.html",
+    "d": "Necron Warriors, Immortals and Tomb Pylon: roles, durability and defence.",
+    "k": "necron units warriors immortals tomb pylon unit guide defensive durability"
+  },
+  {
+    "t": "Adeptus Mechanicus units explained",
+    "u": "units-admech.html",
+    "d": "Skitarii, Kataphron and Onager Dunecrawler, and why the network decides their value.",
+    "k": "admech mechanicus units skitarii kataphron onager dunecrawler unit guide network"
+  },
+  {
+    "t": "Match review: recovering from an early rush",
+    "u": "recovery-rush.html",
+    "d": "How to stabilise after an early rush instead of feeding squads into a losing counter-attack.",
+    "k": "match review rush recovery early aggression stabilise defend losing comeback"
+  },
+  {
+    "t": "Match review: when time is against you",
+    "u": "recovery-lategame.html",
+    "d": "What to do when a scaling opponent gets stronger every minute, and how to act before it is too late.",
+    "k": "match review late game scaling time advantage necron defensive act early"
+  },
+  {
+    "t": "Match review: the capture-point tug of war",
+    "u": "recovery-tugofwar.html",
+    "d": "Why trading the same capture point back and forth is a trap and how to break the cycle.",
+    "k": "match review capture point tug of war contested flip progress map control"
+  },
+  {
+    "t": "Campaign tips: the prologue",
+    "u": "campaign-tips-prologue.html",
+    "d": "Stage tips for the Dawn of War IV prologue and the capture flow it teaches.",
+    "k": "campaign tips prologue tutorial missions capture flow beginner walkthrough"
+  },
+  {
+    "t": "Campaign tips: the Ork campaign",
+    "u": "campaign-tips-orks.html",
+    "d": "Stage tips for the first full campaign: learn the economy with cheap Ork units.",
+    "k": "campaign tips orks first campaign guide stages economy beginner"
+  },
+  {
+    "t": "Campaign tips: the Adeptus Mechanicus campaign",
+    "u": "campaign-tips-admech.html",
+    "d": "Stage tips for the Mechanicus campaign: positioning and the connected network.",
+    "k": "campaign tips admech mechanicus network positioning stages guide"
+  },
+  {
+    "t": "Campaign tips: the Necron campaign",
+    "u": "campaign-tips-necrons.html",
+    "d": "Stage tips for the Necron campaign: defence, Power Matrix and the long game.",
+    "k": "campaign tips necrons power matrix defensive long game stages guide"
+  },
+  {
+    "t": "Campaign tips: the Space Marine finale",
+    "u": "campaign-tips-space-marines.html",
+    "d": "Stage tips for the Space Marine finale: expensive units and high-stakes decisions.",
+    "k": "campaign tips space marines finale expensive units stages guide ending"
   }
 ]

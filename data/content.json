@@ -213,6 +213,21 @@
         "editions.html",
         "Buying",
         "Which edition to buy"
+      ],
+      [
+        "campaign-tips-prologue.html",
+        "Tips",
+        "Prologue tips"
+      ],
+      [
+        "campaign-tips-orks.html",
+        "Tips",
+        "Ork campaign tips"
+      ],
+      [
+        "campaign-tips-space-marines.html",
+        "Tips",
+        "Finale tips"
       ]
     ],
     "factions.html": [
@@ -294,6 +309,26 @@
         "beat-necrons.html",
         "Counters",
         "Beat Necrons"
+      ],
+      [
+        "units-orks.html",
+        "Units",
+        "Ork units"
+      ],
+      [
+        "units-space-marines.html",
+        "Units",
+        "Space Marine units"
+      ],
+      [
+        "units-necrons.html",
+        "Units",
+        "Necron units"
+      ],
+      [
+        "units-admech.html",
+        "Units",
+        "AdMech units"
       ]
     ],
     "beat-necrons.html": [
@@ -810,6 +845,210 @@
         "faction-quiz.html",
         "Interactive",
         "Faction quiz"
+      ],
+      [
+        "learning-path.html",
+        "Start here",
+        "Learning path"
+      ]
+    ],
+    "units-orks.html": [
+      [
+        "unit-costs.html",
+        "Data",
+        "Unit costs"
+      ],
+      [
+        "play-orks.html",
+        "Faction",
+        "Play Orks"
+      ],
+      [
+        "campaign-tips-orks.html",
+        "Campaign",
+        "Ork campaign"
+      ]
+    ],
+    "units-space-marines.html": [
+      [
+        "unit-costs.html",
+        "Data",
+        "Unit costs"
+      ],
+      [
+        "play-space-marines.html",
+        "Faction",
+        "Play Space Marines"
+      ],
+      [
+        "campaign-tips-space-marines.html",
+        "Campaign",
+        "Space Marine finale"
+      ]
+    ],
+    "units-necrons.html": [
+      [
+        "unit-costs.html",
+        "Data",
+        "Unit costs"
+      ],
+      [
+        "play-necrons.html",
+        "Faction",
+        "Play Necrons"
+      ],
+      [
+        "beat-necrons.html",
+        "Counters",
+        "Beat Necrons"
+      ]
+    ],
+    "units-admech.html": [
+      [
+        "unit-costs.html",
+        "Data",
+        "Unit costs"
+      ],
+      [
+        "play-admech.html",
+        "Faction",
+        "Play AdMech"
+      ],
+      [
+        "resources-explained.html",
+        "Economy",
+        "Resources"
+      ]
+    ],
+    "recovery-rush.html": [
+      [
+        "ork-rush.html",
+        "Counters",
+        "Ork rush"
+      ],
+      [
+        "recovery-lategame.html",
+        "Review",
+        "Time against you"
+      ],
+      [
+        "pick-your-fight.html",
+        "Strategy",
+        "Picking fights"
+      ]
+    ],
+    "recovery-lategame.html": [
+      [
+        "recovery-rush.html",
+        "Review",
+        "Recover from a rush"
+      ],
+      [
+        "play-necrons.html",
+        "Faction",
+        "Play Necrons"
+      ],
+      [
+        "beat-necrons.html",
+        "Counters",
+        "Beat Necrons"
+      ]
+    ],
+    "recovery-tugofwar.html": [
+      [
+        "recovery-rush.html",
+        "Review",
+        "Recover from a rush"
+      ],
+      [
+        "economy-habits.html",
+        "Economy",
+        "Economy habits"
+      ],
+      [
+        "pick-your-fight.html",
+        "Strategy",
+        "Picking fights"
+      ]
+    ],
+    "campaign-tips-prologue.html": [
+      [
+        "campaign.html",
+        "Campaign",
+        "Campaign order"
+      ],
+      [
+        "first-hour.html",
+        "Beginners",
+        "Your first hour"
+      ],
+      [
+        "campaign-tips-orks.html",
+        "Campaign",
+        "Ork campaign"
+      ]
+    ],
+    "campaign-tips-orks.html": [
+      [
+        "campaign.html",
+        "Campaign",
+        "Campaign order"
+      ],
+      [
+        "play-orks.html",
+        "Faction",
+        "Play Orks"
+      ],
+      [
+        "campaign-tips-admech.html",
+        "Campaign",
+        "AdMech campaign"
+      ]
+    ],
+    "campaign-tips-admech.html": [
+      [
+        "campaign.html",
+        "Campaign",
+        "Campaign order"
+      ],
+      [
+        "play-admech.html",
+        "Faction",
+        "Play AdMech"
+      ],
+      [
+        "campaign-tips-necrons.html",
+        "Campaign",
+        "Necron campaign"
+      ]
+    ],
+    "campaign-tips-necrons.html": [
+      [
+        "campaign.html",
+        "Campaign",
+        "Campaign order"
+      ],
+      [
+        "play-necrons.html",
+        "Faction",
+        "Play Necrons"
+      ],
+      [
+        "campaign-tips-space-marines.html",
+        "Campaign",
+        "Space Marine finale"
+      ]
+    ],
+    "campaign-tips-space-marines.html": [
+      [
+        "campaign.html",
+        "Campaign",
+        "Campaign order"
+      ],
+      [
+        "play-space-marines.html",
+        "Faction",
+        "Play Space Marines"
       ],
       [
         "learning-path.html",
