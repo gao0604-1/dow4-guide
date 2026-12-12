@@ -1,6 +1,14 @@
 {
   "posts": [
     {
+      "slug": "melee-retreat-guide",
+      "title": "Melee control and retreat, explained",
+      "tag": "NEW GUIDE",
+      "date": "2026-12-12",
+      "summary": "A calm look at the most debated mechanic in the first week: why units delay retreat in melee, and what players are doing about it.",
+      "body": "The Combat Director is the most argued-about topic in the community right now. This guide separates what is confirmed from what is still being debated, and collects the practical workarounds players are actually using — retreat earlier, stagger orders and cover the pull-out.\n\nRead it here: [Melee control and retreat](melee-retreat.html)\n\nIf you have a clip that shows a unit ignoring a retreat order, the pinned support thread in the Steam discussions is the place to report it."
+    },
+    {
       "slug": "six-new-original-guides",
       "title": "Six new original guides are live",
       "tag": "SITE NEWS",

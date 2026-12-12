@@ -341,6 +341,11 @@
     ],
     "beginner-tips.html": [
       [
+        "melee-retreat.html",
+        "Strategy",
+        "Melee & retreat"
+      ],
+      [
         "first-hour.html",
         "Beginners",
         "Your first hour"
@@ -465,6 +470,11 @@
     ],
     "reading-the-battle.html": [
       [
+        "melee-retreat.html",
+        "Strategy",
+        "Melee & retreat"
+      ],
+      [
         "mistakes.html",
         "Strategy",
         "7 losing mistakes"
@@ -485,6 +495,23 @@
         "reading-the-battle.html",
         "Strategy",
         "Read the battle"
+      ]
+    ],
+    "melee-retreat.html": [
+      [
+        "beginner-tips.html",
+        "Beginners",
+        "20 beginner tips"
+      ],
+      [
+        "reading-the-battle.html",
+        "Strategy",
+        "Read the battle"
+      ],
+      [
+        "faction-picker.html",
+        "Factions",
+        "Which faction to pick"
       ]
     ]
   }
