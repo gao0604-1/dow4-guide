@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Which Dawn of War IV faction fits you? — 5-question quiz</title>
+<meta name="description" content="Answer five quick questions and find which Dawn of War IV faction matches how you actually like to play — Orks, Space Marines, Necrons or Adeptus Mechanicus.">
+<meta name="msvalidate.01" content="EA212ACD9DE020644DD039C845AEDA1E">
+<link rel="canonical" href="https://gao0604-1.github.io/dow4-guide/faction-quiz.html">
+<link rel="stylesheet" href="assets/style.css?v=6">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Quiz","headline":"Which Dawn of War IV faction fits you?","description":"A five-question quiz that matches your play style to one of the four Dawn of War IV factions.","educationalAlignment":{"@type":"AlignmentObject","alignmentType":"educationalSubject","targetName":"Dawn of War IV"}}</script>
+</head>
+<body>
+<header class="header"><div class="wrap">
+<div class="logo">DOW <span>IV</span> Guides</div>
+<nav class="nav">
+<a href="index.html">Home</a>
+<a href="guides.html">All guides</a>
+<a href="blog.html">Updates</a>
+<a href="campaign.html">Campaign</a>
+<a href="factions.html">Factions</a>
+<a href="faction-quiz.html">Faction quiz</a>
+<a href="resources-explained.html">Resources</a>
+<a href="unit-costs.html">Unit costs</a>
+<a href="fixes.html">Fixes</a>
+<a href="faq.html">FAQ</a>
+</nav>
+</div></header>
+
+<main class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span class="chev">&rsaquo;</span><a href="guides.html">All guides</a><span class="chev">&rsaquo;</span><span>Faction quiz</span></nav>
+
+<article class="quiz-wrap">
+<div class="tag">INTERACTIVE · 5 QUESTIONS</div>
+<h1>Which Dawn of War IV faction fits you?</h1>
+<p class="lede">Forget the tier lists. This matches how you <em>actually</em> like to play — five questions, about a minute, and a straight answer with a guide to follow next.</p>
+
+<div id="quizIntro" class="quiz-intro">
+<div class="quiz-badges"><span>Five questions</span><span>About 1 minute</span><span>No sign-up</span></div>
+<button class="btn-primary" id="startBtn" type="button">Start the quiz &rarr;</button>
+</div>
+
+<div id="quizStage" class="quiz-stage" hidden>
+<div class="quiz-progress"><span id="qCount">Question 1 of 5</span><div class="quiz-bar"><div id="quizBarFill"></div></div></div>
+<div id="questionBox"></div>
+</div>
+
+<div id="quizResult" class="quiz-result" hidden></div>
+
+<div class="quiz-footnote">
+<p><strong>How this works.</strong> It is a play-style match, not a balance verdict. Every faction can win; the question is which one will feel natural to you. The descriptions come from the same verified faction information used in our <a href="factions.html">faction comparison</a> and <a href="faction-picker.html">faction picker</a>.</p>
+</div>
+</article>
+
+<div class="quiz-share" id="quizShare" hidden>
+<h3>Found your faction? Send this to a friend.</h3>
+<p>Copy the link and see who else lands on the same army.</p>
+<button class="btn-ghost" id="copyBtn" type="button">Copy link</button><span id="copyMsg" aria-live="polite"></span>
+</div>
+</main>
+
+<footer class="footer"><div class="wrap">
+<div>Dawn of War IV Guides · Independent fan resource · Not affiliated with KING Art or Games Workshop.</div>
+<div><a href="privacy.html">Privacy Policy</a> · <a href="faq.html">FAQ</a> · <a href="guides.html">All guides</a></div>
+</div></footer>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "f8051f443e1441abb2a78e21e8c19d9d"}'></script><!-- End Cloudflare Web Analytics -->
+<script src="assets/site.js?v=6" defer></script>
+<script>
+(function(){
+  var questions = [
+    { q: "When a match starts, what do you enjoy most?", opts: [
+      {t:"Getting in someone's face early and keeping the pressure on", v:"ork"},
+      {t:"Building a careful position, then growing from it", v:"admech"},
+      {t:"Letting the opponent make the first mistake, then punishing it", v:"necron"},
+      {t:"A few strong squads that I can keep alive all game", v:"marine"}
+    ]},
+    { q: "Your units get caught in a bad fight. What's your instinct?", opts: [
+      {t:"Bring more cheap units — losses are just a cost of doing business", v:"ork"},
+      {t:"Fall back behind my defences and make them attack into me", v:"necron"},
+      {t:"Retreat immediately. That squad is too expensive to lose", v:"marine"},
+      {t:"Reposition and lean on my network of buildings", v:"admech"}
+    ]},
+    { q: "How do you feel about complex economies and setup?", opts: [
+      {t:"Keep it simple — I want to spend resources, not manage a system", v:"ork"},
+      {t:"Simple is fine, but I like a bit of tech progression", v:"marine"},
+      {t:"Give me a system to master — I like the extra layer", v:"admech"},
+      {t:"I'll learn a system if it makes my army harder to kill", v:"necron"}
+    ]},
+    { q: "Pick the fantasy you'd rather live in for a match.", opts: [
+      {t:"A roaring green tide that never stops coming", v:"ork"},
+      {t:"An ancient, tireless army that rises again", v:"necron"},
+      {t:"Elite warriors, few but unbreakable", v:"marine"},
+      {t:"The machine god's will, built into every structure", v:"admech"}
+    ]},
+    { q: "When you win, what felt best?", opts: [
+      {t:"I never let them breathe — total pressure", v:"ork"},
+      {t:"My position held and their attack broke on it", v:"necron"},
+      {t:"I kept my veteran squads alive and they carried the game", v:"marine"},
+      {t:"My economy and network out-scaled them", v:"admech"}
+    ]}
+  ];
+
+  var results = {
+    ork: {
+      name:"Orks", kicker:"THE GREEN TIDE",
+      blurb:"You play for momentum. Cheap units, constant pressure and buildings put up by the army itself mean you can afford mistakes that would lose a game with any other faction. You feel most at home when you're the one forcing the other player to react.",
+      traits:["Forgiving of losses","Fast, aggressive tempo","Almost any infantry can build"],
+      watch:"Sitting still is your enemy — Orks get stronger the more they keep moving and fighting.",
+      links:[["factions.html","All four factions compared"],["ork-rush.html","How to counter the Ork rush"],["resources-explained.html","Resources explained"]]
+    },
+    necron: {
+      name:"Necrons", kicker:"THE UNDYING LEGION",
+      blurb:"You win by outlasting. Necrons are slow and deliberate, built around structures and getting units back onto the field. You'd rather let a opponent overextend and break against your position than chase a flashy win.",
+      traits:["Patient, defensive style","Units that come back","Strong around the Power Matrix"],
+      watch:"You give up map speed. Learn to tell which fights are worth taking — see our guide on picking them.",
+      links:[["factions.html","All four factions compared"],["beat-necrons.html","How to beat Necrons (both sides)"],["pick-your-fight.html","Picking your fights"]]
+    },
+    marine: {
+      name:"Space Marines", kicker:"FEW, BUT UNBREAKABLE",
+      blurb:"You value quality over quantity. Small squads of expensive, durable infantry reward careful control and punish carelessness — both yours and your opponent's. You like the feeling of a veteran unit that has survived the whole match.",
+      traits:["Fewer, tougher squads","Straightforward building progression","Every loss matters"],
+      watch:"Retreat early. A squad that leaves can return; one that dies cannot. That single habit changes this faction for you.",
+      links:[["factions.html","All four factions compared"],["beginner-tips.html","20 things to know"],["melee-retreat.html","Melee control and retreat"]]
+    },
+    admech: {
+      name:"Adeptus Mechanicus", kicker:"THE MACHINE NETWORK",
+      blurb:"You like a plan with layers. AdMech ties its strength to a network of connected structures, so where you build is as important as what you build. You enjoy the extra thinking, and you're willing to put in the setup to out-scale an opponent later.",
+      traits:["Building-network economy","Rewards planning and positioning","Strong scaling once established"],
+      watch:"A unit's real cost includes the buildings that make it good. Protect the network and the army follows.",
+      links:[["factions.html","All four factions compared"],["resources-explained.html","Resources explained"],["faction-picker.html","Which faction to pick"]]
+    }
+  };
+
+  var answers = [], step = 0;
+  var $ = function(id){ return document.getElementById(id); };
+
+  function show(id, on){ $(id).hidden = !on; }
+
+  function renderQuestion(){
+    var item = questions[step];
+    $('qCount').textContent = 'Question ' + (step+1) + ' of ' + questions.length;
+    $('quizBarFill').style.width = ((step)/questions.length*100) + '%';
+    var html = '<h2 class="quiz-q">' + item.q + '</h2><div class="quiz-options">';
+    item.opts.forEach(function(o,i){
+      html += '<button type="button" class="quiz-option" data-v="'+o.v+'"><span class="quiz-letter">'+String.fromCharCode(65+i)+'</span><span>'+o.t+'</span></button>';
+    });
+    html += '</div>';
+    $('questionBox').innerHTML = html;
+    Array.prototype.forEach.call(document.querySelectorAll('.quiz-option'), function(btn){
+      btn.addEventListener('click', function(){
+        answers[step] = btn.getAttribute('data-v');
+        step++;
+        if(step < questions.length){ renderQuestion(); }
+        else { showResult(); }
+      });
+    });
+  }
+
+  function showResult(){
+    $('quizBarFill').style.width = '100%';
+    show('quizStage', false);
+    var tally = {ork:0,necron:0,marine:0,admech:0};
+    answers.forEach(function(v){ tally[v] = (tally[v]||0)+1; });
+    var top = Object.keys(tally).sort(function(a,b){ return tally[b]-tally[a]; })[0];
+    var r = results[top];
+    var html = '<div class="result-kicker">'+r.kicker+'</div>';
+    html += '<h2>Your faction: <span>'+r.name+'</span></h2>';
+    html += '<p class="result-blurb">'+r.blurb+'</p>';
+    html += '<div class="result-traits">'+r.traits.map(function(t){return '<span>'+t+'</span>';}).join('')+'</div>';
+    html += '<div class="result-watch"><strong>One thing to watch:</strong> '+r.watch+'</div>';
+    html += '<h3>Read next</h3><div class="result-links">'+r.links.map(function(l){return '<a class="result-link" href="'+l[0]+'">'+l[1]+' &rarr;</a>';}).join('')+'</div>';
+    html += '<button type="button" class="btn-ghost" id="againBtn">Retake the quiz</button>';
+    $('quizResult').innerHTML = html;
+    show('quizResult', true);
+    show('quizShare', true);
+    $('againBtn').addEventListener('click', function(){
+      answers=[]; step=0; show('quizResult',false); show('quizShare',false);
+      show('quizStage',true); renderQuestion(); window.scrollTo({top:0,behavior:'smooth'});
+    });
+    $('quizResult').scrollIntoView({behavior:'smooth',block:'start'});
+  }
+
+  $('startBtn').addEventListener('click', function(){
+    show('quizIntro', false); show('quizStage', true); renderQuestion();
+    $('quizStage').scrollIntoView({behavior:'smooth',block:'start'});
+  });
+
+  $('copyBtn').addEventListener('click', function(){
+    var url = window.location.href.split('#')[0];
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ $('copyMsg').textContent = ' Copied!'; });
+    } else {
+      $('copyMsg').textContent = ' Copy the address from your browser bar.';
+    }
+  });
+})();
+</script>
+</body>
+</html>

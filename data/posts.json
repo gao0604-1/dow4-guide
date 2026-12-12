@@ -1,6 +1,14 @@
 {
   "posts": [
     {
+      "slug": "faction-quiz-live",
+      "title": "Find your faction with our new quiz",
+      "tag": "SITE NEWS",
+      "date": "2026-12-12",
+      "summary": "Five quick questions, a straight answer, and the right guide to read next — no sign-up needed.",
+      "body": "Picking a faction should be about how you like to play, not a tier list written for someone else. Our new [faction quiz](faction-quiz.html) asks five short questions about your style — how you open, how you handle losses, how much system complexity you enjoy — and matches you to Orks, Space Marines, Necrons or Adeptus Mechanicus.\n\nEach result comes with a short explanation, the one habit to watch out for, and three guides to read next. It takes about a minute and needs no account. If you want the longer version first, read the [faction picker](faction-picker.html)."
+    },
+    {
       "slug": "pick-your-fight-guide",
       "title": "New guide: picking your fights",
       "tag": "NEW GUIDE",

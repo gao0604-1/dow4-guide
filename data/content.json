@@ -212,6 +212,11 @@
     ],
     "factions.html": [
       [
+        "faction-quiz.html",
+        "Interactive",
+        "Faction quiz"
+      ],
+      [
         "faction-picker.html",
         "Factions",
         "Which faction to pick"
@@ -436,6 +441,11 @@
     ],
     "faction-picker.html": [
       [
+        "faction-quiz.html",
+        "Interactive",
+        "Faction quiz"
+      ],
+      [
         "factions.html",
         "Guides",
         "All four factions"
@@ -544,6 +554,23 @@
         "mistakes.html",
         "Strategy",
         "7 losing mistakes"
+      ]
+    ],
+    "faction-quiz.html": [
+      [
+        "factions.html",
+        "Guides",
+        "All four factions"
+      ],
+      [
+        "faction-picker.html",
+        "Factions",
+        "Which faction to pick"
+      ],
+      [
+        "first-hour.html",
+        "Beginners",
+        "Your first hour"
       ]
     ]
   }

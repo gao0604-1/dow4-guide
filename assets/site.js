@@ -459,12 +459,80 @@
     }
   }
 
+  // ---------- site search ----------
+  // Injects a search box into the header and loads a small index built from
+  // every page's title, description and headings. Fully optional: if the
+  // index fails to load, no search UI is shown and the site works as before.
+  function initSearch() {
+    var header = document.querySelector('.header .wrap');
+    var nav = document.querySelector('.header .nav');
+    if (!header || !nav) return;
+
+    var wrap = document.createElement('div');
+    wrap.className = 'search-wrap';
+    wrap.innerHTML = '<button type="button" class="search-toggle" aria-label="Search guides">Search</button>' +
+      '<div class="search-panel" hidden>' +
+      '<input type="search" class="search-input" placeholder="Search all guides…" aria-label="Search all guides" autocomplete="off">' +
+      '<div class="search-results" aria-live="polite"></div>' +
+      '</div>';
+    header.insertBefore(wrap, nav);
+
+    var toggle = wrap.querySelector('.search-toggle');
+    var panel = wrap.querySelector('.search-panel');
+    var input = wrap.querySelector('.search-input');
+    var results = wrap.querySelector('.search-results');
+    var index = null;
+
+    toggle.addEventListener('click', function () {
+      var open = panel.hidden;
+      panel.hidden = !open;
+      if (open) { input.focus(); loadIndex(); }
+    });
+    document.addEventListener('click', function (e) {
+      if (!wrap.contains(e.target)) panel.hidden = true;
+    });
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape') panel.hidden = true;
+    });
+
+    function loadIndex() {
+      if (index) return;
+      fetch('data/search-index.json', { cache: 'no-store' })
+        .then(function (r) { return r.ok ? r.json() : null; })
+        .then(function (d) { index = d; if (input.value.trim()) render(input.value); })
+        .catch(function () {});
+    }
+
+    function render(q) {
+      if (!index) { results.innerHTML = '<p class="search-empty">Loading index…</p>'; return; }
+      var terms = q.toLowerCase().trim().split(/\s+/).filter(Boolean);
+      if (!terms.length) { results.innerHTML = ''; return; }
+      var hits = index.filter(function (it) {
+        return terms.every(function (term) { return it.k.indexOf(term) !== -1; });
+      }).slice(0, 8);
+      if (!hits.length) {
+        results.innerHTML = '<p class="search-empty">No guides match. Try “campaign”, “necron” or “FPS”.</p>';
+        return;
+      }
+      results.innerHTML = hits.map(function (it) {
+        return '<a class="search-hit" href="' + it.u + '"><strong>' + it.t + '</strong><span>' + it.d + '</span></a>';
+      }).join('');
+    }
+
+    var debounce;
+    input.addEventListener('input', function () {
+      window.clearTimeout(debounce);
+      debounce = window.setTimeout(function () { render(input.value); }, 120);
+    });
+  }
+
   // ---------- boot ----------
   var started = false;
   function start(data) {
     if (started) return;
     started = true;
     init(data || null);
+    try { initSearch(); } catch (e) {}
   }
 
   if (window.fetch) {
