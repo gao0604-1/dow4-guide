@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://gao0604-1.github.io/dow4-guide/sitemap.xml
+Sitemap: https://dow4fieldguide.com/sitemap.xml

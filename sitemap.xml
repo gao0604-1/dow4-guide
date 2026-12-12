@@ -1,74 +1,74 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://gao0604-1.github.io/dow4-guide/</loc><lastmod>2026-12-05</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>
-<url><loc>https://gao0604-1.github.io/dow4-guide/campaign.html</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
-<url><loc>https://gao0604-1.github.io/dow4-guide/factions.html</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
-<url><loc>https://gao0604-1.github.io/dow4-guide/fixes.html</loc><lastmod>2026-12-05</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
-<url><loc>https://gao0604-1.github.io/dow4-guide/resources-explained.html</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
-<url><loc>https://gao0604-1.github.io/dow4-guide/unit-costs.html</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
-<url><loc>https://gao0604-1.github.io/dow4-guide/beat-necrons.html</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-<url><loc>https://gao0604-1.github.io/dow4-guide/beat-space-marines.html</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-<url><loc>https://gao0604-1.github.io/dow4-guide/beat-admech.html</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-<url><loc>https://gao0604-1.github.io/dow4-guide/ork-rush.html</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-<url><loc>https://gao0604-1.github.io/dow4-guide/editions.html</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-<url><loc>https://gao0604-1.github.io/dow4-guide/beginner-tips.html</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-<url><loc>https://gao0604-1.github.io/dow4-guide/faq.html</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-<url><loc>https://gao0604-1.github.io/dow4-guide/privacy.html</loc><lastmod>2026-12-05</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
+<url><loc>https://dow4fieldguide.com/</loc><lastmod>2026-12-05</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>
+<url><loc>https://dow4fieldguide.com/campaign.html</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+<url><loc>https://dow4fieldguide.com/factions.html</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+<url><loc>https://dow4fieldguide.com/fixes.html</loc><lastmod>2026-12-05</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
+<url><loc>https://dow4fieldguide.com/resources-explained.html</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+<url><loc>https://dow4fieldguide.com/unit-costs.html</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+<url><loc>https://dow4fieldguide.com/beat-necrons.html</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+<url><loc>https://dow4fieldguide.com/beat-space-marines.html</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+<url><loc>https://dow4fieldguide.com/beat-admech.html</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+<url><loc>https://dow4fieldguide.com/ork-rush.html</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+<url><loc>https://dow4fieldguide.com/editions.html</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+<url><loc>https://dow4fieldguide.com/beginner-tips.html</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+<url><loc>https://dow4fieldguide.com/faq.html</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+<url><loc>https://dow4fieldguide.com/privacy.html</loc><lastmod>2026-12-05</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
   <url>
-    <loc>https://gao0604-1.github.io/dow4-guide/mistakes.html</loc>
+    <loc>https://dow4fieldguide.com/mistakes.html</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://gao0604-1.github.io/dow4-guide/patches.html</loc>
+    <loc>https://dow4fieldguide.com/patches.html</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://gao0604-1.github.io/dow4-guide/guides.html</loc>
+    <loc>https://dow4fieldguide.com/guides.html</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://gao0604-1.github.io/dow4-guide/blog.html</loc>
+    <loc>https://dow4fieldguide.com/blog.html</loc>
     <lastmod>2026-12-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
-  <url><loc>https://gao0604-1.github.io/dow4-guide/glossary.html</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://gao0604-1.github.io/dow4-guide/first-hour.html</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://gao0604-1.github.io/dow4-guide/coop.html</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://gao0604-1.github.io/dow4-guide/faction-picker.html</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://gao0604-1.github.io/dow4-guide/performance-settings.html</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://gao0604-1.github.io/dow4-guide/reading-the-battle.html</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://gao0604-1.github.io/dow4-guide/melee-retreat.html</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://gao0604-1.github.io/dow4-guide/pick-your-fight.html</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://gao0604-1.github.io/dow4-guide/faction-quiz.html</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://gao0604-1.github.io/dow4-guide/campaign-tracker.html</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://gao0604-1.github.io/dow4-guide/learning-path.html</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://gao0604-1.github.io/dow4-guide/economy-habits.html</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://gao0604-1.github.io/dow4-guide/scouting.html</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://gao0604-1.github.io/dow4-guide/army-control.html</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://gao0604-1.github.io/dow4-guide/first-multiplayer.html</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://gao0604-1.github.io/dow4-guide/play-orks.html</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://gao0604-1.github.io/dow4-guide/play-space-marines.html</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://gao0604-1.github.io/dow4-guide/play-necrons.html</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://gao0604-1.github.io/dow4-guide/play-admech.html</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://gao0604-1.github.io/dow4-guide/last-stand.html</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://gao0604-1.github.io/dow4-guide/skirmish-setup.html</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://gao0604-1.github.io/dow4-guide/units-orks.html</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://gao0604-1.github.io/dow4-guide/units-space-marines.html</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://gao0604-1.github.io/dow4-guide/units-necrons.html</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://gao0604-1.github.io/dow4-guide/units-admech.html</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://gao0604-1.github.io/dow4-guide/recovery-rush.html</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://gao0604-1.github.io/dow4-guide/recovery-lategame.html</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://gao0604-1.github.io/dow4-guide/recovery-tugofwar.html</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://gao0604-1.github.io/dow4-guide/campaign-tips-prologue.html</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://gao0604-1.github.io/dow4-guide/campaign-tips-orks.html</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://gao0604-1.github.io/dow4-guide/campaign-tips-admech.html</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://gao0604-1.github.io/dow4-guide/campaign-tips-necrons.html</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://gao0604-1.github.io/dow4-guide/campaign-tips-space-marines.html</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://dow4fieldguide.com/glossary.html</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://dow4fieldguide.com/first-hour.html</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://dow4fieldguide.com/coop.html</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://dow4fieldguide.com/faction-picker.html</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://dow4fieldguide.com/performance-settings.html</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://dow4fieldguide.com/reading-the-battle.html</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://dow4fieldguide.com/melee-retreat.html</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://dow4fieldguide.com/pick-your-fight.html</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://dow4fieldguide.com/faction-quiz.html</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://dow4fieldguide.com/campaign-tracker.html</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://dow4fieldguide.com/learning-path.html</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://dow4fieldguide.com/economy-habits.html</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://dow4fieldguide.com/scouting.html</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://dow4fieldguide.com/army-control.html</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://dow4fieldguide.com/first-multiplayer.html</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://dow4fieldguide.com/play-orks.html</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://dow4fieldguide.com/play-space-marines.html</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://dow4fieldguide.com/play-necrons.html</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://dow4fieldguide.com/play-admech.html</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://dow4fieldguide.com/last-stand.html</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://dow4fieldguide.com/skirmish-setup.html</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://dow4fieldguide.com/units-orks.html</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://dow4fieldguide.com/units-space-marines.html</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://dow4fieldguide.com/units-necrons.html</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://dow4fieldguide.com/units-admech.html</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://dow4fieldguide.com/recovery-rush.html</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://dow4fieldguide.com/recovery-lategame.html</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://dow4fieldguide.com/recovery-tugofwar.html</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://dow4fieldguide.com/campaign-tips-prologue.html</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://dow4fieldguide.com/campaign-tips-orks.html</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://dow4fieldguide.com/campaign-tips-admech.html</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://dow4fieldguide.com/campaign-tips-necrons.html</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://dow4fieldguide.com/campaign-tips-space-marines.html</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 </urlset>
