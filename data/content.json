@@ -351,6 +351,11 @@
     ],
     "beginner-tips.html": [
       [
+        "learning-path.html",
+        "Start here",
+        "Learning path"
+      ],
+      [
         "melee-retreat.html",
         "Strategy",
         "Melee & retreat"
@@ -412,6 +417,11 @@
     ],
     "first-hour.html": [
       [
+        "learning-path.html",
+        "Start here",
+        "Learning path"
+      ],
+      [
         "beginner-tips.html",
         "Beginners",
         "20 beginner tips"
@@ -445,6 +455,11 @@
       ]
     ],
     "faction-picker.html": [
+      [
+        "learning-path.html",
+        "Start here",
+        "Learning path"
+      ],
       [
         "faction-quiz.html",
         "Interactive",
@@ -593,6 +608,91 @@
         "coop.html",
         "Campaign",
         "Campaign co-op"
+      ]
+    ],
+    "learning-path.html": [
+      [
+        "first-hour.html",
+        "Start here",
+        "Your first hour"
+      ],
+      [
+        "faction-quiz.html",
+        "Interactive",
+        "Faction quiz"
+      ],
+      [
+        "economy-habits.html",
+        "Economy",
+        "Economy habits"
+      ]
+    ],
+    "economy-habits.html": [
+      [
+        "learning-path.html",
+        "Start here",
+        "Learning path"
+      ],
+      [
+        "resources-explained.html",
+        "Economy",
+        "Resources explained"
+      ],
+      [
+        "first-multiplayer.html",
+        "Multiplayer",
+        "First multiplayer match"
+      ]
+    ],
+    "scouting.html": [
+      [
+        "reading-the-battle.html",
+        "Strategy",
+        "Read the battle"
+      ],
+      [
+        "army-control.html",
+        "Strategy",
+        "Army control"
+      ],
+      [
+        "learning-path.html",
+        "Start here",
+        "Learning path"
+      ]
+    ],
+    "army-control.html": [
+      [
+        "reading-the-battle.html",
+        "Strategy",
+        "Read the battle"
+      ],
+      [
+        "scouting.html",
+        "Strategy",
+        "Scouting"
+      ],
+      [
+        "melee-retreat.html",
+        "Strategy",
+        "Melee & retreat"
+      ]
+    ],
+    "first-multiplayer.html": [
+      [
+        "learning-path.html",
+        "Start here",
+        "Learning path"
+      ],
+      [
+        "faction-quiz.html",
+        "Interactive",
+        "Faction quiz"
+      ],
+      [
+        "economy-habits.html",
+        "Economy",
+        "Economy habits"
       ]
     ]
   }

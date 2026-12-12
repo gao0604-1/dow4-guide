@@ -55,6 +55,22 @@
       "date": "2026-12-12",
       "summary": "What counts as a source here, why we mark community practice, and what we do when a patch changes an old guide.",
       "body": "This is an independent fan site. We do not have access to the game's internal data, so we do not publish numbers we cannot support.\n\n**What we use as sources:** official store pages, published patch notes, developer posts and previews that were available at launch. When a guide relies on one of those, we say so.\n\n**What we label as community practice:** advice about habits, retreat timing and how to read a battle. These are analysis, not official rules. You will see that label on the newer guides.\n\n**What we avoid:** exact damage or income figures presented as permanent facts, and tier lists that claim to be definitive. Patches change balance; a number that was true in December may be wrong next month.\n\n**When something changes:** the patch tracker records official changes, and affected guides are reviewed. If you find an outdated claim, tell us in the comments with the patch number and we will correct it.\n\nThat is the whole policy. It is deliberately boring, because a guide site is only useful when you can trust it."
+    },
+    {
+      "slug": "learning-path-live",
+      "date": "2026-12-12",
+      "tag": "SITE",
+      "title": "Follow the new step-by-step learning path",
+      "summary": "Brand new to Dawn of War IV? Our six-stage path takes you from your first hour to your first multiplayer match, linking the right guide at the right time.",
+      "body": "We added a **learning path** that puts every guide in the order that actually helps. It has six short stages:\n\n1. First steps\n2. Play the campaign\n3. Choose a faction\n4. Build a solid economy\n5. Learn to read the battle\n6. Play against people and fix problems\n\nStart at [the learning path](learning-path.html) or jump to the stage you are stuck on. Every guide is still written in plain English, with no invented numbers."
+    },
+    {
+      "slug": "four-new-strategy-guides",
+      "date": "2026-12-12",
+      "tag": "GUIDES",
+      "title": "Four new guides: economy, scouting, army control and multiplayer",
+      "summary": "Four original guides are now live, covering the habits that quietly decide most matches rather than flashy tricks.",
+      "body": "Four new original guides went live today:\n\n- **Economy habits that win games** — keep production running, spend before you save, expand where you can hold.\n- **Scouting and the minimap** — what to look for, and what each clue means.\n- **Army control and control groups** — multi-tasking without fast hands.\n- **From campaign to multiplayer** — a calm plan for your first matches against people.\n\nAll four focus on habits and decision-making rather than exact numbers, so they stay useful across patches. They are linked from [the learning path](learning-path.html) and the [full index](guides.html)."
     }
   ]
 }

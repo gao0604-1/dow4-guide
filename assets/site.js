@@ -20,6 +20,38 @@
     'faq.html': [['fixes.html','Support','Fixes & performance'],['campaign.html','Guides','Campaign order'],['factions.html','Guides','All four factions']]
   };
 
+  // Reading order for the prev/next links at the end of guides. Ordered to
+  // roughly follow the learning path: basics, campaign, factions, economy,
+  // battle skills, then multiplayer and support.
+  var ARTICLE_ORDER = [
+    ['first-hour.html', 'Your first hour'],
+    ['glossary.html', 'The glossary'],
+    ['beginner-tips.html', '20 beginner tips'],
+    ['campaign.html', 'Campaign order'],
+    ['campaign-tracker.html', 'Progress tracker'],
+    ['coop.html', 'Campaign co-op'],
+    ['faction-quiz.html', 'Faction quiz'],
+    ['faction-picker.html', 'Which faction to pick'],
+    ['factions.html', 'All four factions'],
+    ['resources-explained.html', 'Resources explained'],
+    ['economy-habits.html', 'Economy habits'],
+    ['unit-costs.html', 'Unit costs & HP'],
+    ['reading-the-battle.html', 'Reading the battle'],
+    ['scouting.html', 'Scouting & the minimap'],
+    ['army-control.html', 'Army control'],
+    ['pick-your-fight.html', 'Picking your fights'],
+    ['melee-retreat.html', 'Melee & retreat'],
+    ['first-multiplayer.html', 'From campaign to multiplayer'],
+    ['ork-rush.html', 'Counter the Ork rush'],
+    ['beat-necrons.html', 'Beating Necrons'],
+    ['mistakes.html', '7 losing mistakes'],
+    ['fixes.html', 'Fixes & performance'],
+    ['performance-settings.html', 'Graphics settings'],
+    ['patches.html', 'Patch tracker'],
+    ['editions.html', 'Which edition to buy'],
+    ['faq.html', 'FAQ']
+  ];
+
   var reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   var smooth = reduceMotion ? 'auto' : 'smooth';
   if (!reduceMotion) document.documentElement.classList.add('js-enhanced');
@@ -352,6 +384,51 @@
         });
         rel.appendChild(grid);
         article.appendChild(rel);
+      }
+
+      // Estimated reading time, based on the visible article text (~220 wpm).
+      var metaEl = article.querySelector('.meta');
+      if (metaEl && !metaEl.querySelector('.readtime')) {
+        var text = (article.innerText || article.textContent || '').trim();
+        var words = text ? text.split(/\s+/).length : 0;
+        var mins = Math.max(2, Math.round(words / 220));
+        var rt = document.createElement('span');
+        rt.className = 'readtime';
+        rt.textContent = mins + ' min read';
+        metaEl.appendChild(document.createTextNode(' · '));
+        metaEl.appendChild(rt);
+      }
+
+      // Previous / next guide navigation.
+      if (!document.querySelector('.article-nav')) {
+        var curIdx = -1;
+        for (var ai = 0; ai < ARTICLE_ORDER.length; ai++) {
+          if (ARTICLE_ORDER[ai][0] === page) { curIdx = ai; break; }
+        }
+        if (curIdx >= 0) {
+          var nav = document.createElement('nav');
+          nav.className = 'article-nav';
+          nav.setAttribute('aria-label', 'Guide navigation');
+          function navLink(entry, cls, kicker) {
+            var a = document.createElement('a');
+            a.className = cls;
+            a.href = entry[0];
+            var k = document.createElement('span');
+            k.className = 'an-kicker';
+            k.textContent = kicker;
+            var t = document.createElement('span');
+            t.className = 'an-title';
+            t.textContent = entry[1];
+            a.appendChild(k);
+            a.appendChild(t);
+            return a;
+          }
+          if (curIdx > 0) nav.appendChild(navLink(ARTICLE_ORDER[curIdx - 1], 'prev', '\u2190 Previous'));
+          else nav.appendChild(document.createElement('span'));
+          if (curIdx < ARTICLE_ORDER.length - 1) nav.appendChild(navLink(ARTICLE_ORDER[curIdx + 1], 'next', 'Next \u2192'));
+          else nav.appendChild(document.createElement('span'));
+          article.appendChild(nav);
+        }
       }
 
       if (!document.querySelector('.helpful')) {
