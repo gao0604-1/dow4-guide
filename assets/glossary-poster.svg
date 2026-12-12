@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" role="img" aria-label="Community terms and core rules quick reference">
+<style>
+  .t{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;fill:#f0f2f7}
+  .g{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;fill:#9aa5bd}
+  .gold{fill:#e8bf49}
+  .card{fill:#1e2636;stroke:#3a465e;stroke-width:2}
+  .cardhi{fill:#2a2416;stroke:#e8bf49;stroke-width:2}
+  .line{stroke:#3a465e;stroke-width:2}
+  .a{stroke:#e8bf49;stroke-width:2;fill:none}
+</style>
+  <rect width="900" height="520" fill="#141821"/>
+  <text x="450.0" y="30.0" text-anchor="middle" class="gold" style="font-size:11px" font-weight="700">DOW IV FIELD GUIDE</text>
+  <text x="450.0" y="62.0" text-anchor="middle" class="t" style="font-size:25px" font-weight="700">Speak the language</text>
+  <text x="450.0" y="86.0" text-anchor="middle" class="g" style="font-size:13px">Terms you will see in guides, patch notes and player chat.</text>
+  <line x1="40" y1="100" x2="860" y2="100" class="line"/>
+  <rect x="25" y="118" width="188" height="68" rx="9" class="card"/>
+  <text x="39.0" y="146.0" text-anchor="start" class="gold" style="font-size:13px" font-weight="700">Waaagh!</text>
+  <text x="39.0" y="168.0" text-anchor="start" class="g" style="font-size:11px">Ork momentum</text>
+  <rect x="225" y="118" width="188" height="68" rx="9" class="card"/>
+  <text x="239.0" y="146.0" text-anchor="start" class="gold" style="font-size:13px" font-weight="700">Dominion</text>
+  <text x="239.0" y="168.0" text-anchor="start" class="g" style="font-size:11px">Map control</text>
+  <rect x="425" y="118" width="188" height="68" rx="9" class="card"/>
+  <text x="439.0" y="146.0" text-anchor="start" class="gold" style="font-size:13px" font-weight="700">Power Matrix</text>
+  <text x="439.0" y="168.0" text-anchor="start" class="g" style="font-size:11px">Necron infrastructure</text>
+  <rect x="625" y="118" width="188" height="68" rx="9" class="card"/>
+  <text x="639.0" y="146.0" text-anchor="start" class="gold" style="font-size:13px" font-weight="700">Tomb Pylons</text>
+  <text x="639.0" y="168.0" text-anchor="start" class="g" style="font-size:11px">Necron defences</text>
+  <rect x="25" y="196" width="188" height="68" rx="9" class="card"/>
+  <text x="39.0" y="224.0" text-anchor="start" class="gold" style="font-size:13px" font-weight="700">Prologue</text>
+  <text x="39.0" y="246.0" text-anchor="start" class="g" style="font-size:11px">Opening missions</text>
+  <rect x="225" y="196" width="188" height="68" rx="9" class="card"/>
+  <text x="239.0" y="224.0" text-anchor="start" class="gold" style="font-size:13px" font-weight="700">Branching</text>
+  <text x="239.0" y="246.0" text-anchor="start" class="g" style="font-size:11px">Campaign splits</text>
+  <rect x="425" y="196" width="188" height="68" rx="9" class="card"/>
+  <text x="439.0" y="224.0" text-anchor="start" class="gold" style="font-size:13px" font-weight="700">World map</text>
+  <text x="439.0" y="246.0" text-anchor="start" class="g" style="font-size:11px">Campaign layer</text>
+  <rect x="625" y="196" width="188" height="68" rx="9" class="card"/>
+  <text x="639.0" y="224.0" text-anchor="start" class="gold" style="font-size:13px" font-weight="700">Rush</text>
+  <text x="639.0" y="246.0" text-anchor="start" class="g" style="font-size:11px">Early attack</text>
+  <rect x="25" y="274" width="188" height="68" rx="9" class="card"/>
+  <text x="39.0" y="302.0" text-anchor="start" class="gold" style="font-size:13px" font-weight="700">Tech</text>
+  <text x="39.0" y="324.0" text-anchor="start" class="g" style="font-size:11px">Upgrades</text>
+  <rect x="225" y="274" width="188" height="68" rx="9" class="card"/>
+  <text x="239.0" y="302.0" text-anchor="start" class="gold" style="font-size:13px" font-weight="700">Blob</text>
+  <text x="239.0" y="324.0" text-anchor="start" class="g" style="font-size:11px">Grouped army</text>
+  <rect x="425" y="274" width="188" height="68" rx="9" class="card"/>
+  <text x="439.0" y="302.0" text-anchor="start" class="gold" style="font-size:13px" font-weight="700">Kite</text>
+  <text x="439.0" y="324.0" text-anchor="start" class="g" style="font-size:11px">Hit and run</text>
+  <rect x="625" y="274" width="188" height="68" rx="9" class="card"/>
+  <text x="639.0" y="302.0" text-anchor="start" class="gold" style="font-size:13px" font-weight="700">Pop cap</text>
+  <text x="639.0" y="324.0" text-anchor="start" class="g" style="font-size:11px">Army limit</text>
+  <rect x="25" y="352" width="188" height="68" rx="9" class="card"/>
+  <text x="39.0" y="380.0" text-anchor="start" class="gold" style="font-size:13px" font-weight="700">GG</text>
+  <text x="39.0" y="402.0" text-anchor="start" class="g" style="font-size:11px">Good game</text>
+  <text x="450.0" y="505.0" text-anchor="middle" class="gold" style="font-size:11px">Full glossary: glossary.html</text>
+</svg>

@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 470" width="900" height="470" role="img" aria-label="Four faction identity cards in dark Warhammer style">
+<style>
+  .t{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;fill:#f0f2f7}
+  .g{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;fill:#9aa5bd}
+  .gold{fill:#e8bf49}
+  .card{fill:#1e2636;stroke:#3a465e;stroke-width:2}
+  .cardhi{fill:#2a2416;stroke:#e8bf49;stroke-width:2}
+  .line{stroke:#3a465e;stroke-width:2}
+  .a{stroke:#e8bf49;stroke-width:2;fill:none}
+</style>
+  <rect width="900" height="470" fill="#141821"/>
+  <text x="450.0" y="30.0" text-anchor="middle" class="gold" style="font-size:11px" font-weight="700">DOW IV FIELD GUIDE</text>
+  <text x="450.0" y="62.0" text-anchor="middle" class="t" style="font-size:25px" font-weight="700">Know your enemy. Know yourself.</text>
+  <text x="450.0" y="86.0" text-anchor="middle" class="g" style="font-size:13px">One line that defines each faction before you pick.</text>
+  <line x1="40" y1="100" x2="860" y2="100" class="line"/>
+  <rect x="25" y="120" width="205" height="320" rx="10" class="cardhi"/>
+  <rect x="25" y="120" width="205" height="6" rx="3" class="gold"/>
+  <text x="127.0" y="158.0" text-anchor="middle" class="gold" style="font-size:17px" font-weight="700">ORKS</text>
+  <text x="127.0" y="184.0" text-anchor="middle" class="t" style="font-size:12px" font-weight="700">Cheap. Fast. Everywhere.</text>
+  <line x1="41" y1="198" x2="214" y2="198" class="line"/>
+  <text x="127.0" y="222.0" text-anchor="middle" class="g" style="font-size:11px">Flood the map, replace losses</text>
+  <text x="127.0" y="240.0" text-anchor="middle" class="g" style="font-size:11px">fast, never stop pressing.</text>
+  <text x="127.0" y="300.0" text-anchor="middle" class="g" style="font-size:11px">◆  Lowest unit cost</text>
+  <text x="127.0" y="322.0" text-anchor="middle" class="g" style="font-size:11px">◆  Best for learning</text>
+  <text x="127.0" y="344.0" text-anchor="middle" class="g" style="font-size:11px">◆  Waaagh! momentum</text>
+  <rect x="245" y="120" width="205" height="320" rx="10" class="card"/>
+  <rect x="245" y="120" width="205" height="6" rx="3" class="gold"/>
+  <text x="347.0" y="158.0" text-anchor="middle" class="gold" style="font-size:17px" font-weight="700">SPACE MARINES</text>
+  <text x="347.0" y="184.0" text-anchor="middle" class="t" style="font-size:12px" font-weight="700">Few units. Every one matters.</text>
+  <line x1="261" y1="198" x2="434" y2="198" class="line"/>
+  <text x="347.0" y="222.0" text-anchor="middle" class="g" style="font-size:11px">Expensive, precise,</text>
+  <text x="347.0" y="240.0" text-anchor="middle" class="g" style="font-size:11px">unforgiving of mistakes.</text>
+  <text x="347.0" y="300.0" text-anchor="middle" class="g" style="font-size:11px">◆  High unit cost</text>
+  <text x="347.0" y="322.0" text-anchor="middle" class="g" style="font-size:11px">◆  Patient positioning</text>
+  <text x="347.0" y="344.0" text-anchor="middle" class="g" style="font-size:11px">◆  Cover is your friend</text>
+  <rect x="465" y="120" width="205" height="320" rx="10" class="card"/>
+  <rect x="465" y="120" width="205" height="6" rx="3" class="gold"/>
+  <text x="567.0" y="158.0" text-anchor="middle" class="gold" style="font-size:17px" font-weight="700">NECRONS</text>
+  <text x="567.0" y="184.0" text-anchor="middle" class="t" style="font-size:12px" font-weight="700">Build now. Win later.</text>
+  <line x1="481" y1="198" x2="654" y2="198" class="line"/>
+  <text x="567.0" y="222.0" text-anchor="middle" class="g" style="font-size:11px">Defend, scale up, let time do</text>
+  <text x="567.0" y="240.0" text-anchor="middle" class="g" style="font-size:11px">the work.</text>
+  <text x="567.0" y="300.0" text-anchor="middle" class="g" style="font-size:11px">◆  Power Matrix</text>
+  <text x="567.0" y="322.0" text-anchor="middle" class="g" style="font-size:11px">◆  Durable units</text>
+  <text x="567.0" y="344.0" text-anchor="middle" class="g" style="font-size:11px">◆  Late-game strength</text>
+  <rect x="685" y="120" width="205" height="320" rx="10" class="card"/>
+  <rect x="685" y="120" width="205" height="6" rx="3" class="gold"/>
+  <text x="787.0" y="158.0" text-anchor="middle" class="gold" style="font-size:17px" font-weight="700">ADEPTUS MECHANICUS</text>
+  <text x="787.0" y="184.0" text-anchor="middle" class="t" style="font-size:12px" font-weight="700">Fight inside the network.</text>
+  <line x1="701" y1="198" x2="874" y2="198" class="line"/>
+  <text x="787.0" y="222.0" text-anchor="middle" class="g" style="font-size:11px">Connected buildings make</text>
+  <text x="787.0" y="240.0" text-anchor="middle" class="g" style="font-size:11px">ordinary units strong.</text>
+  <text x="787.0" y="300.0" text-anchor="middle" class="g" style="font-size:11px">◆  Network positioning</text>
+  <text x="787.0" y="322.0" text-anchor="middle" class="g" style="font-size:11px">◆  Economy payoff</text>
+  <text x="787.0" y="344.0" text-anchor="middle" class="g" style="font-size:11px">◆  Place before you fight</text>
+  <text x="450.0" y="458.0" text-anchor="middle" class="gold" style="font-size:11px">Full comparison: factions.html  ·  Deep dives: play-*.html</text>
+</svg>

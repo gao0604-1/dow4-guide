@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 400" width="900" height="400" role="img" aria-label="Campaign order roadmap in dark style">
+<style>
+  .t{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;fill:#f0f2f7}
+  .g{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;fill:#9aa5bd}
+  .gold{fill:#e8bf49}
+  .card{fill:#1e2636;stroke:#3a465e;stroke-width:2}
+  .cardhi{fill:#2a2416;stroke:#e8bf49;stroke-width:2}
+  .line{stroke:#3a465e;stroke-width:2}
+  .a{stroke:#e8bf49;stroke-width:2;fill:none}
+</style>
+  <rect width="900" height="400" fill="#141821"/>
+  <text x="450.0" y="30.0" text-anchor="middle" class="gold" style="font-size:11px" font-weight="700">DOW IV FIELD GUIDE</text>
+  <text x="450.0" y="62.0" text-anchor="middle" class="t" style="font-size:25px" font-weight="700">Play the story in this order</text>
+  <text x="450.0" y="86.0" text-anchor="middle" class="g" style="font-size:13px">Prologue first, Space Marines last — it preserves the story.</text>
+  <line x1="40" y1="100" x2="860" y2="100" class="line"/>
+  <rect x="20" y="130" width="162" height="150" rx="10" class="card"/>
+  <text x="101.0" y="164.0" text-anchor="middle" class="gold" style="font-size:26px" font-weight="700">01</text>
+  <text x="101.0" y="196.0" text-anchor="middle" class="t" style="font-size:12px" font-weight="700">PROLOGUE</text>
+  <text x="101.0" y="224.0" text-anchor="middle" class="g" style="font-size:10px">Learn capture flow</text>
+  <path d="M184.0 205.0 L192.0 205.0 M181.2 210.2 L192.0 205.0 L181.2 199.8" class="a"/>
+  <rect x="198" y="130" width="162" height="150" rx="10" class="card"/>
+  <text x="279.0" y="164.0" text-anchor="middle" class="gold" style="font-size:26px" font-weight="700">02</text>
+  <text x="279.0" y="196.0" text-anchor="middle" class="t" style="font-size:12px" font-weight="700">ORKS</text>
+  <text x="279.0" y="224.0" text-anchor="middle" class="g" style="font-size:10px">Cheapest, easiest </text>
+  <text x="279.0" y="240.0" text-anchor="middle" class="g" style="font-size:10px">start</text>
+  <path d="M362.0 205.0 L370.0 205.0 M359.2 210.2 L370.0 205.0 L359.2 199.8" class="a"/>
+  <rect x="376" y="130" width="162" height="150" rx="10" class="card"/>
+  <text x="457.0" y="164.0" text-anchor="middle" class="gold" style="font-size:26px" font-weight="700">03</text>
+  <text x="457.0" y="196.0" text-anchor="middle" class="t" style="font-size:12px" font-weight="700">AD MECH</text>
+  <text x="457.0" y="224.0" text-anchor="middle" class="g" style="font-size:10px">Positioning &amp; </text>
+  <text x="457.0" y="240.0" text-anchor="middle" class="g" style="font-size:10px">network</text>
+  <path d="M540.0 205.0 L548.0 205.0 M537.2 210.2 L548.0 205.0 L537.2 199.8" class="a"/>
+  <rect x="554" y="130" width="162" height="150" rx="10" class="card"/>
+  <text x="635.0" y="164.0" text-anchor="middle" class="gold" style="font-size:26px" font-weight="700">04</text>
+  <text x="635.0" y="196.0" text-anchor="middle" class="t" style="font-size:12px" font-weight="700">NECRONS</text>
+  <text x="635.0" y="224.0" text-anchor="middle" class="g" style="font-size:10px">Defence &amp; scale</text>
+  <path d="M718.0 205.0 L726.0 205.0 M715.2 210.2 L726.0 205.0 L715.2 199.8" class="a"/>
+  <rect x="732" y="130" width="162" height="150" rx="10" class="cardhi"/>
+  <text x="813.0" y="164.0" text-anchor="middle" class="gold" style="font-size:26px" font-weight="700">05</text>
+  <text x="813.0" y="196.0" text-anchor="middle" class="t" style="font-size:12px" font-weight="700">SPACE MARINES</text>
+  <text x="813.0" y="224.0" text-anchor="middle" class="g" style="font-size:10px">The finale</text>
+  <rect x="20" y="310" width="860" height="52" rx="10" class="card"/>
+  <text x="450.0" y="333.0" text-anchor="middle" class="g" style="font-size:12px">Each faction campaign branches — your run will differ from another player’s.</text>
+  <text x="450.0" y="352.0" text-anchor="middle" class="gold" style="font-size:11px">campaign.html · Track it: campaign-tracker.html</text>
+</svg>

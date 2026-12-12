@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" width="900" height="560" role="img" aria-label="Seven mistakes that lose matches">
+<style>
+  .t{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;fill:#f0f2f7}
+  .g{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;fill:#9aa5bd}
+  .gold{fill:#e8bf49}
+  .card{fill:#1e2636;stroke:#3a465e;stroke-width:2}
+  .cardhi{fill:#2a2416;stroke:#e8bf49;stroke-width:2}
+  .line{stroke:#3a465e;stroke-width:2}
+  .a{stroke:#e8bf49;stroke-width:2;fill:none}
+</style>
+  <rect width="900" height="560" fill="#141821"/>
+  <text x="450.0" y="30.0" text-anchor="middle" class="gold" style="font-size:11px" font-weight="700">DOW IV FIELD GUIDE</text>
+  <text x="450.0" y="62.0" text-anchor="middle" class="t" style="font-size:25px" font-weight="700">Seven mistakes that lose matches</text>
+  <text x="450.0" y="86.0" text-anchor="middle" class="g" style="font-size:13px">If you fix only one thing, fix the one you keep doing.</text>
+  <line x1="40" y1="100" x2="860" y2="100" class="line"/>
+  <rect x="50" y="115" width="800" height="48" rx="9" class="card"/>
+  <rect x="66" y="125" width="28" height="28" rx="7" fill="#3a2020" stroke="#c0392b" stroke-width="2"/>
+  <text x="80.0" y="145.0" text-anchor="middle" class="gold" style="font-size:14px" font-weight="700">1</text>
+  <text x="112.0" y="145.0" text-anchor="start" class="t" style="font-size:14px">Building instead of fighting</text>
+  <rect x="50" y="173" width="800" height="48" rx="9" class="card"/>
+  <rect x="66" y="183" width="28" height="28" rx="7" fill="#3a2020" stroke="#c0392b" stroke-width="2"/>
+  <text x="80.0" y="203.0" text-anchor="middle" class="gold" style="font-size:14px" font-weight="700">2</text>
+  <text x="112.0" y="203.0" text-anchor="start" class="t" style="font-size:14px">Ignoring cover</text>
+  <rect x="50" y="231" width="800" height="48" rx="9" class="card"/>
+  <rect x="66" y="241" width="28" height="28" rx="7" fill="#3a2020" stroke="#c0392b" stroke-width="2"/>
+  <text x="80.0" y="261.0" text-anchor="middle" class="gold" style="font-size:14px" font-weight="700">3</text>
+  <text x="112.0" y="261.0" text-anchor="start" class="t" style="font-size:14px">Retreating too late</text>
+  <rect x="50" y="289" width="800" height="48" rx="9" class="card"/>
+  <rect x="66" y="299" width="28" height="28" rx="7" fill="#3a2020" stroke="#c0392b" stroke-width="2"/>
+  <text x="80.0" y="319.0" text-anchor="middle" class="gold" style="font-size:14px" font-weight="700">4</text>
+  <text x="112.0" y="319.0" text-anchor="start" class="t" style="font-size:14px">Fighting on the enemy's terms</text>
+  <rect x="50" y="347" width="800" height="48" rx="9" class="card"/>
+  <rect x="66" y="357" width="28" height="28" rx="7" fill="#3a2020" stroke="#c0392b" stroke-width="2"/>
+  <text x="80.0" y="377.0" text-anchor="middle" class="gold" style="font-size:14px" font-weight="700">5</text>
+  <text x="112.0" y="377.0" text-anchor="start" class="t" style="font-size:14px">Rushing Necrons without a plan</text>
+  <rect x="50" y="405" width="800" height="48" rx="9" class="card"/>
+  <rect x="66" y="415" width="28" height="28" rx="7" fill="#3a2020" stroke="#c0392b" stroke-width="2"/>
+  <text x="80.0" y="435.0" text-anchor="middle" class="gold" style="font-size:14px" font-weight="700">6</text>
+  <text x="112.0" y="435.0" text-anchor="start" class="t" style="font-size:14px">Never scouting</text>
+  <rect x="50" y="463" width="800" height="48" rx="9" class="card"/>
+  <rect x="66" y="473" width="28" height="28" rx="7" fill="#3a2020" stroke="#c0392b" stroke-width="2"/>
+  <text x="80.0" y="493.0" text-anchor="middle" class="gold" style="font-size:14px" font-weight="700">7</text>
+  <text x="112.0" y="493.0" text-anchor="start" class="t" style="font-size:14px">Blaming the faction</text>
+  <text x="450.0" y="540.0" text-anchor="middle" class="gold" style="font-size:11px">Read the fixes: mistakes.html</text>
+</svg>

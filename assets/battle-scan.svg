@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 400" width="900" height="400" role="img" aria-label="A ten-second battle scan you can repeat all match">
+<style>
+  .t{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;fill:#f0f2f7}
+  .g{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;fill:#9aa5bd}
+  .gold{fill:#e8bf49}
+  .card{fill:#1e2636;stroke:#3a465e;stroke-width:2}
+  .cardhi{fill:#2a2416;stroke:#e8bf49;stroke-width:2}
+  .line{stroke:#3a465e;stroke-width:2}
+  .a{stroke:#e8bf49;stroke-width:2;fill:none}
+</style>
+  <rect width="900" height="400" fill="#141821"/>
+  <text x="450.0" y="30.0" text-anchor="middle" class="gold" style="font-size:11px" font-weight="700">DOW IV FIELD GUIDE</text>
+  <text x="450.0" y="62.0" text-anchor="middle" class="t" style="font-size:25px" font-weight="700">The ten-second scan</text>
+  <text x="450.0" y="86.0" text-anchor="middle" class="g" style="font-size:13px">A repeatable checklist instead of chasing every unit.</text>
+  <line x1="40" y1="100" x2="860" y2="100" class="line"/>
+  <circle cx="120" cy="175" r="34" fill="#2a2416" stroke="#e8bf49" stroke-width="2"/>
+  <text x="120.0" y="183.0" text-anchor="middle" class="gold" style="font-size:22px" font-weight="700">1</text>
+  <text x="120.0" y="235.0" text-anchor="middle" class="t" style="font-size:14px" font-weight="700">Minimap</text>
+  <text x="120.0" y="258.0" text-anchor="middle" class="g" style="font-size:11px">Where is the enemy army?</text>
+  <path d="M170.0 175.0 L220.0 175.0 M209.2 180.2 L220.0 175.0 L209.2 169.8" class="a"/>
+  <circle cx="340" cy="175" r="34" fill="#2a2416" stroke="#e8bf49" stroke-width="2"/>
+  <text x="340.0" y="183.0" text-anchor="middle" class="gold" style="font-size:22px" font-weight="700">2</text>
+  <text x="340.0" y="235.0" text-anchor="middle" class="t" style="font-size:14px" font-weight="700">Your base</text>
+  <text x="340.0" y="258.0" text-anchor="middle" class="g" style="font-size:11px">Is production still running?</text>
+  <path d="M390.0 175.0 L440.0 175.0 M429.2 180.2 L440.0 175.0 L429.2 169.8" class="a"/>
+  <circle cx="560" cy="175" r="34" fill="#2a2416" stroke="#e8bf49" stroke-width="2"/>
+  <text x="560.0" y="183.0" text-anchor="middle" class="gold" style="font-size:22px" font-weight="700">3</text>
+  <text x="560.0" y="235.0" text-anchor="middle" class="t" style="font-size:14px" font-weight="700">The point</text>
+  <text x="560.0" y="258.0" text-anchor="middle" class="g" style="font-size:11px">Who is contesting it?</text>
+  <path d="M610.0 175.0 L660.0 175.0 M649.2 180.2 L660.0 175.0 L649.2 169.8" class="a"/>
+  <circle cx="780" cy="175" r="34" fill="#2a2416" stroke="#e8bf49" stroke-width="2"/>
+  <text x="780.0" y="183.0" text-anchor="middle" class="gold" style="font-size:22px" font-weight="700">4</text>
+  <text x="780.0" y="235.0" text-anchor="middle" class="t" style="font-size:14px" font-weight="700">Your army</text>
+  <text x="780.0" y="258.0" text-anchor="middle" class="g" style="font-size:11px">Is it together and in cover?</text>
+  <rect x="30" y="300" width="840" height="60" rx="10" class="cardhi"/>
+  <text x="450.0" y="325.0" text-anchor="middle" class="t" style="font-size:15px" font-weight="700">Repeat all match. This is how you read a battle.</text>
+  <text x="450.0" y="346.0" text-anchor="middle" class="gold" style="font-size:11px">Full method: reading-the-battle.html</text>
+</svg>

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 450" width="900" height="450" role="img" aria-label="Opening minutes checklist">
+<style>
+  .t{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;fill:#f0f2f7}
+  .g{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;fill:#9aa5bd}
+  .gold{fill:#e8bf49}
+  .card{fill:#1e2636;stroke:#3a465e;stroke-width:2}
+  .cardhi{fill:#2a2416;stroke:#e8bf49;stroke-width:2}
+  .line{stroke:#3a465e;stroke-width:2}
+  .a{stroke:#e8bf49;stroke-width:2;fill:none}
+</style>
+  <rect width="900" height="450" fill="#141821"/>
+  <text x="450.0" y="30.0" text-anchor="middle" class="gold" style="font-size:11px" font-weight="700">DOW IV FIELD GUIDE</text>
+  <text x="450.0" y="62.0" text-anchor="middle" class="t" style="font-size:25px" font-weight="700">The opening minutes</text>
+  <text x="450.0" y="86.0" text-anchor="middle" class="g" style="font-size:13px">Five things to do before you think about winning.</text>
+  <line x1="40" y1="100" x2="860" y2="100" class="line"/>
+  <rect x="60" y="118" width="780" height="48" rx="9" class="card"/>
+  <rect x="76" y="128" width="26" height="26" rx="6" fill="#2a2416" stroke="#e8bf49" stroke-width="2"/>
+  <text x="89.0" y="147.0" text-anchor="middle" class="gold" style="font-size:15px" font-weight="700">✓</text>
+  <text x="116.0" y="147.0" text-anchor="start" class="t" style="font-size:14px" font-weight="700">Capture a nearby point</text>
+  <text x="820.0" y="147.0" text-anchor="end" class="g" style="font-size:12px">Income starts with ground</text>
+  <rect x="60" y="176" width="780" height="48" rx="9" class="card"/>
+  <rect x="76" y="186" width="26" height="26" rx="6" fill="#2a2416" stroke="#e8bf49" stroke-width="2"/>
+  <text x="89.0" y="205.0" text-anchor="middle" class="gold" style="font-size:15px" font-weight="700">✓</text>
+  <text x="116.0" y="205.0" text-anchor="start" class="t" style="font-size:14px" font-weight="700">Keep production running</text>
+  <text x="820.0" y="205.0" text-anchor="end" class="g" style="font-size:12px">Never let the queue idle</text>
+  <rect x="60" y="234" width="780" height="48" rx="9" class="card"/>
+  <rect x="76" y="244" width="26" height="26" rx="6" fill="#2a2416" stroke="#e8bf49" stroke-width="2"/>
+  <text x="89.0" y="263.0" text-anchor="middle" class="gold" style="font-size:15px" font-weight="700">✓</text>
+  <text x="116.0" y="263.0" text-anchor="start" class="t" style="font-size:14px" font-weight="700">Group your army</text>
+  <text x="820.0" y="263.0" text-anchor="end" class="g" style="font-size:12px">One keystroke, one action</text>
+  <rect x="60" y="292" width="780" height="48" rx="9" class="card"/>
+  <rect x="76" y="302" width="26" height="26" rx="6" fill="#2a2416" stroke="#e8bf49" stroke-width="2"/>
+  <text x="89.0" y="321.0" text-anchor="middle" class="gold" style="font-size:15px" font-weight="700">✓</text>
+  <text x="116.0" y="321.0" text-anchor="start" class="t" style="font-size:14px" font-weight="700">Scout the enemy base</text>
+  <text x="820.0" y="321.0" text-anchor="end" class="g" style="font-size:12px">Know what is coming</text>
+  <rect x="60" y="350" width="780" height="48" rx="9" class="card"/>
+  <rect x="76" y="360" width="26" height="26" rx="6" fill="#2a2416" stroke="#e8bf49" stroke-width="2"/>
+  <text x="89.0" y="379.0" text-anchor="middle" class="gold" style="font-size:15px" font-weight="700">✓</text>
+  <text x="116.0" y="379.0" text-anchor="start" class="t" style="font-size:14px" font-weight="700">Spend before you save</text>
+  <text x="820.0" y="379.0" text-anchor="end" class="g" style="font-size:12px">Banked resources do nothing</text>
+  <text x="450.0" y="432.0" text-anchor="middle" class="gold" style="font-size:11px">Full plan: first-hour.html · Economy: economy-habits.html</text>
+</svg>

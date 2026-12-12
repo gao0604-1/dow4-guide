@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 430" width="900" height="430" role="img" aria-label="Which faction should you pick?">
+<style>
+  .t{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;fill:#f0f2f7}
+  .g{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;fill:#9aa5bd}
+  .gold{fill:#e8bf49}
+  .card{fill:#1e2636;stroke:#3a465e;stroke-width:2}
+  .cardhi{fill:#2a2416;stroke:#e8bf49;stroke-width:2}
+  .line{stroke:#3a465e;stroke-width:2}
+  .a{stroke:#e8bf49;stroke-width:2;fill:none}
+</style>
+  <rect width="900" height="430" fill="#141821"/>
+  <text x="450.0" y="30.0" text-anchor="middle" class="gold" style="font-size:11px" font-weight="700">DOW IV FIELD GUIDE</text>
+  <text x="450.0" y="62.0" text-anchor="middle" class="t" style="font-size:25px" font-weight="700">Which faction fits you?</text>
+  <text x="450.0" y="86.0" text-anchor="middle" class="g" style="font-size:13px">Answer with a habit, not a tier list.</text>
+  <line x1="40" y1="100" x2="860" y2="100" class="line"/>
+  <rect x="40" y="122" width="400" height="122" rx="10" class="card"/>
+  <text x="60.0" y="150.0" text-anchor="start" class="g" style="font-size:12px">Want it simple &amp; fast?</text>
+  <text x="60.0" y="180.0" text-anchor="start" class="gold" style="font-size:16px" font-weight="700">ORKS</text>
+  <text x="60.0" y="206.0" text-anchor="start" class="t" style="font-size:12px">Cheap units, constant pressure</text>
+  <rect x="470" y="122" width="400" height="122" rx="10" class="card"/>
+  <text x="490.0" y="150.0" text-anchor="start" class="g" style="font-size:12px">Like precision &amp; control?</text>
+  <text x="490.0" y="180.0" text-anchor="start" class="gold" style="font-size:16px" font-weight="700">SPACE MARINES</text>
+  <text x="490.0" y="206.0" text-anchor="start" class="t" style="font-size:12px">Few units, high stakes</text>
+  <rect x="40" y="262" width="400" height="122" rx="10" class="card"/>
+  <text x="60.0" y="290.0" text-anchor="start" class="g" style="font-size:12px">Happy to wait &amp; build?</text>
+  <text x="60.0" y="320.0" text-anchor="start" class="gold" style="font-size:16px" font-weight="700">NECRONS</text>
+  <text x="60.0" y="346.0" text-anchor="start" class="t" style="font-size:12px">Defend now, dominate later</text>
+  <rect x="470" y="262" width="400" height="122" rx="10" class="card"/>
+  <text x="490.0" y="290.0" text-anchor="start" class="g" style="font-size:12px">Love planning positions?</text>
+  <text x="490.0" y="320.0" text-anchor="start" class="gold" style="font-size:16px" font-weight="700">AD MECH</text>
+  <text x="490.0" y="346.0" text-anchor="start" class="t" style="font-size:12px">Win inside your network</text>
+  <text x="450.0" y="412.0" text-anchor="middle" class="gold" style="font-size:11px">Take the quiz: faction-quiz.html · Full compare: factions.html</text>
+</svg>
