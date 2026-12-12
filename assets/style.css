@@ -109,7 +109,7 @@ article .note,.note{background:#eef4fb;border-left:3px solid #4c7ab8;border-radi
 article .note p,.note p{margin:0}
 
 /* tables */
-.table-scroll{overflow-x:auto;margin:16px 0 20px;-webkit-overflow-scrolling:touch;border:1px solid var(--line);border-radius:9px}
+.table-scroll{overflow-x:auto;max-width:100%;min-width:0;margin:16px 0 20px;-webkit-overflow-scrolling:touch;border:1px solid var(--line);border-radius:9px}
 article table{width:100%;border-collapse:collapse;font-size:14px;margin:0}
 article th,article td{border:0;border-bottom:1px solid var(--line);padding:11px 14px;text-align:left;vertical-align:top;line-height:1.55}
 article th{background:#f4f6fa;font-weight:700;color:var(--ink);white-space:nowrap}
@@ -155,7 +155,7 @@ article code{background:#f1f3f8;padding:2px 6px;border-radius:4px;font-size:13px
 .sidebar li a:hover{background:#f5f6fa;color:var(--brand-dark);border-left-color:var(--brand);transform:translateX(2px)}
 .sidebar li a.active{background:var(--brand-soft);color:var(--brand-dark);border-left-color:var(--brand);font-weight:700}
 .layout{display:grid;grid-template-columns:minmax(0,1fr) 258px;gap:26px;align-items:start}
-@media(max-width:900px){.layout{grid-template-columns:1fr}.sidebar{position:static}}
+@media(max-width:900px){.layout{grid-template-columns:minmax(0,1fr)}.sidebar{position:static}}
 
 /* back to top */
 #toTop{position:fixed;right:22px;bottom:22px;width:42px;height:42px;border-radius:50%;background:var(--dark);color:#fff;border:1px solid #3a4152;box-shadow:var(--shadow);cursor:pointer;font-size:18px;line-height:1;opacity:0;pointer-events:none;transform:translateY(8px);transition:opacity .2s var(--ease),transform .2s var(--ease),background-color .2s var(--ease);z-index:60}
@@ -363,3 +363,20 @@ article video{max-width:100%;border-radius:8px;margin:14px 0}
 .article-nav .an-kicker{font-size:10.5px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--ink3)}
 .article-nav .an-title{font-size:14.5px;font-weight:700;color:var(--brand-dark);line-height:1.35}
 @media(max-width:600px){.article-nav{grid-template-columns:1fr}.article-nav a.next{text-align:left;align-items:flex-start}}
+
+/* ============ mobile polish ============ */
+/* Table scrolling: hint + comfortable column width on small screens */
+.swipe-hint{display:none;font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--ink3);margin:14px 0 -8px}
+@media(max-width:700px){
+  .swipe-hint{display:block}
+  article table{min-width:520px;font-size:13px}
+  article th,article td{padding:9px 11px}
+  /* Larger tap targets for in-article links and buttons */
+  .helpful button{padding:10px 16px}
+  .nav a{padding:10px 12px}
+  .nav-toggle,.search-toggle{padding:10px 13px}
+  /* Diagrams stay readable: tap-to-zoom hint */
+  .diagram{background:#fff}
+}
+/* Dark info graphics: gentle border so they read as cards on white */
+img[src*="-card.svg"],img[src*="banners.svg"],img[src*="dashboard.svg"],img[src*="-poster.svg"],img[src*="-roadmap.svg"]{border-color:#2a2416}
