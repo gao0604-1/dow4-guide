@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dawn of War IV graphics settings, explained without guesswork — Dawn of War IV Guides</title>
+<meta name="description" content="What the main Dawn of War IV graphics settings change, which ones to lower first for FPS, and which performance claims are not officially confirmed.">
+<meta name="msvalidate.01" content="EA212ACD9DE020644DD039C845AEDA1E">
+<link rel="canonical" href="https://gao0604-1.github.io/dow4-guide/performance-settings.html">
+<link rel="stylesheet" href="assets/style.css?v=4">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Dawn of War IV graphics settings, explained without guesswork","datePublished":"2026-12-12","dateModified":"2026-12-12","author":{"@type":"Organization","name":"DOW IV Guides editors"},"mainEntityOfPage":"https://gao0604-1.github.io/dow4-guide/performance-settings.html"}</script>
+</head>
+<body>
+<header class="header"><div class="wrap">
+<div class="logo">DOW <span>IV</span> Guides</div>
+<nav class="nav">
+<a href="index.html">Home</a>
+<a href="guides.html">All guides</a>
+<a href="blog.html">Updates</a>
+<a href="campaign.html">Campaign</a>
+<a href="factions.html">Factions</a>
+<a href="resources-explained.html">Resources</a>
+<a href="unit-costs.html">Unit costs</a>
+<a href="fixes.html">Fixes</a>
+<a href="faq.html">FAQ</a>
+</nav>
+</div></header>
+<main class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span class="chev">&rsaquo;</span><a href="guides.html">All guides</a><span class="chev">&rsaquo;</span><span>Performance</span></nav>
+<article>
+<div class="tag">PERFORMANCE</div>
+<h1>Dawn of War IV graphics settings, explained without guesswork</h1>
+<p class="lede">Most performance advice online is guesswork. This page separates what the game’s technical setup actually tells us from what players have observed.</p>
+<p class="meta">Written by the DOW IV Guides editors · Last checked 12 December 2026</p>
+<div class="note"><strong>Editorial note:</strong> This is original analysis built on the official store pages, patch notes and published previews already referenced on this site. Where something is not officially confirmed, it is labelled as community practice rather than fact.</div>
+<h2 id="known">What we actually know</h2>
+<p>The game uses Unity with DirectX 11 and is described in published information as CPU-limited in large battles. That is why the <a href="fixes.html">fixes page</a> recommends DLSS or FSR, lowering post processing, and capping frame rate externally. Those are the confirmed starting points.</p>
+<p>Exact FPS gains for individual settings are not officially published. Any number you see claiming “+23 FPS from shadows” is a single player’s measurement on one machine, not a rule. Treat it as a hint, not data.</p>
+
+<h2 id="settings">The settings worth understanding</h2>
+<table>
+<thead><tr><th>Setting</th><th>What it changes</th><th>What to do if FPS is low</th></tr></thead>
+<tbody>
+<tr><td>Post Processing</td><td>Screen-space effects such as lighting polish and depth effects.</td><td>Lower this first. It is the most commonly recommended change on the fixes page.</td></tr>
+<tr><td>Shadow quality</td><td>Detail and resolution of unit and building shadows.</td><td>Lower after post processing if battles with many units still stutter.</td></tr>
+<tr><td>Texture quality</td><td>Sharpness of surfaces; mostly affects memory use.</td><td>Reduce if you have limited VRAM. The published minimum is 6 GB VRAM.</td></tr>
+<tr><td>Anti-aliasing / upscaling</td><td>Edge smoothing and internal render resolution.</td><td>Try DLSS or FSR before lowering everything else.</td></tr>
+<tr><td>Effects quality</td><td>Explosions, particles and impact effects.</td><td>Lower if the game slows down specifically during big fights.</td></tr>
+</tbody>
+</table>
+<p class="note">The descriptions above are general explanations of common rendering options and published recommendations. They are not a promise of a specific FPS gain on your hardware.</p>
+
+<h2 id="method">A sensible tuning method</h2>
+<ol>
+<li>Install the Day 1 Patch and verify game files. Older builds had different problems.</li>
+<li>Update your GPU driver before touching graphics options.</li>
+<li>Lower post processing, then test the same battle or skirmish scene.</li>
+<li>Enable DLSS or FSR if your card supports it, then test again.</li>
+<li>Cap frame rate externally at 60 if the game still stutters in large battles.</li>
+</ol>
+<p>Change one thing at a time. If you change five settings and the game improves, you will not know which one mattered, and you will have lost visual quality for nothing.</p>
+
+<h2 id="stutter">Stutter is not always low FPS</h2>
+<p>Low average FPS and stutter are different problems. The first is a steady shortage of performance; the second is a pause caused by something else — a shader compiling, a texture loading, or the CPU missing a frame in a big battle. The fixes page separates launch-week solutions from problems that still have no confirmed fix; check it before you blame your settings.</p>
+
+<h2 id="stop">When to stop tweaking</h2>
+<p>Once the game is playable, stop. Chasing a perfect settings screenshot will cost more time than the guides will save you. If you want a structured way to spend your play time instead, go back to <a href="first-hour.html">your first hour</a>.</p>
+</article>
+</main>
+<footer class="footer"><div class="wrap">
+<div>Dawn of War IV Guides · Independent fan resource · Not affiliated with KING Art or Games Workshop.</div>
+<div><a href="privacy.html">Privacy Policy</a> · <a href="faq.html">FAQ</a> · <a href="guides.html">All guides</a></div>
+</div></footer>
+<script src="assets/site.js?v=6" defer></script>
+</body>
+</html>
