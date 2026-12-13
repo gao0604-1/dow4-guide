@@ -1108,7 +1108,7 @@
         "Beat Necrons"
       ],
       [
-        "ork-rush.html",
+        "beat-orks.html",
         "Counter",
         "Beat Orks"
       ],
@@ -1140,7 +1140,7 @@
         "Beat Necrons"
       ],
       [
-        "ork-rush.html",
+        "beat-orks.html",
         "Counter",
         "Beat Orks"
       ],
@@ -1313,6 +1313,28 @@
         "unit-costs.html",
         "Units",
         "Unit costs & HP"
+      ]
+    ],
+    "beat-orks.html": [
+      [
+        "ork-rush.html",
+        "Counters",
+        "Counter the Ork rush"
+      ],
+      [
+        "beat-necrons.html",
+        "Counter",
+        "Beat Necrons"
+      ],
+      [
+        "play-orks.html",
+        "Factions",
+        "How to play Orks"
+      ],
+      [
+        "factions.html",
+        "Guides",
+        "All four factions"
       ]
     ]
   }

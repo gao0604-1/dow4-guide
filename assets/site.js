@@ -65,6 +65,7 @@
     ['recovery-tugofwar.html', 'The capture-point tug of war'],
     ['first-multiplayer.html', 'From campaign to multiplayer'],
     ['ork-rush.html', 'Counter the Ork rush'],
+    ['beat-orks.html', 'Beating Orks'],
     ['beat-necrons.html', 'Beating Necrons'],
     ['beat-space-marines.html', 'Beating Space Marines'],
     ['beat-admech.html', 'Beating the Mechanicus'],
