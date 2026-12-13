@@ -1,6 +1,14 @@
 {
  "posts": [
   {
+   "slug": "matchup-reviews-series",
+   "title": "Three new matchup reviews",
+   "tag": "NEW GUIDES",
+   "date": "2026-12-13",
+   "summary": "Orks vs Space Marines, Orks vs Necrons and Space Marines vs Adeptus Mechanicus — three head-to-head breakdowns.",
+   "body": "We have added a matchup review series that breaks down the three most common head-to-heads: [Orks vs Space Marines](matchup-orks-vs-sm.html), [Orks vs Necrons](matchup-orks-vs-necrons.html) and [Space Marines vs Adeptus Mechanicus](matchup-sm-vs-admech.html).\n\nEach review explains the shape of the matchup, a plan for both sides, the turning points to watch and the mistakes players make on each faction. They are built on the faction and counter guides already on this site and describe decision-making and timing rather than invented balance numbers.\n\nFind all three in the new Matchup reviews section on the [all guides page](guides.html), or explore pairs interactively with the [matchup matrix](matchup-matrix.html)."
+  },
+  {
    "slug": "campaign-tracker-live",
    "title": "Track your campaign progress",
    "tag": "SITE NEWS",
