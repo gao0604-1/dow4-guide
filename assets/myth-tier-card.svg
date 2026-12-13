@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 405" width="900" height="405" role="img" aria-label="Myth: there is one best faction and a fixed tier list">
+<title>Myth — there is one best faction and a fixed tier list</title>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1017"/><stop offset="1" stop-color="#171626"/></linearGradient>
+</defs>
+<style>.t{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}</style>
+<rect width="900" height="405" fill="url(#bg)"/>
+<rect x="0" y="0" width="900" height="6" fill="#7a6ab0"/>
+<text x="48" y="60" class="t" font-size="15" letter-spacing="3" fill="#9aa7ba">MYTH vs FACT · DAWN OF WAR IV</text>
+<g class="t">
+<text x="48" y="120" font-size="18" fill="#a99ada">MYTH</text>
+<text x="48" y="158" font-size="34" font-weight="700" fill="#847da0" text-decoration="line-through">There is one best faction (a tier list)</text>
+<line x1="48" y1="150" x2="500" y2="150" stroke="#a99ada" stroke-width="3"/>
+<text x="48" y="228" font-size="18" fill="#9fc3e6">FACT</text>
+<text x="48" y="268" font-size="32" font-weight="700" fill="#add4f0">Fit and matchup beat rankings</text>
+<text x="48" y="306" font-size="19" fill="#c8d0dd">The best faction is the one whose clock</text>
+<text x="48" y="332" font-size="19" fill="#c8d0dd">you understand — and that fits the match.</text>
+</g>
+<g class="t" font-size="14" fill="#9aa7ba"><rect x="690" y="250" width="46" height="46" rx="8" fill="#1b2534" stroke="#3d4a5e"/><text x="713" y="279" text-anchor="middle">ORK</text><rect x="742" y="250" width="46" height="46" rx="8" fill="#1b2534" stroke="#3d4a5e"/><text x="765" y="279" text-anchor="middle">SM</text><rect x="794" y="250" width="46" height="46" rx="8" fill="#1b2534" stroke="#3d4a5e"/><text x="817" y="279" text-anchor="middle">NEC</text></g>
+<text x="48" y="372" class="t" font-size="13" fill="#8b97ad">Original analysis — roles and principles only, no invented statistics.</text>
+</svg>

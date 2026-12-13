@@ -1,6 +1,14 @@
 {
  "posts": [
   {
+   "slug": "common-myths-series",
+   "title": "Five strategy myths, taken apart",
+   "tag": "NEW GUIDES",
+   "date": "2026-12-13",
+   "summary": "Why more units, more kills, turtling, expensive units and tier lists can all mislead you.",
+   "body": "A new myths series breaks down five things players commonly assume are true: [more units means a stronger army](myth-more-units.html), [more kills means you are winning](myth-kills.html), [turtling is good defence](myth-turtle.html), [expensive units are always better](myth-expensive.html), and [there is a best faction](myth-tier.html).\n\nEach guide takes the claim apart using the faction, unit and strategy information already on this site, and explains the decision that actually matters instead. No invented statistics, and no official balance conclusions — where something is player practice, it is labelled.\n\nStart with whichever one sounds most obviously true to you. That is usually the one worth reading. Find all five in the Common myths section on the [all guides page](guides.html)."
+  },
+  {
    "slug": "unit-deep-dives-and-opening-flow",
    "title": "Five new deep-dive guides",
    "tag": "NEW GUIDES",

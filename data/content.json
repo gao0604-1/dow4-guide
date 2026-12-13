@@ -1527,6 +1527,116 @@
     "Guide",
     "Economy habits"
    ]
+  ],
+  "myth-more-units.html": [
+   [
+    "army-comp-check.html",
+    "Tool",
+    "Army composition check"
+   ],
+   [
+    "unit-costs.html",
+    "Reference",
+    "Unit costs"
+   ],
+   [
+    "myth-kills.html",
+    "Myth",
+    "Kills = winning?"
+   ],
+   [
+    "myth-expensive.html",
+    "Myth",
+    "Expensive = better?"
+   ]
+  ],
+  "myth-kills.html": [
+   [
+    "reading-the-battle.html",
+    "Guide",
+    "Reading the battle"
+   ],
+   [
+    "recovery-tugofwar.html",
+    "Guide",
+    "Tug of war"
+   ],
+   [
+    "myth-more-units.html",
+    "Myth",
+    "More units = stronger?"
+   ],
+   [
+    "myth-turtle.html",
+    "Myth",
+    "Turtling = defence?"
+   ]
+  ],
+  "myth-turtle.html": [
+   [
+    "pick-your-fight.html",
+    "Guide",
+    "Picking your fights"
+   ],
+   [
+    "recovery-lategame.html",
+    "Guide",
+    "Time against you"
+   ],
+   [
+    "myth-kills.html",
+    "Myth",
+    "Kills = winning?"
+   ],
+   [
+    "myth-tier.html",
+    "Myth",
+    "Best faction?"
+   ]
+  ],
+  "myth-expensive.html": [
+   [
+    "economy-habits.html",
+    "Guide",
+    "Economy habits"
+   ],
+   [
+    "scouting.html",
+    "Guide",
+    "Scouting"
+   ],
+   [
+    "myth-more-units.html",
+    "Myth",
+    "More units = stronger?"
+   ],
+   [
+    "myth-tier.html",
+    "Myth",
+    "Best faction?"
+   ]
+  ],
+  "myth-tier.html": [
+   [
+    "factions.html",
+    "Guide",
+    "All four factions"
+   ],
+   [
+    "faction-picker.html",
+    "Guide",
+    "Which faction to pick"
+   ],
+   [
+    "matchup-matrix.html",
+    "Tool",
+    "Matchup matrix"
+   ],
+   [
+    "myth-expensive.html",
+    "Myth",
+    "Expensive = better?"
+   ]
   ]
  }
 }
