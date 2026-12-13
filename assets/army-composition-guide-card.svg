@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 405" width="900" height="405" role="img" aria-label="How to build a balanced army in Dawn of War 4, step by step">
+<title>Build a balanced army, step by step</title>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#071012"/><stop offset="1" stop-color="#101d1f"/></linearGradient>
+</defs>
+<style>.t{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}</style>
+<rect width="900" height="405" fill="url(#bg)"/>
+<rect x="0" y="0" width="900" height="6" fill="#2fb3a3"/>
+<text x="48" y="66" class="t" font-size="15" fill="#2fb3a3" font-weight="700" letter-spacing="3">ARMY COMPOSITION</text>
+<text x="48" y="112" class="t" font-size="34" fill="#eef7f6" font-weight="800">Build for the game in front of you</text>
+<text x="48" y="146" class="t" font-size="18" fill="#9fb8b6">A repeatable loop, not a fixed recipe.</text>
+<g class="t">
+<g transform="translate(48,190)"><circle cx="30" cy="30" r="28" fill="#12292a" stroke="#2fb3a3" stroke-width="1.5"/><text x="30" y="40" text-anchor="middle" font-size="22" fill="#2fb3a3" font-weight="800">1</text><text x="72" y="26" font-size="17" fill="#e6f2f1" font-weight="700">Cover the basics</text><text x="72" y="50" font-size="14" fill="#9fb8b6">capture + frontline</text></g>
+<g transform="translate(470,190)"><circle cx="30" cy="30" r="28" fill="#12292a" stroke="#2fb3a3" stroke-width="1.5"/><text x="30" y="40" text-anchor="middle" font-size="22" fill="#2fb3a3" font-weight="800">2</text><text x="72" y="26" font-size="17" fill="#e6f2f1" font-weight="700">Scout, then react</text><text x="72" y="50" font-size="14" fill="#9fb8b6">build what you saw</text></g>
+<g transform="translate(48,268)"><circle cx="30" cy="30" r="28" fill="#12292a" stroke="#2fb3a3" stroke-width="1.5"/><text x="30" y="40" text-anchor="middle" font-size="22" fill="#2fb3a3" font-weight="800">3</text><text x="72" y="26" font-size="17" fill="#e6f2f1" font-weight="700">Fill the empty job</text><text x="72" y="50" font-size="14" fill="#9fb8b6">one unit, one gap</text></g>
+<g transform="translate(470,268)"><circle cx="30" cy="30" r="28" fill="#12292a" stroke="#2fb3a3" stroke-width="1.5"/><text x="30" y="40" text-anchor="middle" font-size="22" fill="#2fb3a3" font-weight="800">4</text><text x="72" y="26" font-size="17" fill="#e6f2f1" font-weight="700">Check and repeat</text><text x="72" y="50" font-size="14" fill="#9fb8b6">use the composition tool</text></g>
+</g>
+<text x="48" y="372" class="t" font-size="13" fill="#5d7a78">Independent fan guide · Player practice, not official build rules</text>
+</svg>

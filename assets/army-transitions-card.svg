@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 405" width="900" height="405" role="img" aria-label="When to switch your army composition in Dawn of War 4">
+<title>When to change your army</title>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#071012"/><stop offset="1" stop-color="#101d1f"/></linearGradient>
+</defs>
+<style>.t{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}</style>
+<rect width="900" height="405" fill="url(#bg)"/>
+<rect x="0" y="0" width="900" height="6" fill="#2fb3a3"/>
+<text x="48" y="66" class="t" font-size="15" fill="#2fb3a3" font-weight="700" letter-spacing="3">ARMY COMPOSITION</text>
+<text x="48" y="112" class="t" font-size="34" fill="#eef7f6" font-weight="800">Know when to switch</text>
+<text x="48" y="146" class="t" font-size="18" fill="#9fb8b6">A good army at minute five is a bad one at minute twenty.</text>
+<g class="t">
+<g transform="translate(48,186)"><rect width="384" height="150" rx="12" fill="#12292a" stroke="#2fb3a3" stroke-width="1.5"/><text x="24" y="38" font-size="18" fill="#2fb3a3" font-weight="800">SWITCH WHEN…</text><text x="24" y="70" font-size="15" fill="#e6f2f1">• your army stopped doing its job</text><text x="24" y="98" font-size="15" fill="#e6f2f1">• you saw a new threat being built</text><text x="24" y="126" font-size="15" fill="#e6f2f1">• the fight moved to new ground</text></g>
+<g transform="translate(468,186)"><rect width="384" height="150" rx="12" fill="#1a1613" stroke="#c99a4a" stroke-width="1.5"/><text x="24" y="38" font-size="18" fill="#c99a4a" font-weight="800">DON'T SWITCH WHEN…</text><text x="24" y="70" font-size="15" fill="#e6f2f1">• one fight went badly</text><text x="24" y="98" font-size="15" fill="#e6f2f1">• you are just impatient</text><text x="24" y="126" font-size="15" fill="#e6f2f1">• you never checked what they have</text></g>
+</g>
+<text x="48" y="372" class="t" font-size="13" fill="#5d7a78">Independent fan guide · Decision framework, no invented timings</text>
+</svg>

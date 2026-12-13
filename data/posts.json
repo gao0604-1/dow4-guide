@@ -1,6 +1,14 @@
 {
  "posts": [
   {
+   "slug": "army-building-series",
+   "title": "Build your army by job",
+   "tag": "NEW GUIDES",
+   "date": "2026-12-13",
+   "summary": "Three guides on army composition — the five roles, a four-step build loop, and when to switch.",
+   "body": "A new army-building series explains how to think about composition instead of copying a list. [The five jobs every army needs](army-roles.html) breaks a force down into the roles it has to cover. [How to build a balanced army](army-composition-guide.html) turns that into a four-step loop you can repeat. [When to change your composition](army-transitions.html) covers the signals that say your army has stopped fitting the game — and the reasons players switch too early.\n\nAll three are original decision frameworks built on the faction and unit information already on this site. They give no fixed build orders or exact timings, because those change with patches, and they are designed to work with the [army composition check](army-comp-check.html) tool. Find them in the new Army building section on the [all guides page](guides.html)."
+  },
+  {
    "slug": "common-myths-series",
    "title": "Five strategy myths, taken apart",
    "tag": "NEW GUIDES",

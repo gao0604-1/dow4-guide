@@ -1637,6 +1637,72 @@
     "Myth",
     "Expensive = better?"
    ]
+  ],
+  "army-roles.html": [
+   [
+    "army-composition-guide.html",
+    "Guide",
+    "Build a balanced army"
+   ],
+   [
+    "army-comp-check.html",
+    "Tool",
+    "Composition check"
+   ],
+   [
+    "unit-finder.html",
+    "Tool",
+    "Unit finder"
+   ],
+   [
+    "myth-more-units.html",
+    "Myth",
+    "More units?"
+   ]
+  ],
+  "army-composition-guide.html": [
+   [
+    "army-roles.html",
+    "Guide",
+    "The five jobs"
+   ],
+   [
+    "army-transitions.html",
+    "Guide",
+    "When to switch"
+   ],
+   [
+    "army-comp-check.html",
+    "Tool",
+    "Composition check"
+   ],
+   [
+    "scouting.html",
+    "Guide",
+    "Scouting"
+   ]
+  ],
+  "army-transitions.html": [
+   [
+    "army-roles.html",
+    "Guide",
+    "The five jobs"
+   ],
+   [
+    "army-composition-guide.html",
+    "Guide",
+    "Build a balanced army"
+   ],
+   [
+    "recovery-tugofwar.html",
+    "Guide",
+    "Reading a swing"
+   ],
+   [
+    "myth-expensive.html",
+    "Myth",
+    "Expensive = better?"
+   ]
   ]
  }
 }
