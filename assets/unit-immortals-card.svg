@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 405" width="900" height="405" role="img" aria-label="Immortals unit deep dive">
+<title>Immortals — unit deep dive</title>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1017"/><stop offset="1" stop-color="#101e1e"/></linearGradient>
+<linearGradient id="ac" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#2f9c90"/><stop offset="1" stop-color="#5fe0cd"/></linearGradient>
+</defs>
+<style>.t{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}</style>
+<rect width="900" height="405" fill="url(#bg)"/>
+<rect x="0" y="0" width="900" height="6" fill="url(#ac)"/>
+<text x="48" y="62" class="t" font-size="15" letter-spacing="3" fill="#9aa7ba">UNIT DEEP DIVE · NECRONS</text>
+<g fill="none" stroke="#5fe0cd" stroke-width="2" opacity="0.6"><rect x="706" y="100" width="28" height="28"/><rect x="742" y="100" width="28" height="28"/><rect x="724" y="136" width="28" height="28"/><path d="M734 114h8M770 114h8M738 150h8"/></g>
+<text x="48" y="140" class="t" font-size="52" font-weight="800" fill="#6fe6d3">Immortals</text>
+<text x="48" y="180" class="t" font-size="22" fill="#d7dfeb">The heavy infantry most Necron games are built around.</text>
+<g class="t" font-size="16" fill="#c8d0dd">
+<circle cx="58" cy="234" r="5" fill="#5fe0cd"/><text x="76" y="240">Heavy core that gives your position real teeth</text>
+<circle cx="58" cy="272" r="5" fill="#5fe0cd"/><text x="76" y="278">Invest as your economy develops, then keep them alive</text>
+<circle cx="58" cy="310" r="5" fill="#5fe0cd"/><text x="76" y="316">Fight on your own ground, not out in the open</text>
+</g>
+<text x="48" y="360" class="t" font-size="14" fill="#8b97ad">Roles and relative costs only — exact stats change with patches. Check in-game.</text>
+</svg>

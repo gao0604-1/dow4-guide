@@ -1,6 +1,14 @@
 {
  "posts": [
   {
+   "slug": "unit-deep-dives-and-opening-flow",
+   "title": "Five new deep-dive guides",
+   "tag": "NEW GUIDES",
+   "date": "2026-12-13",
+   "summary": "Slugga Boyz, Tactical Squad, Immortals, Skitarii deep dives, plus a faction-neutral opening framework.",
+   "body": "Five new original guides are live. We take one flagship unit per faction apart in full — [Slugga Boyz](unit-slugga-boyz-deep-dive.html), [Tactical Squad](unit-tactical-squad-deep-dive.html), [Immortals](unit-immortals-deep-dive.html) and [Skitarii](unit-skitarii-deep-dive.html) — covering what each is for, when to build it, common mistakes and how to beat it.\n\nWe also added [the opening flow](opening-flow.html): four repeatable decisions that work for every faction. It deliberately gives no fixed build order or exact timings, because those change with patches — use the [build order planner](build-order-planner.html) to work out your own.\n\nAll five guides are original writing built on the faction and cost information already on this site. They describe roles and decision-making, not invented statistics. Find them in the Single-unit deep dives section on the [all guides page](guides.html)."
+  },
+  {
    "slug": "matchup-reviews-series",
    "title": "Three new matchup reviews",
    "tag": "NEW GUIDES",

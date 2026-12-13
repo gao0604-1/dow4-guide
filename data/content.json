@@ -1417,6 +1417,116 @@
     "Tool",
     "Matchup matrix"
    ]
+  ],
+  "unit-slugga-boyz-deep-dive.html": [
+   [
+    "units-orks.html",
+    "Roster",
+    "Ork units explained"
+   ],
+   [
+    "play-orks.html",
+    "Faction",
+    "How to play Orks"
+   ],
+   [
+    "unit-tactical-squad-deep-dive.html",
+    "Deep dive",
+    "Tactical Squad"
+   ],
+   [
+    "beat-orks.html",
+    "Counter",
+    "Beat Orks"
+   ]
+  ],
+  "unit-tactical-squad-deep-dive.html": [
+   [
+    "units-space-marines.html",
+    "Roster",
+    "Space Marine units"
+   ],
+   [
+    "play-space-marines.html",
+    "Faction",
+    "How to play Space Marines"
+   ],
+   [
+    "unit-slugga-boyz-deep-dive.html",
+    "Deep dive",
+    "Slugga Boyz"
+   ],
+   [
+    "beat-space-marines.html",
+    "Counter",
+    "Beat Space Marines"
+   ]
+  ],
+  "unit-immortals-deep-dive.html": [
+   [
+    "units-necrons.html",
+    "Roster",
+    "Necron units explained"
+   ],
+   [
+    "play-necrons.html",
+    "Faction",
+    "How to play Necrons"
+   ],
+   [
+    "unit-skitarii-deep-dive.html",
+    "Deep dive",
+    "Skitarii"
+   ],
+   [
+    "beat-necrons.html",
+    "Counter",
+    "Beat Necrons"
+   ]
+  ],
+  "unit-skitarii-deep-dive.html": [
+   [
+    "units-admech.html",
+    "Roster",
+    "AdMech units explained"
+   ],
+   [
+    "play-admech.html",
+    "Faction",
+    "How to play Admech"
+   ],
+   [
+    "unit-immortals-deep-dive.html",
+    "Deep dive",
+    "Immortals"
+   ],
+   [
+    "beat-admech.html",
+    "Counter",
+    "Beat Admech"
+   ]
+  ],
+  "opening-flow.html": [
+   [
+    "build-order-planner.html",
+    "Tool",
+    "Build order planner"
+   ],
+   [
+    "learning-path.html",
+    "Guide",
+    "Learning path"
+   ],
+   [
+    "first-hour.html",
+    "Guide",
+    "Your first hour"
+   ],
+   [
+    "economy-habits.html",
+    "Guide",
+    "Economy habits"
+   ]
   ]
  }
 }
