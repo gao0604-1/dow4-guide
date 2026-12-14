@@ -1,6 +1,14 @@
 {
  "posts": [
   {
+   "slug": "community-questions-series",
+   "title": "Four questions players keep asking",
+   "tag": "NEW GUIDES",
+   "date": "2026-12-14",
+   "summary": "Focus fire priority, auto-reinforce, retreat and veterans, and the pause question — answered without invented numbers.",
+   "body": "We spent time reading what players actually ask in forums, and wrote four guides around the questions that come up again and again. [What to target first](target-priority.html) gives a decision order for focus fire. [Auto-reinforce](auto-reinforce.html) explains why the handy setting quietly spends your resources. [Retreat and veteran squads](retreat-veterancy.html) shows why a squad that lives is worth more than one that fights to the end. [Can you pause and give orders?](tactical-pause.html) answers a question people search for constantly.\\n\\nAll four are original decision guidance built on the faction and unit information already on this site. They give no invented statistics and make no official balance claims — where something is player practice, it is labelled. Find them in the Player questions answered section on the [all guides page](guides.html)."
+  },
+  {
    "slug": "army-building-series",
    "title": "Build your army by job",
    "tag": "NEW GUIDES",

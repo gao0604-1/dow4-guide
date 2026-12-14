@@ -442,5 +442,29 @@
   "u": "army-transitions.html",
   "d": "The signals that say your army has stopped fitting the game, and the traps that make players switch too early. Decision framework, no invented timings.",
   "k": "dawn of war 4 when to change switch army composition transition signals evidence patience no timings"
+ },
+ {
+  "t": "What to Target First — Focus Fire Priority — Dawn of War 4",
+  "u": "target-priority.html",
+  "d": "A four-step decision order for focus fire: what is hurting you, what is easy to kill, what supports the rest, then everything else. No invented stats.",
+  "k": "dawn of war 4 what to target first focus fire priority shoot frontline hero ranged decision order no stats"
+ },
+ {
+  "t": "Auto-Reinforce: strong but not free — Dawn of War 4",
+  "u": "auto-reinforce.html",
+  "d": "Auto-reinforce keeps squads full but every replacement spends resources. Learn when to use it and when it costs you the game.",
+  "k": "dawn of war 4 auto reinforce setting cost resources economy drain when to turn off beginner"
+ },
+ {
+  "t": "Retreat and Veteran Squads — Dawn of War 4",
+  "u": "retreat-veterancy.html",
+  "d": "A squad that retreats keeps its experience; a wiped squad loses it. Why pulling back is an investment, not a defeat.",
+  "k": "dawn of war 4 retreat veteran squads experience save unit pull back melee no stats"
+ },
+ {
+  "t": "Can You Pause and Give Orders in Dawn of War 4?",
+  "u": "tactical-pause.html",
+  "d": "The single-player pause stops the game so you can look, but it is not a full tactical pause you can command from. How to use it well.",
+  "k": "dawn of war 4 can you pause tactical pause give orders single player multiplayer mechanic explained"
  }
 ]

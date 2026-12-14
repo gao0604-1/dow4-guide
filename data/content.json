@@ -1725,6 +1725,94 @@
     "Myth",
     "Expensive = better?"
    ]
+  ],
+  "target-priority.html": [
+   [
+    "pick-your-fight.html",
+    "Guide",
+    "Picking your fights"
+   ],
+   [
+    "reading-the-battle.html",
+    "Guide",
+    "Reading the battle"
+   ],
+   [
+    "myth-kills.html",
+    "Myth",
+    "Kills ≠ winning"
+   ],
+   [
+    "melee-retreat.html",
+    "Guide",
+    "Melee and retreat"
+   ]
+  ],
+  "auto-reinforce.html": [
+   [
+    "resources-explained.html",
+    "Reference",
+    "Resources explained"
+   ],
+   [
+    "economy-habits.html",
+    "Guide",
+    "Economy habits"
+   ],
+   [
+    "retreat-veterancy.html",
+    "Guide",
+    "Retreat & veterans"
+   ],
+   [
+    "beginner-tips.html",
+    "Guide",
+    "Beginner tips"
+   ]
+  ],
+  "retreat-veterancy.html": [
+   [
+    "melee-retreat.html",
+    "Guide",
+    "Melee and retreat"
+   ],
+   [
+    "auto-reinforce.html",
+    "Guide",
+    "Auto-reinforce"
+   ],
+   [
+    "myth-kills.html",
+    "Myth",
+    "Kills ≠ winning"
+   ],
+   [
+    "pick-your-fight.html",
+    "Guide",
+    "Picking your fights"
+   ]
+  ],
+  "tactical-pause.html": [
+   [
+    "reading-the-battle.html",
+    "Guide",
+    "Reading the battle"
+   ],
+   [
+    "beginner-tips.html",
+    "Guide",
+    "Beginner tips"
+   ],
+   [
+    "fixes.html",
+    "Fixes",
+    "Performance fixes"
+   ],
+   [
+    "patches.html",
+    "Tracker",
+    "Patch tracker"
+   ]
   ]
  }
 }
