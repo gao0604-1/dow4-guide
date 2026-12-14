@@ -143,6 +143,14 @@
    "date": "2026-12-13",
    "summary": "四阵营克制系列补齐——怎么打兽人：赢交换、别追兵、按阵营给方案。",
    "body": "四阵营克制攻略补齐了最后一块：[How to beat Orks](beat-orks.html)。\n\n核心不是拼数量——你永远拼不过最便宜的军队。真正的答案是**赢交换**：别追着 Slugga Boyz 满地图跑，用远程和精英惩罚冒进的 cheap infantry，趁 Nobz 还没出来就结束战斗。文章按四个阵营分别给了应对方案，也和其他三篇克制攻略互链。"
+  },
+  {
+   "slug": "base-trade-decisions",
+   "title": "新攻略：基地互拆时怎么选",
+   "tag": "NEW GUIDE",
+   "date": "2026-12-14",
+   "summary": "本周 Steam 最热的基地速攻争论：什么时候守家、什么时候换家、什么时候继续按自己的计划打。",
+   "body": "新文章：[Base trade: when to defend your HQ and when to race theirs](base-trade-decisions.html)。\n\n起点是本周一条 30 多条回复的热帖：玩家抱怨赢了战斗、控了地图，最后却被直捣基地。文章不站队、不编数值，只给一套判断方法——先看对方主力在哪、自己的生产还在不在、打过去到底能换来什么，再决定守、换还是继续打。反复用单个小队救场、边看基地边停产，才是这种局最常见的输法；处理办法接着我们的[早期速攻恢复指南](recovery-rush.html)和[选择交战](pick-your-fight.html)。关于加血、加护甲的提议只是玩家建议，正式改动请看补丁追踪。"
   }
  ]
 }
