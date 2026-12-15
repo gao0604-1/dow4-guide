@@ -673,6 +673,50 @@
     "Read the battle"
    ]
   ],
+  "community-watch.html": [
+   [
+    "base-trade-decisions.html",
+    "Strategy",
+    "Base trade decisions"
+   ],
+   [
+    "fixes.html",
+    "Support",
+    "Fixes and crashes"
+   ],
+   [
+    "patches.html",
+    "Updates",
+    "Patch tracker"
+   ],
+   [
+    "guides.html",
+    "Reference",
+    "All guides"
+   ]
+  ],
+  "my-corner.html": [
+   [
+    "faction-quiz.html",
+    "Tool",
+    "Faction quiz"
+   ],
+   [
+    "campaign-tracker.html",
+    "Tool",
+    "Campaign tracker"
+   ],
+   [
+    "build-order-planner.html",
+    "Tool",
+    "Build order planner"
+   ],
+   [
+    "privacy.html",
+    "About",
+    "Privacy policy"
+   ]
+  ],
   "faction-quiz.html": [
    [
     "factions.html",

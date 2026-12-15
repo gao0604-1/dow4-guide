@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My corner — your saved picks and progress — Dawn of War IV Guides</title>
+<meta name="description" content="A small personal dashboard for Dawn of War IV Guides: your faction pick, campaign milestones and opening checklist, gathered from this browser only.">
+<meta name="msvalidate.01" content="EA212ACD9DE020644DD039C845AEDA1E">
+<link rel="canonical" href="https://dow4fieldguide.com/my-corner.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Dawn of War IV Guides">
+<meta property="og:url" content="https://dow4fieldguide.com/my-corner.html">
+<meta property="og:title" content="My corner — your saved picks and progress — Dawn of War IV Guides">
+<meta property="og:description" content="A small personal dashboard for Dawn of War IV Guides: your faction pick, campaign milestones and opening checklist, gathered from this browser only.">
+<meta property="og:image" content="https://dow4fieldguide.com/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://dow4fieldguide.com/assets/og-image.png">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/style.css?v=18">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"My corner","description":"A local-only dashboard for saved picks and progress on Dawn of War IV Guides.","applicationCategory":"Utilities","operatingSystem":"Any modern browser","url":"https://dow4fieldguide.com/my-corner.html"}</script>
+</head>
+<body>
+<header class="header"><div class="wrap">
+<div class="logo">DOW <span>IV</span> Guides<small>Explained without the jargon</small></div>
+<nav class="nav">
+<a href="index.html">Home</a><a href="guides.html">All guides</a><a href="blog.html">Updates</a><a href="learning-path.html">Learning path</a><a href="campaign.html">Campaign</a><a href="factions.html">Factions</a><a href="resources-explained.html">Resources</a><a href="fixes.html">Fixes</a><a href="faq.html">FAQ</a>
+<a href="my-corner.html">My corner</a></nav>
+</div></header>
+<main class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span class="chev">&rsaquo;</span><a href="guides.html">All guides</a><span class="chev">&rsaquo;</span><span>My corner</span></nav>
+<article>
+<div class="tag">YOUR SPACE</div>
+<h1>My corner</h1>
+<p class="lede">Your faction pick, campaign milestones and opening checklist, gathered in one place. Everything here is read from this browser only.</p>
+
+<p class="meta">Written by the DOW IV Guides editors · Last checked 15 December 2026</p>
+<div class="note"><strong>Privacy note:</strong> This page reads data your browser already saved when you used the faction quiz, campaign tracker and build order planner. Nothing is uploaded, no account is created, and nothing is sent to us. Clearing your browser data clears this page too.</div>
+
+<h2 id="faction">Your faction</h2>
+<div class="card">
+<h3 id="factionTitle">No faction picked yet</h3>
+<p id="factionText">Take the short quiz once and your answer will be remembered here.</p>
+<p><a href="faction-quiz.html">Take the faction quiz &rarr;</a></p>
+</div>
+
+<h2 id="campaign">Campaign progress</h2>
+<div class="card">
+<h3 id="campaignTitle">Nothing tracked yet</h3>
+<p id="campaignText">Tick off milestones in the tracker and your progress will show up here.</p>
+<progress id="campaignBar" max="18" value="0" style="width:100%;max-width:420px"></progress>
+<p><a href="campaign-tracker.html">Open the campaign tracker &rarr;</a></p>
+</div>
+
+<h2 id="plan">Your opening checklist</h2>
+<div class="card">
+<h3 id="planTitle">No checklist saved</h3>
+<p id="planText">Build an opening checklist and it will be waiting for you here next time.</p>
+<progress id="planBar" max="6" value="0" style="width:100%;max-width:420px"></progress>
+<p><a href="build-order-planner.html">Open the build order planner &rarr;</a></p>
+</div>
+
+<h2 id="why">Why this page exists</h2>
+<p>A guide is easy to read once. What brings players back is having somewhere their own progress is waiting. This page is that place: no login, no tracking, just the habits you already built on this site, collected in one view.</p>
+<p>If something looks empty, use the links above first. Your picks and notes stay in this browser, so a different device starts fresh — that is deliberate, because it means we never hold your data.</p>
+
+<script>
+(function () {
+  "use strict";
+  function readJSON(key) {
+    try { return JSON.parse(localStorage.getItem(key) || "null") || {}; } catch (e) { return {}; }
+  }
+  function readText(id, html) {
+    var el = document.getElementById(id);
+    if (el) el.textContent = html;
+  }
+  var names = {ork:"Orks", necron:"Necrons", marine:"Space Marines", admech:"Adeptus Mechanicus"};
+  var guides = {ork:"play-orks.html", necron:"play-necrons.html", marine:"play-space-marines.html", admech:"play-admech.html"};
+  var faction = null;
+  try { faction = localStorage.getItem("dow4-faction-choice-v1"); } catch (e) { faction = null; }
+  if (faction && names[faction]) {
+    readText("factionTitle", "You picked: " + names[faction]);
+    readText("factionText", "Your last faction quiz answer is remembered in this browser. Start with the faction play guide, then come back here when you want your other saved items.");
+    var link = document.createElement("a");
+    link.href = guides[faction];
+    link.textContent = "Read the " + names[faction] + " guide →";
+    document.getElementById("faction").appendChild(link);
+  }
+
+  var camp = readJSON("dow4-campaign-progress-v1");
+  var campGroups = {
+    prologue:2, orks:4, admech:4, necrons:4, marines:4
+  };
+  var campDone = 0;
+  Object.keys(campGroups).forEach(function (chapter) {
+    for (var i = 0; i < campGroups[chapter]; i++) {
+      if (camp[chapter + "-" + i]) campDone++;
+    }
+  });
+  if (campDone > 0) {
+    readText("campaignTitle", campDone + " of 18 milestones done");
+    readText("campaignText", "Your ticks are saved in this browser. The tracker has the full list by campaign.");
+    document.getElementById("campaignBar").value = campDone;
+  }
+
+  var plan = readJSON("dow4-build-plan-v1");
+  var planDone = 0;
+  var notes = [];
+  for (var s = 1; s <= 6; s++) {
+    var id = "s" + s;
+    if (plan[id + "_done"]) planDone++;
+    if (plan[id + "_note"]) notes.push(plan[id + "_note"]);
+  }
+  if (planDone > 0 || notes.length > 0) {
+    readText("planTitle", planDone + " of 6 opening steps checked");
+    readText("planText", notes.length ? "Your saved notes: " + notes.join(" · ") : "Your checklist is saved in this browser. Keep refining it after each match.");
+    document.getElementById("planBar").value = planDone;
+  }
+})();
+</script>
+</article>
+</main>
+<footer class="footer"><div class="wrap">
+<div>Dawn of War IV Guides · Independent fan resource · Not affiliated with KING Art or Games Workshop.</div>
+<div><a href="about.html">About</a> · <a href="privacy.html">Privacy Policy</a> · <a href="copyright.html">Copyright</a> · <a href="terms.html">Terms</a> · <a href="faq.html">FAQ</a> · <a href="feed.xml">RSS</a> · <a href="guides.html">All guides</a></div>
+</div></footer>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "f8051f443e1441abb2a78e21e8c19d9d"}'></script><!-- End Cloudflare Web Analytics -->
+<script src="assets/site.js?v=18" defer></script>
+</body>
+</html>

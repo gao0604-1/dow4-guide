@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"><channel>
+  <title>Dawn of War IV Guides</title>
+  <link>https://dow4fieldguide.com/</link>
+  <description>Original guides, counters, tools and weekly community watch for Warhammer 40,000: Dawn of War IV.</description>
+  <language>en</language>
+  <lastBuildDate>Tue, 15 Dec 2026 11:20:00 +0800</lastBuildDate>
+  <item>
+    <title>新栏目：Community Watch</title>
+    <link>https://dow4fieldguide.com/community-watch.html</link>
+    <guid isPermaLink="false">community-watch-launch</guid>
+    <pubDate>Tue, 15 Dec 2026 00:00:00 +0800</pubDate>
+    <description>每周一档：把 Steam 上真实在吵的事，变成能回答问题的攻略。</description>
+  </item>
+  <item>
+    <title>新工具：My corner</title>
+    <link>https://dow4fieldguide.com/my-corner.html</link>
+    <guid isPermaLink="false">my-corner</guid>
+    <pubDate>Tue, 15 Dec 2026 00:00:00 +0800</pubDate>
+    <description>把你的阵营选择、战役进度和开局清单收在一页，全部只存在你自己浏览器里。</description>
+  </item>
+  <item>
+    <title>Four questions players keep asking</title>
+    <link>https://dow4fieldguide.com/target-priority.html</link>
+    <guid isPermaLink="false">community-questions-series</guid>
+    <pubDate>Mon, 14 Dec 2026 00:00:00 +0800</pubDate>
+    <description>Focus fire priority, auto-reinforce, retreat and veterans, and the pause question — answered without invented numbers.</description>
+  </item>
+  <item>
+    <title>新攻略：基地互拆时怎么选</title>
+    <link>https://dow4fieldguide.com/base-trade-decisions.html</link>
+    <guid isPermaLink="false">base-trade-decisions</guid>
+    <pubDate>Mon, 14 Dec 2026 00:00:00 +0800</pubDate>
+    <description>本周 Steam 最热的基地速攻争论：什么时候守家、什么时候换家、什么时候继续按自己的计划打。</description>
+  </item>
+  <item>
+    <title>Build your army by job</title>
+    <link>https://dow4fieldguide.com/army-roles.html</link>
+    <guid isPermaLink="false">army-building-series</guid>
+    <pubDate>Sun, 13 Dec 2026 00:00:00 +0800</pubDate>
+    <description>Three guides on army composition — the five roles, a four-step build loop, and when to switch.</description>
+  </item>
+  <item>
+    <title>Five strategy myths, taken apart</title>
+    <link>https://dow4fieldguide.com/myth-more-units.html</link>
+    <guid isPermaLink="false">common-myths-series</guid>
+    <pubDate>Sun, 13 Dec 2026 00:00:00 +0800</pubDate>
+    <description>Why more units, more kills, turtling, expensive units and tier lists can all mislead you.</description>
+  </item>
+  <item>
+    <title>Five new deep-dive guides</title>
+    <link>https://dow4fieldguide.com/unit-slugga-boyz-deep-dive.html</link>
+    <guid isPermaLink="false">unit-deep-dives-and-opening-flow</guid>
+    <pubDate>Sun, 13 Dec 2026 00:00:00 +0800</pubDate>
+    <description>Slugga Boyz, Tactical Squad, Immortals, Skitarii deep dives, plus a faction-neutral opening framework.</description>
+  </item>
+  <item>
+    <title>Three new matchup reviews</title>
+    <link>https://dow4fieldguide.com/matchup-orks-vs-sm.html</link>
+    <guid isPermaLink="false">matchup-reviews-series</guid>
+    <pubDate>Sun, 13 Dec 2026 00:00:00 +0800</pubDate>
+    <description>Orks vs Space Marines, Orks vs Necrons and Space Marines vs Adeptus Mechanicus — three head-to-head breakdowns.</description>
+  </item>
+  <item>
+    <title>新攻略：怎么打兽人</title>
+    <link>https://dow4fieldguide.com/beat-orks.html</link>
+    <guid isPermaLink="false">beat-orks-guide</guid>
+    <pubDate>Sun, 13 Dec 2026 00:00:00 +0800</pubDate>
+    <description>四阵营克制系列补齐——怎么打兽人：赢交换、别追兵、按阵营给方案。</description>
+  </item>
+  <item>
+    <title>Track your campaign progress</title>
+    <link>https://dow4fieldguide.com/campaign-tracker.html</link>
+    <guid isPermaLink="false">campaign-tracker-live</guid>
+    <pubDate>Sat, 12 Dec 2026 00:00:00 +0800</pubDate>
+    <description>A new checklist lets you mark each campaign milestone. Progress saves in your browser automatically.</description>
+  </item>
+  <item>
+    <title>Find your faction with our new quiz</title>
+    <link>https://dow4fieldguide.com/faction-quiz.html</link>
+    <guid isPermaLink="false">faction-quiz-live</guid>
+    <pubDate>Sat, 12 Dec 2026 00:00:00 +0800</pubDate>
+    <description>Five quick questions, a straight answer, and the right guide to read next — no sign-up needed.</description>
+  </item>
+  <item>
+    <title>New guide: picking your fights</title>
+    <link>https://dow4fieldguide.com/pick-your-fight.html</link>
+    <guid isPermaLink="false">pick-your-fight-guide</guid>
+    <pubDate>Sat, 12 Dec 2026 00:00:00 +0800</pubDate>
+    <description>When to walk away from a capture point, and how to make the other player attack into you.</description>
+  </item>
+</channel></rss>

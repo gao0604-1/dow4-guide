@@ -159,6 +159,22 @@
    "date": "2026-12-14",
    "summary": "本周 Steam 最热的基地速攻争论：什么时候守家、什么时候换家、什么时候继续按自己的计划打。",
    "body": "新文章：[Base trade: when to defend your HQ and when to race theirs](base-trade-decisions.html)。\n\n起点是本周一条 30 多条回复的热帖：玩家抱怨赢了战斗、控了地图，最后却被直捣基地。文章不站队、不编数值，只给一套判断方法——先看对方主力在哪、自己的生产还在不在、打过去到底能换来什么，再决定守、换还是继续打。反复用单个小队救场、边看基地边停产，才是这种局最常见的输法；处理办法接着我们的[早期速攻恢复指南](recovery-rush.html)和[选择交战](pick-your-fight.html)。关于加血、加护甲的提议只是玩家建议，正式改动请看补丁追踪。"
+  },
+  {
+   "slug": "community-watch-launch",
+   "title": "新栏目：Community Watch",
+   "tag": "COMMUNITY WATCH",
+   "date": "2026-12-15",
+   "summary": "每周一档：把 Steam 上真实在吵的事，变成能回答问题的攻略。",
+   "body": "新栏目上线：[Community Watch — week of 14 December 2026](community-watch.html)。\n\n第一期覆盖五个真实话题：基地互拆、Necron 滚雪球的争论、战役存档覆盖、3v3 AI 和更新后崩溃。做法是只写能负责任地说的内容——玩家给的数字当 claims 处理，官方没确认的一律不宣称，每条都配上真正回答问题的站内指南。以后每周一更新，也在首页顶部和 [RSS feed](feed.xml) 里放出。想让我们回答什么，直接在文章评论区留具体问题。"
+  },
+  {
+   "slug": "my-corner",
+   "title": "新工具：My corner",
+   "tag": "NEW TOOL",
+   "date": "2026-12-15",
+   "summary": "把你的阵营选择、战役进度和开局清单收在一页，全部只存在你自己浏览器里。",
+   "body": "新工具：[My corner](my-corner.html)。\n\n它把站点里三个工具留下的本地记录汇总起来：阵营小测的结果、战役追踪的勾选、开局清单的完成项和备注。打开就能看到\"你选了什么、打到哪了、开局练到哪一步\"。不登录、不上传、不跨设备同步——这样才不需要碰你的个人数据。阵营小测现在也会记住你的结果，下次打开就有。想从头开始，去对应的工具页继续改就行。"
   }
  ]
 }
