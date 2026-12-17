@@ -1,6 +1,14 @@
 {
  "posts": [
   {
+   "slug": "army-upkeep-guide",
+   "title": "New guide: upkeep and army size",
+   "tag": "NEW GUIDE",
+   "date": "2026-12-17",
+   "summary": "Why the red Supply Cost figure matters more than stored resources when your army looks too small.",
+   "body": "Two of this week's busiest Steam threads asked the same question from different angles: why an opponent on fewer points can field a bigger army, and why adding more squads against Insane AI seems to make things worse. Our new guide answers the part we can answer responsibly.\n\n[Upkeep and army size](army-upkeep.html) starts with the red number in brackets beside your Requisition income — the army's per-minute Supply Cost — and shows why a squad keeps costing you after it is built. It gives four checks to run before you add another squad, and it separates community habits from confirmed rules. Claims about AI income bonuses and faction strength are deliberately left as claims, not printed as facts.\n\nRead it here: [Upkeep and army size](army-upkeep.html)"
+  },
+  {
    "slug": "community-questions-series",
    "title": "Four questions players keep asking",
    "tag": "NEW GUIDES",

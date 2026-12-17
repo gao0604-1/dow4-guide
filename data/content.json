@@ -297,6 +297,11 @@
     "ork-rush.html",
     "Counters",
     "Counter the Ork rush"
+   ],
+   [
+    "army-upkeep.html",
+    "Economy",
+    "Army upkeep"
    ]
   ],
   "unit-costs.html": [
@@ -813,6 +818,33 @@
     "first-multiplayer.html",
     "Multiplayer",
     "First multiplayer match"
+   ],
+   [
+    "army-upkeep.html",
+    "Economy",
+    "Army upkeep"
+   ]
+  ],
+  "army-upkeep.html": [
+   [
+    "resources-explained.html",
+    "Reference",
+    "Resources explained"
+   ],
+   [
+    "economy-habits.html",
+    "Economy",
+    "Economy habits"
+   ],
+   [
+    "auto-reinforce.html",
+    "Economy",
+    "Auto-reinforce"
+   ],
+   [
+    "myth-more-units.html",
+    "Myth",
+    "More units?"
    ]
   ],
   "scouting.html": [
