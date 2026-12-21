@@ -1,6 +1,14 @@
 {
  "posts": [
   {
+   "slug": "team-game-basics-guide",
+   "title": "New guide: team games with strangers",
+   "tag": "NEW GUIDE",
+   "date": "2026-12-21",
+   "summary": "Three jobs, short callouts and a calmer way to play random 3v3s — drawn from this week's ranked and team-game threads.",
+   "body": "本周 Steam 上两拨讨论其实在问同一件事：3v3 里队友各打各的、排位大厅里又临时换阵营，到底怎么打才不崩。新文章 [Team games with strangers: roles, pings and expectations](team-game-basics.html) 不谈胜率，也不猜匹配规则，只给一套能照做的办法：开局选一个_job_（前线、占点、辅助）并说清楚；看小地图盯队友和对方主力走向；用短句报事实，不吵“菜就多练”。\n\n文章特别处理了本周最热的两类争论：Necron 数值表和 Ork 维护费。玩家给的数字一律按玩家说法处理，真正能落地的是维护费红字和别把小队一个个送进败局。想接着看，去 [Army upkeep](army-upkeep.html)、[Reading the battle](reading-the-battle.html) 和 [Base trade decisions](base-trade-decisions.html)。官方改动还是以补丁追踪为准。"
+  },
+  {
    "slug": "2026-12-19-development-update",
    "title": "官方开发更新：正在改什么，2027 年有哪些免费内容",
    "tag": "NEWS",

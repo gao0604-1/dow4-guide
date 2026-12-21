@@ -1889,6 +1889,28 @@
     "Tracker",
     "Patch tracker"
    ]
+  ],
+  "team-game-basics.html": [
+   [
+    "first-multiplayer.html",
+    "Beginners",
+    "First multiplayer match"
+   ],
+   [
+    "reading-the-battle.html",
+    "Guide",
+    "Reading the battle"
+   ],
+   [
+    "army-upkeep.html",
+    "Economy",
+    "Army upkeep"
+   ],
+   [
+    "base-trade-decisions.html",
+    "Guide",
+    "Base trade decisions"
+   ]
   ]
  }
 }

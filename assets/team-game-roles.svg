@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 340" width="900" height="340" role="img" aria-label="Team game checklist: pick one job, watch the map, call short facts">
+<style>
+    .t{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;fill:#14233a}
+    .s{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;fill:#5c6270}
+    .b{fill:#ffffff;stroke:#c7d2e4;stroke-width:2}
+    .n{fill:#1b4d89}
+    .hi{fill:#eef4fc;stroke:#1b4d89;stroke-width:2}
+</style>
+  <rect width="900" height="340" fill="#f6f8fc"/>
+  <text x="450" y="44" text-anchor="middle" class="t" style="font-size:24px" font-weight="700">Playing with random teammates?</text>
+  <text x="450" y="70" text-anchor="middle" class="s" style="font-size:13px">Three habits that make a 3v3 feel like a team game.</text>
+
+  <rect x="60" y="106" width="780" height="52" rx="10" class="b"/>
+  <rect x="78" y="119" width="26" height="26" rx="6" class="hi"/>
+  <text x="91" y="138" text-anchor="middle" class="n" style="font-size:16px" font-weight="700">1</text>
+  <text x="118" y="138" class="t" style="font-size:16px" font-weight="700">Pick one job</text>
+  <text x="260" y="138" class="s" style="font-size:14px">Front line, ground, or support — say it early.</text>
+
+  <rect x="60" y="174" width="780" height="52" rx="10" class="b"/>
+  <rect x="78" y="187" width="26" height="26" rx="6" class="hi"/>
+  <text x="91" y="206" text-anchor="middle" class="n" style="font-size:16px" font-weight="700">2</text>
+  <text x="118" y="206" class="t" style="font-size:16px" font-weight="700">Watch the map</text>
+  <text x="260" y="206" class="s" style="font-size:14px">Production, enemy direction, teammate in trouble.</text>
+
+  <rect x="60" y="242" width="780" height="52" rx="10" class="b"/>
+  <rect x="78" y="255" width="26" height="26" rx="6" class="hi"/>
+  <text x="91" y="274" text-anchor="middle" class="n" style="font-size:16px" font-weight="700">3</text>
+  <text x="118" y="274" class="t" style="font-size:16px" font-weight="700">Call short facts</text>
+  <text x="260" y="274" class="s" style="font-size:14px">"Left push" beats a lecture after the match.</text>
+</svg>
