@@ -718,6 +718,104 @@
     });
   }
 
+  // ---------- save a guide for later (local storage only) ----------
+  // No account, no upload: the list lives in this browser's localStorage and
+  // is rendered only on My corner. Any page can opt in with data-save-btn.
+  function initSaveForLater() {
+    var KEY = 'dow4-read-next-v1';
+    function read() {
+      try {
+        var v = JSON.parse(localStorage.getItem(KEY) || '[]');
+        return Array.isArray(v) ? v.filter(function (i) { return i && typeof i.url === 'string'; }) : [];
+      } catch (e) { return []; }
+    }
+    function write(list) {
+      try { localStorage.setItem(KEY, JSON.stringify(list.slice(0, 20))); } catch (e) {}
+    }
+    function isSaved(url) {
+      return read().some(function (i) { return i.url === url; });
+    }
+    function label(btn, saved) {
+      btn.textContent = saved ? 'Saved for later ✓' : 'Save for later';
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+    }
+    function msg(text, sel) {
+      var el = document.querySelector(sel || '[data-save-msg]');
+      if (el) el.textContent = text;
+    }
+
+    var buttons = document.querySelectorAll('[data-save-btn]');
+    Array.prototype.forEach.call(buttons, function (btn) {
+      var url = btn.getAttribute('data-save-href') || location.pathname.split('/').pop();
+      var title = btn.getAttribute('data-save-title') || (document.title || '').split(' — ')[0];
+      label(btn, isSaved(url));
+      btn.addEventListener('click', function () {
+        var list = read();
+        var idx = -1;
+        list.forEach(function (item, i) { if (item.url === url) idx = i; });
+        if (idx >= 0) {
+          list.splice(idx, 1);
+          write(list);
+          label(btn, false);
+          msg('Removed from your local reading list.');
+        } else {
+          list.unshift({ title: title, url: url });
+          write(list);
+          label(btn, true);
+          msg(' Saved in this browser — find it in My corner.');
+        }
+      });
+    });
+
+    var box = document.getElementById('readNextList');
+    if (!box) return;
+    function render() {
+      var list = read();
+      box.innerHTML = '';
+      if (!list.length) {
+        var empty = document.createElement('p');
+        empty.textContent = 'Nothing saved yet. Use the "Save for later" button on any guide to keep it here.';
+        box.appendChild(empty);
+        return;
+      }
+      var ul = document.createElement('ul');
+      list.forEach(function (item) {
+        var li = document.createElement('li');
+        var a = document.createElement('a');
+        a.href = item.url;
+        a.textContent = item.title || item.url;
+        var remove = document.createElement('button');
+        remove.type = 'button';
+        remove.className = 'btn-ghost';
+        remove.textContent = 'Remove';
+        remove.style.marginLeft = '10px';
+        remove.addEventListener('click', function () {
+          write(read().filter(function (i) { return i.url !== item.url; }));
+          Array.prototype.forEach.call(buttons, function (btn) {
+            if ((btn.getAttribute('data-save-href') || location.pathname.split('/').pop()) === item.url) label(btn, false);
+          });
+          render();
+        });
+        li.appendChild(a);
+        li.appendChild(remove);
+        ul.appendChild(li);
+      });
+      box.appendChild(ul);
+      var clear = document.createElement('button');
+      clear.type = 'button';
+      clear.className = 'btn-ghost';
+      clear.textContent = 'Clear reading list';
+      clear.style.marginTop = '12px';
+      clear.addEventListener('click', function () {
+        write([]);
+        Array.prototype.forEach.call(buttons, function (btn) { label(btn, false); });
+        render();
+      });
+      box.appendChild(clear);
+    }
+    render();
+  }
+
   // ---------- cookie notice ----------
   function initCookieNotice() {
     var KEY = 'dow4-cookie-notice-v1';
@@ -744,6 +842,7 @@
     init(data || null);
     try { initSearch(); } catch (e) {}
     try { initShareResult(); } catch (e) {}
+    try { initSaveForLater(); } catch (e) {}
     try { initCookieNotice(); } catch (e) {}
   }
 

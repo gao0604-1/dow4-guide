@@ -4,7 +4,21 @@
   <link>https://dow4fieldguide.com/</link>
   <description>Original guides, counters, tools and weekly community watch for Warhammer 40,000: Dawn of War IV.</description>
   <language>en</language>
-  <lastBuildDate>Wed, 23 Dec 2026 20:50:00 +0800</lastBuildDate>
+  <lastBuildDate>Wed, 23 Dec 2026 21:00:00 +0800</lastBuildDate>
+  <item>
+    <title>New guide: read a skirmish map before your first building</title>
+    <link>https://dow4fieldguide.com/reading-a-skirmish-map.html</link>
+    <guid isPermaLink="false">reading-a-skirmish-map-guide</guid>
+    <pubDate>Wed, 23 Dec 2026 21:00:00 +0800</pubDate>
+    <description>Four checks for spawn, resource points, lanes and retreat lines before you place your first building.</description>
+  </item>
+  <item>
+    <title>New guide: patch-day checklist</title>
+    <link>https://dow4fieldguide.com/patch-day-checklist.html</link>
+    <guid isPermaLink="false">patch-day-checklist-guide</guid>
+    <pubDate>Wed, 23 Dec 2026 21:00:00 +0800</pubDate>
+    <description>Separate official notes from player reports, then re-test your own opening and one matchup.</description>
+  </item>
   <item>
     <title>New guide: Dawn of War IV for DoW I &amp; II veterans</title>
     <link>https://dow4fieldguide.com/veterans-to-dow4.html</link>

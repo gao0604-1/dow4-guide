@@ -1955,6 +1955,50 @@
     "Beginners",
     "Seven common mistakes"
    ]
+  ],
+  "reading-a-skirmish-map.html": [
+   [
+    "skirmish-setup.html",
+    "Practice",
+    "Skirmish practice"
+   ],
+   [
+    "scouting.html",
+    "Skill",
+    "Scouting and the minimap"
+   ],
+   [
+    "recovery-tugofwar.html",
+    "Recovery",
+    "Capture tug of war"
+   ],
+   [
+    "melee-retreat.html",
+    "Skill",
+    "Melee control and retreat"
+   ]
+  ],
+  "patch-day-checklist.html": [
+   [
+    "patches.html",
+    "Updates",
+    "Patch tracker"
+   ],
+   [
+    "fixes.html",
+    "Support",
+    "Fixes and performance"
+   ],
+   [
+    "unit-costs.html",
+    "Data",
+    "Unit costs"
+   ],
+   [
+    "replay-review.html",
+    "Practice",
+    "Replay review"
+   ]
   ]
  }
 }

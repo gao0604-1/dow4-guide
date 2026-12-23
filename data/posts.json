@@ -1,6 +1,22 @@
 {
  "posts": [
   {
+   "slug": "reading-a-skirmish-map-guide",
+   "title": "New guide: read a skirmish map before your first building",
+   "tag": "NEW GUIDE",
+   "date": "2026-12-23",
+   "summary": "开局第一分钟的四项地图检查：出生点、能守住的资源点、关键路线、撤退线。",
+   "body": "新文章：[How to read a skirmish map before your first building](reading-a-skirmish-map.html)。\n\n建造顺序回答「造什么」，地图回答「在哪打、为什么」。这篇把开局前的观察拆成四步：看出生点哪侧暴露、哪侧有地形掩护；只数自己真能守住的采集点，而不是地图上所有点；辨认决定胜负的一两条主通道；提前找好受伤时能借掩体或建筑撤离的路线。最后把四步压成一句开局意图，并在首次扩张和敌方主力出现时重读一遍。\n\n全部标为 community practice，不写未经核实的地图数值或「最佳地图」。配套：[Skirmish practice](skirmish-setup.html)、[Scouting and the minimap](scouting.html)、[The capture-point tug of war](recovery-tugofwar.html)。文章顶部新增「Save for later」按钮，收藏清单只存在你自己的浏览器 [My corner](my-corner.html)，不登录、不上传。"
+  },
+  {
+   "slug": "patch-day-checklist-guide",
+   "title": "New guide: patch-day checklist",
+   "tag": "NEW GUIDE",
+   "date": "2026-12-23",
+   "summary": "补丁日别被论坛结论带节奏：先看官方说明，再把改动和玩家说法分开，然后只复测自己的开局与一个对局。",
+   "body": "新文章：[Patch-day checklist: what to re-check after every update](patch-day-checklist.html)。\n\n补丁后一小时里最响的往往是玩家的几局感受，不是测量结果。这份清单给六步冷静做法：先读官方补丁说明并记版本日期；把「已确认」和「社区反馈」分成两栏；以客户端内提示为准再核对成本表与红字维护费；用惯常开局打一局遭遇战只做观察；只复测一个最常见的对局，不因一篇帖子当天换阵营；最后写三行带日期的本地记录。\n\n不发布胜率、梯队或未经证实的数值；官方改动记录见 [Patch tracker](patches.html)，技术问题见 [Fixes](fixes.html)。"
+  },
+  {
    "slug": "veterans-to-dow4-guide",
    "title": "New guide: Dawn of War IV for DoW I & II veterans",
    "tag": "NEW GUIDE",
