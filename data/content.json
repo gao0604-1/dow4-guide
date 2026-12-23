@@ -190,6 +190,11 @@
  "related": {
   "campaign.html": [
    [
+    "veterans-to-dow4.html",
+    "Returning players",
+    "Coming from DoW I or II"
+   ],
+   [
     "campaign-tracker.html",
     "Interactive",
     "Progress tracker"
@@ -283,6 +288,11 @@
    ]
   ],
   "resources-explained.html": [
+   [
+    "patch-day-checklist.html",
+    "Routine",
+    "Patch-day checklist"
+   ],
    [
     "unit-costs.html",
     "Data",
@@ -409,6 +419,11 @@
   ],
   "fixes.html": [
    [
+    "patch-day-checklist.html",
+    "Patch-day checklist",
+    "Patch-day checklist"
+   ],
+   [
     "performance-settings.html",
     "Performance",
     "Graphics settings explained"
@@ -430,6 +445,11 @@
    ]
   ],
   "beginner-tips.html": [
+   [
+    "reading-a-skirmish-map.html",
+    "Strategy",
+    "Read a skirmish map"
+   ],
    [
     "learning-path.html",
     "Start here",
@@ -462,6 +482,11 @@
    ]
   ],
   "faq.html": [
+   [
+    "patch-day-checklist.html",
+    "Routine",
+    "Patch-day checklist"
+   ],
    [
     "fixes.html",
     "Support",
@@ -849,6 +874,11 @@
   ],
   "scouting.html": [
    [
+    "reading-a-skirmish-map.html",
+    "Strategy",
+    "Read a skirmish map"
+   ],
+   [
     "reading-the-battle.html",
     "Strategy",
     "Read the battle"
@@ -984,6 +1014,11 @@
    ]
   ],
   "skirmish-setup.html": [
+   [
+    "reading-a-skirmish-map.html",
+    "Strategy",
+    "Read a skirmish map"
+   ],
    [
     "first-multiplayer.html",
     "Multiplayer",
@@ -1892,6 +1927,11 @@
   ],
   "team-game-basics.html": [
    [
+    "reading-a-skirmish-map.html",
+    "Strategy",
+    "Read a skirmish map"
+   ],
+   [
     "first-multiplayer.html",
     "Beginners",
     "First multiplayer match"
@@ -1914,6 +1954,11 @@
   ],
   "veterans-to-dow4.html": [
    [
+    "replay-review.html",
+    "Practice",
+    "6-question replay review"
+   ],
+   [
     "resources-explained.html",
     "Reference",
     "Resources explained"
@@ -1935,6 +1980,11 @@
    ]
   ],
   "replay-review.html": [
+   [
+    "patch-day-checklist.html",
+    "Routine",
+    "Patch-day checklist"
+   ],
    [
     "reading-the-battle.html",
     "Guide",
@@ -1998,6 +2048,13 @@
     "replay-review.html",
     "Practice",
     "Replay review"
+   ]
+  ],
+  "patches.html": [
+   [
+    "patch-day-checklist.html",
+    "Routine",
+    "Patch-day checklist"
    ]
   ]
  }

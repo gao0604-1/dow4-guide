@@ -26,6 +26,7 @@
   var ARTICLE_ORDER = [
     ['first-hour.html', 'Your first hour'],
     ['about.html', 'About this site'],
+    ['veterans-to-dow4.html', 'Coming from DoW I or II'],
     ['glossary.html', 'The glossary'],
     ['beginner-tips.html', '20 beginner tips'],
     ['campaign.html', 'Campaign order'],
@@ -35,6 +36,7 @@
     ['campaign-tips-necrons.html', 'Necron campaign tips'],
     ['campaign-tips-space-marines.html', 'Space Marine finale tips'],
     ['campaign-tracker.html', 'Progress tracker'],
+    ['campaign-stuck.html', 'Campaign stuck'],
     ['coop.html', 'Campaign co-op'],
     ['faction-quiz.html', 'Faction quiz'],
     ['matchup-matrix.html', 'Matchup matrix'],
@@ -85,16 +87,19 @@
     ['army-roles.html', 'The five army jobs'],
     ['army-composition-guide.html', 'Building a balanced army'],
     ['army-transitions.html', 'When to switch composition'],
+    ['wargear-swaps.html', 'Wargear swaps'],
     ['target-priority.html', 'What to target first'],
     ['auto-reinforce.html', 'Auto-reinforce'],
     ['retreat-veterancy.html', 'Retreat & veterans'],
     ['tactical-pause.html', 'Tactical pause'],
     ['mistakes.html', '7 losing mistakes'],
-    ['skirmish-setup.html', 'Skirmish practice'],
+    ['replay-review.html', 'Replay review'],
+    ['reading-a-skirmish-map.html', 'Read a skirmish map'],
     ['last-stand.html', 'Last Stand mode'],
     ['fixes.html', 'Fixes & performance'],
     ['performance-settings.html', 'Graphics settings'],
     ['patches.html', 'Patch tracker'],
+    ['patch-day-checklist.html', 'Patch-day checklist'],
     ['editions.html', 'Which edition to buy'],
     ['faq.html', 'FAQ']
   ];
@@ -514,6 +519,60 @@
           if (curIdx < ARTICLE_ORDER.length - 1) nav.appendChild(navLink(ARTICLE_ORDER[curIdx + 1], 'next', 'Next \u2192'));
           else nav.appendChild(document.createElement('span'));
           article.appendChild(nav);
+        }
+      }
+
+      // 30-second takeaway + next read, near the top of every guide.
+      // Derived from the page's own TL;DR or description, so no separate data
+      // set has to be maintained and no visitor data is collected.
+      var skipQuick = ['404.html', 'privacy.html', 'copyright.html', 'terms.html'];
+      var firstH2 = article.querySelector('h2');
+      if (!document.querySelector('.quick-bar') && firstH2 && skipQuick.indexOf(page) < 0) {
+        var tldrP = article.querySelector('.tldr p');
+        var summary = tldrP ? (tldrP.textContent || '') : '';
+        if (!summary) {
+          var desc = document.querySelector('meta[name="description"]');
+          summary = desc ? (desc.getAttribute('content') || '') : '';
+        }
+        if (!summary) {
+          var lede = article.querySelector('.lede');
+          summary = lede ? (lede.textContent || '') : '';
+        }
+        summary = summary.replace(/\s+/g, ' ').trim();
+        if (summary.length > 260) {
+          var cut = summary.slice(0, 260);
+          var dot = cut.lastIndexOf('. ');
+          summary = (dot > 140 ? cut.slice(0, dot + 1) : cut.replace(/\s+\S*$/, '')) + '\u2026';
+        }
+        var nextGuide = null;
+        if (items && items.length) {
+          nextGuide = { url: items[0][0], title: items[0][2] };
+        } else if (curIdx >= 0 && curIdx < ARTICLE_ORDER.length - 1) {
+          nextGuide = { url: ARTICLE_ORDER[curIdx + 1][0], title: ARTICLE_ORDER[curIdx + 1][1] };
+        }
+        if (summary && nextGuide) {
+          var qb = document.createElement('section');
+          qb.className = 'quick-bar';
+          qb.setAttribute('aria-label', '30-second takeaway and next read');
+          var qbLabel = document.createElement('div');
+          qbLabel.className = 'qb-label';
+          qbLabel.textContent = '30-second takeaway & next read';
+          var qbText = document.createElement('p');
+          qbText.className = 'qb-text';
+          qbText.textContent = summary;
+          var qbNext = document.createElement('div');
+          qbNext.className = 'qb-next';
+          var qbStrong = document.createElement('strong');
+          qbStrong.textContent = 'Next up:';
+          var qbLink = document.createElement('a');
+          qbLink.href = nextGuide.url;
+          qbLink.textContent = nextGuide.title + ' \u2192';
+          qbNext.appendChild(qbStrong);
+          qbNext.appendChild(qbLink);
+          qb.appendChild(qbLabel);
+          qb.appendChild(qbText);
+          qb.appendChild(qbNext);
+          article.insertBefore(qb, firstH2);
         }
       }
 
