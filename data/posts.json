@@ -1,6 +1,22 @@
 {
  "posts": [
   {
+   "slug": "veterans-to-dow4-guide",
+   "title": "New guide: Dawn of War IV for DoW I & II veterans",
+   "tag": "NEW GUIDE",
+   "date": "2026-12-23",
+   "summary": "老玩家回归该先重学什么：HUD 读数、战役分支、近战撤退，以及哪些习惯依旧管用。",
+   "body": "新文章：[Dawn of War IV for DoW I & II veterans](veterans-to-dow4.html)。\n\n玩过前两代的玩家回来，最容易把熟悉的界面数字当成同样的意思。这篇不比哪一代更好，也不列跨代数值表，只把本站已核实的机制按「先重学什么」排好：战役是四条分支路线且合作模式只给房主存档；先看 HUD 绿字与括号里的红字维护费，再挑阵营；近战撤退和自动补员别按旧记忆处理。真正能带过来的是保持生产、控地、别一个个送兵这些基本功。\n\n配套阅读：[Resources explained](resources-explained.html)、[Army upkeep](army-upkeep.html)、[Melee control and retreat](melee-retreat.html)、[Patch tracker](patches.html)。"
+  },
+  {
+   "slug": "replay-review-guide",
+   "title": "New guide: a 6-question replay review after every loss",
+   "tag": "NEW GUIDE",
+   "date": "2026-12-23",
+   "summary": "输了别急着排下一把：六个问题把败局变成下一场只改一件事的练习清单。",
+   "body": "新文章：[A 6-question replay review after every loss](replay-review.html)。\n\n很多复盘之所以没用，是因为一上来就想找「最强配装」或争论平衡。这篇给的是一套五分钟能做完的习惯：依次问生产有没有停、红字维护费怎么变、哪个点被反复填兵、撤退是不是下得太晚、开打时自己在看哪、下一场只改哪一件事。答案只写一句，存在自己电脑或 [My corner](my-corner.html) 本地笔记里，不登录、不上传。\n\n如果败局来自崩溃、同步错误或队友掉线，那就不是战术问题，按 [Fixes](fixes.html) 的公开步骤排查并去官方支持帖报告；平衡改动只看 [Patch tracker](patches.html)。"
+  },
+  {
    "slug": "2026-12-23-king-art-message",
    "title": "KING Art 圣诞前公开信：上线成绩、平衡思路与反作弊",
    "tag": "NEWS",

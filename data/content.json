@@ -16,8 +16,8 @@
   },
   {
    "tag": "FIXES",
-   "title": "Connection Error 32, crashes and low FPS: fixed",
-   "desc": "Launch-week solutions that work: Day 1 Patch, driver versions, the settings that stop stutter, and what has no fix yet.",
+   "title": "Error 32, crashes and low FPS: what works and what still has no fix",
+   "desc": "Published checks for Error 32, crashes and stutter — plus the issues with no confirmed fix yet.",
    "href": "fixes.html"
   },
   {
@@ -1910,6 +1910,50 @@
     "base-trade-decisions.html",
     "Guide",
     "Base trade decisions"
+   ]
+  ],
+  "veterans-to-dow4.html": [
+   [
+    "resources-explained.html",
+    "Reference",
+    "Resources explained"
+   ],
+   [
+    "campaign.html",
+    "Campaign",
+    "Campaign order"
+   ],
+   [
+    "melee-retreat.html",
+    "Guide",
+    "Melee and retreat"
+   ],
+   [
+    "patches.html",
+    "Tracker",
+    "Patch tracker"
+   ]
+  ],
+  "replay-review.html": [
+   [
+    "reading-the-battle.html",
+    "Guide",
+    "Reading the battle"
+   ],
+   [
+    "economy-habits.html",
+    "Economy",
+    "Economy habits"
+   ],
+   [
+    "army-upkeep.html",
+    "Economy",
+    "Army upkeep"
+   ],
+   [
+    "mistakes.html",
+    "Beginners",
+    "Seven common mistakes"
    ]
   ]
  }
