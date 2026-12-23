@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 405" width="900" height="405" role="img" aria-label="Why players leave a 3v3 versus AI game immediately">
+<style>
+  .t{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;fill:#f0f2f7}
+  .g{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;fill:#9aa5bd}
+  .gold{fill:#e8bf49}
+  .card{fill:#1e2636;stroke:#3a465e;stroke-width:2}
+  .hi{fill:#2a2416;stroke:#e8bf49;stroke-width:2}
+  .line{stroke:#3a465e;stroke-width:2}
+</style>
+  <rect width="900" height="405" fill="#141821"/>
+  <text x="450" y="30" text-anchor="middle" class="gold" style="font-size:11px" font-weight="700">DOW IV FIELD GUIDE</text>
+  <text x="450" y="62" text-anchor="middle" class="t" style="font-size:25px" font-weight="700">Left before the match started?</text>
+  <text x="450" y="86" text-anchor="middle" class="g" style="font-size:13px">Two different exits, two different responses</text>
+  <line x1="40" y1="100" x2="860" y2="100" class="line"/>
+  <rect x="56" y="118" width="388" height="218" rx="10" class="hi"/>
+  <text x="74" y="144" class="gold" style="font-size:10px" font-weight="700">CASE A · LOBBY EXIT</text>
+  <text x="74" y="172" class="t" style="font-size:15px" font-weight="700">Joined, then left before loading</text>
+  <text x="74" y="204" class="g" style="font-size:12px">Usually a mismatch, not a personal slight</text>
+  <text x="74" y="232" class="g" style="font-size:12px">Mode, difficulty or team size differed</text>
+  <text x="74" y="260" class="g" style="font-size:12px">Waiting on a friend, misclick or interruption</text>
+  <text x="74" y="300" class="t" style="font-size:13px" font-weight="700">Make the room clear, or play solo custom</text>
+  <rect x="456" y="118" width="388" height="218" rx="10" class="card"/>
+  <text x="474" y="144" class="gold" style="font-size:10px" font-weight="700">CASE B · IN-MATCH DROP</text>
+  <text x="474" y="172" class="t" style="font-size:15px" font-weight="700">Disappeared after the game began</text>
+  <text x="474" y="204" class="g" style="font-size:12px">Could be a connection or sync problem</text>
+  <text x="474" y="232" class="g" style="font-size:12px">Note mode, timing and error message</text>
+  <text x="474" y="260" class="g" style="font-size:12px">Check everyone is on the same patch</text>
+  <text x="474" y="300" class="t" style="font-size:13px" font-weight="700">Use published checks, not blame</text>
+  <text x="450" y="378" text-anchor="middle" class="g" style="font-size:11px">Community practice · dow4fieldguide.com/why-players-leave-match.html</text>
+</svg>

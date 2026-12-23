@@ -402,6 +402,11 @@
   ],
   "editions.html": [
    [
+    "is-16gb-ram-enough.html",
+    "Before you buy",
+    "Is 16 GB RAM enough?"
+   ],
+   [
     "campaign.html",
     "Guides",
     "Campaign order"
@@ -418,6 +423,11 @@
    ]
   ],
   "fixes.html": [
+   [
+    "is-16gb-ram-enough.html",
+    "Before you buy",
+    "Is 16 GB RAM enough?"
+   ],
    [
     "patch-day-checklist.html",
     "Patch-day checklist",
@@ -482,6 +492,11 @@
    ]
   ],
   "faq.html": [
+   [
+    "is-16gb-ram-enough.html",
+    "Before you buy",
+    "Is 16 GB RAM enough?"
+   ],
    [
     "patch-day-checklist.html",
     "Routine",
@@ -587,6 +602,11 @@
    ]
   ],
   "performance-settings.html": [
+   [
+    "is-16gb-ram-enough.html",
+    "Before you buy",
+    "Is 16 GB RAM enough?"
+   ],
    [
     "fixes.html",
     "Support",
@@ -913,6 +933,11 @@
   ],
   "first-multiplayer.html": [
    [
+    "why-players-leave-match.html",
+    "Multiplayer",
+    "Why players leave a 3v3 vs AI"
+   ],
+   [
     "learning-path.html",
     "Start here",
     "Learning path"
@@ -1014,6 +1039,11 @@
    ]
   ],
   "skirmish-setup.html": [
+   [
+    "why-players-leave-match.html",
+    "Multiplayer",
+    "Why players leave a 3v3 vs AI"
+   ],
    [
     "reading-a-skirmish-map.html",
     "Strategy",
@@ -1927,6 +1957,11 @@
   ],
   "team-game-basics.html": [
    [
+    "why-players-leave-match.html",
+    "Multiplayer",
+    "Why players leave a 3v3 vs AI"
+   ],
+   [
     "reading-a-skirmish-map.html",
     "Strategy",
     "Read a skirmish map"
@@ -2055,6 +2090,40 @@
     "patch-day-checklist.html",
     "Routine",
     "Patch-day checklist"
+   ]
+  ],
+  "is-16gb-ram-enough.html": [
+   [
+    "fixes.html",
+    "Requirements",
+    "System requirements and fixes"
+   ],
+   [
+    "performance-settings.html",
+    "Performance",
+    "Graphics settings"
+   ],
+   [
+    "editions.html",
+    "Before you buy",
+    "Commander vs Standard Edition"
+   ]
+  ],
+  "why-players-leave-match.html": [
+   [
+    "team-game-basics.html",
+    "Multiplayer",
+    "Team games with strangers"
+   ],
+   [
+    "skirmish-setup.html",
+    "Practice",
+    "Skirmish setup"
+   ],
+   [
+    "fixes.html",
+    "Support",
+    "Connection checks"
    ]
   ]
  }

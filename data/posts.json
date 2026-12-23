@@ -1,6 +1,22 @@
 {
  "posts": [
   {
+   "slug": "why-players-leave-match-guide",
+   "title": "New guide: why players leave a 3v3 vs AI right after joining",
+   "tag": "NEW GUIDE",
+   "date": "2026-12-23",
+   "summary": "进房就退和开局后掉线是两回事；大多数秒退是房间预期不合，不是针对你。",
+   "body": "新文章：[Why do players leave a 3v3 vs AI match right after joining?](why-players-leave-match.html)。\n\n回应本周 Steam 讨论区「自定义房间标题写了 VERSUS AI，还是有人进来就退」的真实提问。先把加载前退出和开局后掉线分开：前者多与模式、难度、队伍人数预期或在等朋友有关，后者可能是连接或同步问题，应去查公开排查步骤。文章列出玩家常见说法（全部标为 community practice），并给出真正能控制的事：把房间信息写清楚、别为了凑人反复重开、想安静练兵就开单人自定义、人少时把一局当练习。\n\n不猜个人动机、不编匹配惩罚或隐藏规则。配套：[Team games with strangers](team-game-basics.html)、[Skirmish setup](skirmish-setup.html)、[Launch fixes](fixes.html)。另附一张可分享自制图卡 `assets/lobby-etiquette.svg`。"
+  },
+  {
+   "slug": "is-16gb-ram-enough-guide",
+   "title": "New guide: is 16 GB RAM enough for Dawn of War IV?",
+   "tag": "NEW GUIDE",
+   "date": "2026-12-23",
+   "summary": "官方最低配置确实是 16 GB 内存，够跑战役；真正影响体验的是可用内存、显存和硬盘空间。",
+   "body": "新文章：[Is 16 GB RAM enough for Dawn of War IV?](is-16gb-ram-enough.html)。\n\n回应本周 Steam 讨论区「买之前 16 GB DDR5 能不能打通战役」的真实提问。按站内已核实的官方配置：16 GB 内存、6 GB 以上显存、125 GB SSD 属于最低要求，32 GB 是推荐值，所以 16 GB 可以满足战役入门；但最低不等于舒适，Windows 和后台程序会先占用一部分，显存是独立上限，系统内存补不了显卡，大型多人混战更吃 CPU。文章给出买前五分钟自查：看官方商店页当前配置、看空闲内存、留足 SSD 空间、别关页面文件、按一项一项调设置。\n\n不承诺任何具体帧数，也不复述论坛里的内存占用测量当事实。配套：[Fixes and system requirements](fixes.html)、[Graphics settings](performance-settings.html)、[Editions](editions.html)。另附一张可分享自制图卡 `assets/ram-check.svg`。"
+  },
+  {
    "slug": "reading-a-skirmish-map-guide",
    "title": "New guide: read a skirmish map before your first building",
    "tag": "NEW GUIDE",
