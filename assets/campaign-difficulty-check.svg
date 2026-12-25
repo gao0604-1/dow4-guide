@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 405" width="900" height="405" role="img" aria-label="How to check your campaign difficulty: find a fresh enemy squad and read its rank">
+<style>
+  .t{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;fill:#f0f2f7}
+  .g{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;fill:#9aa5bd}
+  .gold{fill:#e8bf49}
+  .card{fill:#1e2636;stroke:#3a465e;stroke-width:2}
+  .hi{fill:#2a2416;stroke:#e8bf49;stroke-width:2}
+  .line{stroke:#3a465e;stroke-width:2}
+</style>
+  <rect width="900" height="405" fill="#141821"/>
+  <text x="450" y="30" text-anchor="middle" class="gold" style="font-size:11px" font-weight="700">DOW IV FIELD GUIDE</text>
+  <text x="450" y="62" text-anchor="middle" class="t" style="font-size:25px" font-weight="700">Which difficulty is my campaign on?</text>
+  <text x="450" y="86" text-anchor="middle" class="g" style="font-size:13px">No save-screen readout · read the rank on a brand-new enemy squad</text>
+  <line x1="40" y1="100" x2="860" y2="100" class="line"/>
+  <rect x="56" y="118" width="388" height="104" rx="10" class="card"/>
+  <text x="74" y="144" class="gold" style="font-size:10px" font-weight="700">01 · FIND FRESH ENEMIES</text>
+  <text x="74" y="168" class="t" style="font-size:14px" font-weight="700">Pick a squad that has not fought yet</text>
+  <text x="74" y="192" class="g" style="font-size:12px">Combat-earned veterancy will skew the reading</text>
+  <rect x="456" y="118" width="388" height="104" rx="10" class="hi"/>
+  <text x="474" y="144" class="gold" style="font-size:10px" font-weight="700">02 · READ THE RANK</text>
+  <text x="474" y="168" class="t" style="font-size:14px" font-weight="700">Normal / below: no bonus reported</text>
+  <text x="474" y="192" class="g" style="font-size:12px">Hard: rank 3 · Insane: rank 6 or 7 (player reports)</text>
+  <rect x="56" y="238" width="388" height="104" rx="10" class="card"/>
+  <text x="74" y="264" class="gold" style="font-size:10px" font-weight="700">03 · MIND THE LOCK</text>
+  <text x="74" y="288" class="t" style="font-size:14px" font-weight="700">Players say it cannot be changed later</text>
+  <text x="74" y="312" class="g" style="font-size:12px">Start Easy/Normal for the story, replay for Hard</text>
+  <rect x="456" y="238" width="388" height="104" rx="10" class="card"/>
+  <text x="474" y="264" class="gold" style="font-size:10px" font-weight="700">04 · KEEP IT SEPARATE</text>
+  <text x="474" y="288" class="t" style="font-size:14px" font-weight="700">Skirmish AI has its own settings</text>
+  <text x="474" y="312" class="g" style="font-size:12px">Do not mix campaign ranks with AI income claims</text>
+  <text x="450" y="378" text-anchor="middle" class="g" style="font-size:11px">Based on the Steam thread "Difficulty level?" (23 Dec 2026) · community reports, not official values</text>
+</svg>

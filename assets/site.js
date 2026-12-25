@@ -70,6 +70,7 @@
     ['read-faction-win-rates.html', 'Reading official win rates'],
     ['repair-vs-reinforce.html', 'Repair vs reinforce'],
     ['admech-builder-micro.html', 'AdMech builder & network'],
+    ['bad-at-rts-should-i-buy.html', 'Should I buy if I am bad at RTS'],
     ['ork-rush.html', 'Counter the Ork rush'],
     ['beat-orks.html', 'Beating Orks'],
     ['beat-necrons.html', 'Beating Necrons'],

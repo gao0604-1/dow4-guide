@@ -1,6 +1,14 @@
 {
  "posts": [
   {
+   "slug": "bad-at-rts-should-i-buy-guide",
+   "title": "New guide: I'm bad at RTS — should I buy Dawn of War IV?",
+   "tag": "NEW GUIDE",
+   "date": "2026-12-25",
+   "summary": "新手最该先问的不是手速，而是愿不愿意出门抢资源点；附购前 5 分钟自查与诚实的不适合清单。",
+   "body": "新文章：[I'm bad at RTS — should I buy Dawn of War IV?](bad-at-rts-should-i-buy.html)。\n\n依据 12 月 21 日发起、25 日仍在回复的 Steam 讨论 «I suck at RTS - Should I get this?»（app 2272360 / 239417599395548489）：楼主玩过 Warcraft III、StarCraft 2 与一些战役，自认不擅长 RTS，想知道 AI 会不会在自己发展时推平基地、战役值不值全价。楼内正面意见提到序章教程、大量 vs AI 内容与 Defense 守波模式；反面意见指出 AI 活跃、资源点必须出门拿、战役难度曲线不均、没有完整战术暂停与速度设置。\n\n文章把玩家说法明确标注为 player reports，不作官方保证；不评全价值不值、不承诺帧数、不编数值。给出三条主要门槛（出门抢点、撤退不等于免疫近战缠住、暂停与速度选项需按当前客户端核实）、帮助新手的合理做法（低难度、自动施法、先试 Defense），以及购前 5 分钟自查清单和「什么时候该跳过」的诚实判断。配套自制图卡 `assets/bad-at-rts-check.svg`，内链 [first-hour](first-hour.html)、[beginner-tips](beginner-tips.html)、[melee-retreat](melee-retreat.html)、[is-16gb-ram-enough](is-16gb-ram-enough.html)。"
+  },
+  {
    "slug": "admech-builder-micro-guide",
    "title": "New guide: expand the Adeptus Mechanicus network without falling behind on troops",
    "tag": "NEW GUIDE",

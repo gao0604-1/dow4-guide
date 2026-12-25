@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 405" width="900" height="405" role="img" aria-label="Insane AI opening: keep capturing ground while fighting instead of turtling">
+<style>
+  .t{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;fill:#f0f2f7}
+  .g{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;fill:#9aa5bd}
+  .gold{fill:#e8bf49}
+  .card{fill:#1e2636;stroke:#3a465e;stroke-width:2}
+  .hi{fill:#2a2416;stroke:#e8bf49;stroke-width:2}
+  .line{stroke:#3a465e;stroke-width:2}
+</style>
+  <rect width="900" height="405" fill="#141821"/>
+  <text x="450" y="30" text-anchor="middle" class="gold" style="font-size:11px" font-weight="700">DOW IV FIELD GUIDE</text>
+  <text x="450" y="62" text-anchor="middle" class="t" style="font-size:25px" font-weight="700">Insane AI swarms you early: what to check</text>
+  <text x="450" y="86" text-anchor="middle" class="g" style="font-size:13px">It is a map-and-income test, not a secret counter unit</text>
+  <line x1="40" y1="100" x2="860" y2="100" class="line"/>
+  <rect x="56" y="118" width="388" height="104" rx="10" class="hi"/>
+  <text x="74" y="144" class="gold" style="font-size:10px" font-weight="700">01 · FIRST 90 SECONDS</text>
+  <text x="74" y="168" class="t" style="font-size:14px" font-weight="700">Capture with your starting squads</text>
+  <text x="74" y="192" class="g" style="font-size:12px">Do not spend the opening walking your army home</text>
+  <rect x="456" y="118" width="388" height="104" rx="10" class="card"/>
+  <text x="474" y="144" class="gold" style="font-size:10px" font-weight="700">02 · TWO THINGS AT ONCE</text>
+  <text x="474" y="168" class="t" style="font-size:14px" font-weight="700">Fight in one place, cap in another</text>
+  <text x="474" y="192" class="g" style="font-size:12px">Losing a skirmish is fine; losing the map is not</text>
+  <rect x="56" y="238" width="388" height="104" rx="10" class="card"/>
+  <text x="74" y="264" class="gold" style="font-size:10px" font-weight="700">03 · SHORTEN RETREATS</text>
+  <text x="74" y="288" class="t" style="font-size:14px" font-weight="700">Forward production changes the path</text>
+  <text x="74" y="312" class="g" style="font-size:12px">Retreats run to the nearest production building</text>
+  <rect x="456" y="238" width="388" height="104" rx="10" class="card"/>
+  <text x="474" y="264" class="gold" style="font-size:10px" font-weight="700">04 · SCREEN MELEE</text>
+  <text x="474" y="288" class="t" style="font-size:14px" font-weight="700">Keep ranged squads from being snagged</text>
+  <text x="474" y="312" class="g" style="font-size:12px">Reported income multipliers are not official notes</text>
+  <text x="450" y="378" text-anchor="middle" class="g" style="font-size:11px">Based on the Steam thread "Orks on insane AI are actually unbeatable?" (25 Dec 2026) · community practice</text>
+</svg>
