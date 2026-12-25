@@ -2125,6 +2125,23 @@
     "Support",
     "Connection checks"
    ]
+  ],
+  "read-faction-win-rates.html": [
+   [
+    "faction-picker.html",
+    "Factions",
+    "Pick a faction by playstyle"
+   ],
+   [
+    "patch-day-checklist.html",
+    "Routine",
+    "Patch-day checklist"
+   ],
+   [
+    "replay-review.html",
+    "Practice",
+    "6-question replay review"
+   ]
   ]
  }
 }

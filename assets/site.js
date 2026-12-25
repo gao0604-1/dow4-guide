@@ -67,6 +67,7 @@
     ['recovery-tugofwar.html', 'The capture-point tug of war'],
     ['first-multiplayer.html', 'From campaign to multiplayer'],
     ['why-players-leave-match.html', 'Why players leave a 3v3 vs AI'],
+    ['read-faction-win-rates.html', 'Reading official win rates'],
     ['ork-rush.html', 'Counter the Ork rush'],
     ['beat-orks.html', 'Beating Orks'],
     ['beat-necrons.html', 'Beating Necrons'],

@@ -1,6 +1,14 @@
 {
  "posts": [
   {
+   "slug": "read-faction-win-rates-guide",
+   "title": "New guide: should you switch factions over the official win rate table?",
+   "tag": "NEW GUIDE",
+   "date": "2026-12-25",
+   "summary": "官方 12 月 23 日公布的阵营胜率是 launch 到 Patch 2 的快照；换阵营前先看时间窗、战斗时长和指挥官差异。",
+   "body": "新文章：[Should you switch factions because Necrons have the highest win rate?](read-faction-win-rates.html)。\n\n依据 KING Art 2026-12-23《A Message from the KING Art Team》公布的官方多人阵营数据（时间窗为 launch 到 Patch 2 发布），原表照录，不加工、不加估算。文章拆开四件事：时间窗在 Patch 2 平衡调整前就结束；官方明确不同战斗时长下阵营表现不同（Space Marines 较稳、Necrons 中局强、Adeptus Mechanicus 长局更强、Orks 随对局拖长下滑）；同阵营不同 Commander 胜率差异明显；Pick Rate 只是选择占比，不是评分。\n\n给读者的替代动作是先复盘自己输在哪个阶段，再改一项习惯，而不是直接换阵营。不评「最强阵营」、不做强度榜、不预测补丁数值。配套自制图卡 `assets/win-rate-read.svg`，内链 [faction picker](faction-picker.html)、[patch-day checklist](patch-day-checklist.html)、[6-question replay review](replay-review.html)。"
+  },
+  {
    "slug": "why-players-leave-match-guide",
    "title": "New guide: why players leave a 3v3 vs AI right after joining",
    "tag": "NEW GUIDE",
