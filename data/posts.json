@@ -1,6 +1,22 @@
 {
  "posts": [
   {
+   "slug": "insane-ai-opening-guide",
+   "title": "New guide: why Insane AI has twice your army by minute two",
+   "tag": "NEW GUIDE",
+   "date": "2026-12-25",
+   "summary": "Insane AI 开局压得喘不过气，问题多出在让出地图而非兵种克制；照着开局三步自查，别把社区数字当官方。",
+   "body": "新文章：[Why does Insane AI have twice your army by minute two?](insane-ai-opening.html)。\n\n依据 12 月 25 日仍在活跃的 Steam 讨论区提问 «Orks on insane AI are actually unbeatable?»，帖内有一份玩家自贴的星际战士胜局出兵顺序与截图，也引用了社区 WikiTactics 的 Insane AI 收入倍率（+50% 开局、+85% 后续）；但同一帖里另有玩家反驳「Insane 单位属性更高」，而 KING Art 的 Patch 1/2 与 12-22 开发信都没有公布 AI 收入倍率。文章因此把数字明确标为 community-reported，不下阵营强弱结论、不把社区数值写成官方机制。\n\n内容以「前 3 分钟观察—该做什么」对照表、「这些百分比该怎么看」和「赢下它的玩家改了什么」为主：一边打一边继续占点、把生产建筑前移缩短撤退路线、用近战单位挡住己方远程；最后给 3 个复盘问题与 4 条「别这么做」。所有打法均标为 community practice，内链 [reading-a-skirmish-map](reading-a-skirmish-map.html)、[beat-orks](beat-orks.html)、[skirmish-setup](skirmish-setup.html)、[melee-retreat](melee-retreat.html)，配自制图卡 `assets/insane-ai-opening.svg`。"
+  },
+  {
+   "slug": "campaign-difficulty-check-guide",
+   "title": "New guide: how do I tell what difficulty my campaign is set to?",
+   "tag": "NEW GUIDE",
+   "date": "2026-12-25",
+   "summary": "存档界面不显示战役难度；看刚刷出的敌军小队等级来反推，并把社区说法与官方数据分开。",
+   "body": "新文章：[How do I tell what difficulty my campaign is set to?](campaign-difficulty-check.html)。\n\n依据 12 月 23 日 Steam 讨论区已标记「已回答」的提问 «Difficulty level?»：玩家把战役菜单和读档界面翻遍也找不到当前难度，楼下给出共同 workaround——看刚生成、还没打过仗的敌军小队等级。多位回复与社区 WikiTactics 均提到 Normal 及以下无起始等级加成、Hard 为 3 级，但 Insane 在楼内同时出现「6 级」和「7 级」两种说法。文章如实标出分歧，不替官方拍板，也不混入 skirmish AI 收入数值。\n\n给出「各档位玩家报告对照表」、四步自查（找新刷小队→开战前读等级→对照表格→确认战役/遭遇战模式）、以及玩家报告的「开局选定后不可切换」提醒（建议先 Easy/Normal 通剧情，再重玩 Hard）。另说明等级不是难度全貌，不编任何官方数值或强度结论。内链 [campaign](campaign.html)、[retreat-veterancy](retreat-veterancy.html)、[skirmish-setup](skirmish-setup.html)、[campaign-stuck](campaign-stuck.html)，配自制图卡 `assets/campaign-difficulty-check.svg`。"
+  },
+  {
    "slug": "bad-at-rts-should-i-buy-guide",
    "title": "New guide: I'm bad at RTS — should I buy Dawn of War IV?",
    "tag": "NEW GUIDE",

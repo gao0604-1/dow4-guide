@@ -233,6 +233,11 @@
     "campaign-tips-space-marines.html",
     "Tips",
     "Finale tips"
+   ],
+   [
+    "campaign-difficulty-check.html",
+    "Campaign",
+    "Check your campaign difficulty"
    ]
   ],
   "factions.html": [
@@ -682,6 +687,11 @@
     "faction-picker.html",
     "Factions",
     "Which faction to pick"
+   ],
+   [
+    "insane-ai-opening.html",
+    "Skirmish",
+    "Survive the Insane AI opening"
    ]
   ],
   "pick-your-fight.html": [
@@ -1093,6 +1103,11 @@
     "learning-path.html",
     "Start here",
     "Learning path"
+   ],
+   [
+    "insane-ai-opening.html",
+    "Opening",
+    "Why Insane AI swarms you early"
    ]
   ],
   "units-orks.html": [
@@ -1543,6 +1558,11 @@
     "matchup-orks-vs-sm.html",
     "Matchup",
     "Orks vs Space Marines"
+   ],
+   [
+    "insane-ai-opening.html",
+    "Skirmish",
+    "Survive the Insane AI opening"
    ]
   ],
   "matchup-orks-vs-sm.html": [
@@ -1966,6 +1986,11 @@
     "pick-your-fight.html",
     "Guide",
     "Picking your fights"
+   ],
+   [
+    "campaign-difficulty-check.html",
+    "Campaign",
+    "Check your campaign difficulty"
    ]
   ],
   "tactical-pause.html": [
@@ -2101,6 +2126,11 @@
     "admech-builder-micro.html",
     "Practice",
     "AdMech builder & network"
+   ],
+   [
+    "insane-ai-opening.html",
+    "Opening",
+    "Why Insane AI swarms you early"
    ]
   ],
   "patch-day-checklist.html": [
@@ -2247,6 +2277,62 @@
     "is-16gb-ram-enough.html",
     "Before you buy",
     "Is 16 GB RAM enough?"
+   ],
+   [
+    "campaign-difficulty-check.html",
+    "Campaign",
+    "Check your campaign difficulty"
+   ]
+  ],
+  "campaign-difficulty-check.html": [
+   [
+    "campaign.html",
+    "Campaign",
+    "Campaign order and prologue"
+   ],
+   [
+    "retreat-veterancy.html",
+    "Mechanics",
+    "Retreat and veterancy"
+   ],
+   [
+    "skirmish-setup.html",
+    "Practice",
+    "Skirmish setup and practice"
+   ],
+   [
+    "campaign-stuck.html",
+    "Troubleshooting",
+    "When an objective will not complete"
+   ]
+  ],
+  "insane-ai-opening.html": [
+   [
+    "reading-a-skirmish-map.html",
+    "Opening",
+    "Read a skirmish map"
+   ],
+   [
+    "beat-orks.html",
+    "Counters",
+    "How to beat Orks"
+   ],
+   [
+    "skirmish-setup.html",
+    "Practice",
+    "Skirmish setup and practice"
+   ],
+   [
+    "melee-retreat.html",
+    "Controls",
+    "Melee control and retreat"
+   ]
+  ],
+  "campaign-stuck.html": [
+   [
+    "campaign-difficulty-check.html",
+    "Campaign",
+    "Check your campaign difficulty"
    ]
   ]
  }

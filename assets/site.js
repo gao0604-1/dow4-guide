@@ -71,6 +71,8 @@
     ['repair-vs-reinforce.html', 'Repair vs reinforce'],
     ['admech-builder-micro.html', 'AdMech builder & network'],
     ['bad-at-rts-should-i-buy.html', 'Should I buy if I am bad at RTS'],
+    ['campaign-difficulty-check.html', 'Check campaign difficulty'],
+    ['insane-ai-opening.html', 'Insane AI opening'],
     ['ork-rush.html', 'Counter the Ork rush'],
     ['beat-orks.html', 'Beating Orks'],
     ['beat-necrons.html', 'Beating Necrons'],
