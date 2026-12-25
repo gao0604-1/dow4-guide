@@ -68,6 +68,8 @@
     ['first-multiplayer.html', 'From campaign to multiplayer'],
     ['why-players-leave-match.html', 'Why players leave a 3v3 vs AI'],
     ['read-faction-win-rates.html', 'Reading official win rates'],
+    ['repair-vs-reinforce.html', 'Repair vs reinforce'],
+    ['admech-builder-micro.html', 'AdMech builder & network'],
     ['ork-rush.html', 'Counter the Ork rush'],
     ['beat-orks.html', 'Beating Orks'],
     ['beat-necrons.html', 'Beating Necrons'],

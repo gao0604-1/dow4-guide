@@ -349,6 +349,11 @@
     "units-admech.html",
     "Units",
     "AdMech units"
+   ],
+   [
+    "repair-vs-reinforce.html",
+    "Economy",
+    "Repair vs reinforce"
    ]
   ],
   "beat-necrons.html": [
@@ -868,6 +873,11 @@
     "army-upkeep.html",
     "Economy",
     "Army upkeep"
+   ],
+   [
+    "admech-builder-micro.html",
+    "Practice",
+    "AdMech builder & network"
    ]
   ],
   "army-upkeep.html": [
@@ -890,6 +900,11 @@
     "myth-more-units.html",
     "Myth",
     "More units?"
+   ],
+   [
+    "repair-vs-reinforce.html",
+    "Economy",
+    "Repair vs reinforce"
    ]
   ],
   "scouting.html": [
@@ -929,6 +944,11 @@
     "melee-retreat.html",
     "Strategy",
     "Melee & retreat"
+   ],
+   [
+    "admech-builder-micro.html",
+    "Practice",
+    "AdMech builder & network"
    ]
   ],
   "first-multiplayer.html": [
@@ -1019,6 +1039,11 @@
     "play-necrons.html",
     "Faction",
     "Play Necrons"
+   ],
+   [
+    "admech-builder-micro.html",
+    "Practice",
+    "Expand the AdMech network"
    ]
   ],
   "last-stand.html": [
@@ -1036,6 +1061,11 @@
     "patches.html",
     "Updates",
     "Patch tracker"
+   ],
+   [
+    "repair-vs-reinforce.html",
+    "Economy",
+    "Repair vs reinforce"
    ]
   ],
   "skirmish-setup.html": [
@@ -1909,6 +1939,11 @@
     "beginner-tips.html",
     "Guide",
     "Beginner tips"
+   ],
+   [
+    "repair-vs-reinforce.html",
+    "Economy",
+    "Repair vs reinforce"
    ]
   ],
   "retreat-veterancy.html": [
@@ -2061,6 +2096,11 @@
     "melee-retreat.html",
     "Skill",
     "Melee control and retreat"
+   ],
+   [
+    "admech-builder-micro.html",
+    "Practice",
+    "AdMech builder & network"
    ]
   ],
   "patch-day-checklist.html": [
@@ -2141,6 +2181,50 @@
     "replay-review.html",
     "Practice",
     "6-question replay review"
+   ]
+  ],
+  "repair-vs-reinforce.html": [
+   [
+    "auto-reinforce.html",
+    "Economy",
+    "Auto-reinforce: strong, but not free"
+   ],
+   [
+    "army-upkeep.html",
+    "Economy",
+    "Upkeep and army size"
+   ],
+   [
+    "last-stand.html",
+    "Game mode",
+    "Last Stand: what we know"
+   ],
+   [
+    "unit-costs.html",
+    "Reference",
+    "Unit costs"
+   ]
+  ],
+  "admech-builder-micro.html": [
+   [
+    "play-admech.html",
+    "Faction",
+    "How to play Adeptus Mechanicus"
+   ],
+   [
+    "army-control.html",
+    "Skill",
+    "Army control and control groups"
+   ],
+   [
+    "reading-a-skirmish-map.html",
+    "Opening",
+    "Read a skirmish map"
+   ],
+   [
+    "economy-habits.html",
+    "Economy",
+    "Economy habits"
    ]
   ]
  }

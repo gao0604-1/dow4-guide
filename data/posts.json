@@ -1,6 +1,22 @@
 {
  "posts": [
   {
+   "slug": "admech-builder-micro-guide",
+   "title": "New guide: expand the Adeptus Mechanicus network without falling behind on troops",
+   "tag": "NEW GUIDE",
+   "date": "2026-12-25",
+   "summary": "机械教基地建造和带兵抢地能同时做；分批排队、只扩到守得住的地方，别满图铺网络。",
+   "body": "新文章：[How do you expand the Adeptus Mechanicus network without falling behind on troops?](admech-builder-micro.html)。\n\n依据 12 月 25 日 Steam 讨论区真实提问 «Love the mechanicus but they have way too much going on to handle»（从星际战士换到机械教后，找建造单位、铺网络与控兵互相打架）。文章把网络机制与玩家实践分开标注：核心「在网络内作战」沿用站内已核实的官方阵营说明；Shift 排队建造、B 键选最近 Datasmith、只扩到前几个资源点与默认防御、别把网络铺满全图等一律标为 community practice，未确认于官方补丁说明，并提醒读者在自己客户端核对按键。\n\n给出可重复的三步循环（选一个方向→排队 2–3 座建筑→回主部队直到队列清空）、时段决策表与三个常见坑（先造前线炮台没兵守、追敌出网、为单栋建筑满图找建造单位）。不编任何造价/属性数值、不做强度结论。配套自制图卡 `assets/admech-builder-queue.svg`，内链 [play-admech](play-admech.html)、[army-control](army-control.html)、[reading-a-skirmish-map](reading-a-skirmish-map.html)、[economy-habits](economy-habits.html)。"
+  },
+  {
+   "slug": "repair-vs-reinforce-guide",
+   "title": "New guide: why can't I repair Kastelan Robots or Canoptek Wraiths?",
+   "tag": "NEW GUIDE",
+   "date": "2026-12-25",
+   "summary": "修理和补员是两套命令；社区整理的名单可供参考，但官方没发布完整可修列表，要在自己版本里试一次。",
+   "body": "新文章：[Why can't I repair Kastelan Robots or Canoptek Wraiths?](repair-vs-reinforce.html)。\n\n依据 12 月 25 日 Steam 讨论区真实提问 «Allow Repair to Kastelan robots? (last stand mostly)»：Datasmith 能修 Dunecrawler，却修不了 Kastelan。核查官方 Patch 1/2 与 12-23 开发信，均未公布完整「可修理」列表；文章引用的单位清单来自社区整理 WikiTactics（12-25 核对）并明确标为 community practice，不作官方规则书，也不把玩家请愿当成已确认的改动。\n\n内容以「修理 vs 补员」对照表、社区名单（可修/只能补员）、Last Stand 与长局中的实际影响，以及 30 秒自查清单为主：先看单位类型→让可修建造单位试一次命令→只能补员就撤退补员或直接重造→检查 auto-reinforce 是否在后台花钱→补丁后重测。不编造价、概率或强度结论。配套自制图卡 `assets/repair-vs-reinforce.svg`，内链 [auto-reinforce](auto-reinforce.html)、[army-upkeep](army-upkeep.html)、[last-stand](last-stand.html)、[unit-costs](unit-costs.html)。"
+  },
+  {
    "slug": "read-faction-win-rates-guide",
    "title": "New guide: should you switch factions over the official win rate table?",
    "tag": "NEW GUIDE",

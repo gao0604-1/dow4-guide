@@ -4,7 +4,21 @@
   <link>https://dow4fieldguide.com/</link>
   <description>Original guides, counters, tools and weekly community watch for Warhammer 40,000: Dawn of War IV.</description>
   <language>en</language>
-  <lastBuildDate>Fri, 25 Dec 2026 15:20:00 +0800</lastBuildDate>
+  <lastBuildDate>Fri, 25 Dec 2026 15:40:00 +0800</lastBuildDate>
+  <item>
+    <title>New guide: expand the Adeptus Mechanicus network without falling behind on troops</title>
+    <link>https://dow4fieldguide.com/admech-builder-micro.html</link>
+    <guid isPermaLink="false">admech-builder-micro-guide</guid>
+    <pubDate>Fri, 25 Dec 2026 15:40:00 +0800</pubDate>
+    <description>Batch your builder work, expand only to ground you hold, and keep your troops on the network.</description>
+  </item>
+  <item>
+    <title>New guide: why can't I repair Kastelan Robots or Canoptek Wraiths?</title>
+    <link>https://dow4fieldguide.com/repair-vs-reinforce.html</link>
+    <guid isPermaLink="false">repair-vs-reinforce-guide</guid>
+    <pubDate>Fri, 25 Dec 2026 15:35:00 +0800</pubDate>
+    <description>The repair-versus-reinforce split, what players compiled, and a 30-second check for any damaged unit.</description>
+  </item>
   <item>
     <title>New guide: should you switch factions over the official win rate table?</title>
     <link>https://dow4fieldguide.com/read-faction-win-rates.html</link>
