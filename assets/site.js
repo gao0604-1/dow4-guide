@@ -75,6 +75,8 @@
     ['insane-ai-opening.html', 'Insane AI opening'],
     ['last-stand-wave-16-items.html', 'Wave 16 commander items'],
     ['campaign-missions-one-playthrough.html', 'Campaign mission count'],
+    ['coop-unit-control.html', 'Co-op unit control'],
+    ['achievement-badge-tiers.html', 'Achievement badge tiers'],
     ['ork-rush.html', 'Counter the Ork rush'],
     ['beat-orks.html', 'Beating Orks'],
     ['beat-necrons.html', 'Beating Necrons'],

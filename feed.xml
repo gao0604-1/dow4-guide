@@ -4,8 +4,22 @@
   <link>https://dow4fieldguide.com/</link>
   <description>Original guides, counters, tools and weekly community watch for Warhammer 40,000: Dawn of War IV.</description>
   <language>en</language>
-  <lastBuildDate>Sat, 26 Dec 2026 09:30:00 +0800</lastBuildDate>
+  <lastBuildDate>Sat, 26 Dec 2026 14:53:26 +0800</lastBuildDate>
+    <item>
+    <title>New guide: why won't my units listen to me in campaign co-op?</title>
+    <link>https://dow4fieldguide.com/coop-unit-control.html</link>
+    <guid isPermaLink="false">coop-unit-control-guide</guid>
+    <pubDate>Sat, 26 Dec 2026 14:53:26 +0800</pubDate>
+    <description>The partner-control colour cue, a 30-second check, and how to split a co-op army by front.</description>
+  </item>
   <item>
+    <title>New guide: why didn't &quot;There Is Only War&quot; unlock after 100 skirmish wins?</title>
+    <link>https://dow4fieldguide.com/achievement-badge-tiers.html</link>
+    <guid isPermaLink="false">achievement-badge-tiers-guide</guid>
+    <pubDate>Sat, 26 Dec 2026 14:53:26 +0800</pubDate>
+    <description>Badge tiers, the Badges screen refresh, and why player reports on this achievement still contradict each other.</description>
+  </item>
+<item>
     <title>New guide: do Last Stand commander items buff the enemy after wave 16?</title>
     <link>https://dow4fieldguide.com/last-stand-wave-16-items.html</link>
     <guid isPermaLink="false">last-stand-wave-16-items-guide</guid>

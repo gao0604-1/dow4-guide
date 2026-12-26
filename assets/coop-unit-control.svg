@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 405" width="900" height="405" role="img" aria-label="Co-op unit control: check the partner tint, split by front, and hand over only after release">
+<style>
+  .t{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;fill:#f0f2f7}
+  .g{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;fill:#9aa5bd}
+  .gold{fill:#e8bf49}
+  .card{fill:#1e2636;stroke:#3a465e;stroke-width:2}
+  .hi{fill:#2a2416;stroke:#e8bf49;stroke-width:2}
+  .line{stroke:#3a465e;stroke-width:2}
+</style>
+  <rect width="900" height="405" fill="#141821"/>
+  <text x="450" y="30" text-anchor="middle" class="gold" style="font-size:11px" font-weight="700">DOW IV FIELD GUIDE</text>
+  <text x="450" y="62" text-anchor="middle" class="t" style="font-size:24px" font-weight="700">Co-op squads ignore orders: the 30-second check</text>
+
+  <rect x="40" y="92" width="260" height="168" rx="10" class="hi"/>
+  <text x="60" y="120" class="gold" style="font-size:12px" font-weight="700">1. LOOK AT THE TINT</text>
+  <text x="60" y="148" class="t" style="font-size:15px" font-weight="600">Partner holds the unit?</text>
+  <text x="60" y="175" class="g" style="font-size:13px">Players report a colour</text>
+  <text x="60" y="194" class="g" style="font-size:13px">change when the other</text>
+  <text x="60" y="213" class="g" style="font-size:13px">player has control</text>
+  <text x="60" y="240" class="gold" style="font-size:12px">Don't spam-click it</text>
+
+  <line x1="300" y1="176" x2="326" y2="176" class="line" stroke-width="3"/>
+
+  <rect x="326" y="92" width="248" height="168" rx="10" class="card"/>
+  <text x="346" y="120" class="gold" style="font-size:12px" font-weight="700">2. TEST ANOTHER SQUAD</text>
+  <text x="346" y="148" class="t" style="font-size:15px" font-weight="600">Does it respond?</text>
+  <text x="346" y="175" class="g" style="font-size:13px">One squad ignores you</text>
+  <text x="346" y="194" class="g" style="font-size:13px">but others work = control</text>
+  <text x="346" y="213" class="g" style="font-size:13px">conflict, not broken input</text>
+  <text x="346" y="240" class="g" style="font-size:12px">All frozen? Check pause / link</text>
+
+  <line x1="574" y1="176" x2="600" y2="176" class="line" stroke-width="3"/>
+
+  <rect x="600" y="92" width="260" height="168" rx="10" class="card"/>
+  <text x="620" y="120" class="gold" style="font-size:12px" font-weight="700">3. SPLIT BY FRONT</text>
+  <text x="620" y="148" class="t" style="font-size:15px" font-weight="600">Agree who takes what</text>
+  <text x="620" y="175" class="g" style="font-size:13px">Left / right lanes, one</text>
+  <text x="620" y="194" class="g" style="font-size:13px">player on base jobs</text>
+  <text x="620" y="213" class="g" style="font-size:13px">Say "release it" before</text>
+  <text x="620" y="232" class="g" style="font-size:13px">taking over a squad</text>
+
+  <rect x="40" y="286" width="820" height="80" rx="10" class="card"/>
+  <text x="60" y="314" class="gold" style="font-size:12px" font-weight="700">COMMUNITY PRACTICE</text>
+  <text x="60" y="340" class="t" style="font-size:14px">No official shared-control rulebook; progress is saved for the host only.</text>
+
+  <text x="450" y="392" text-anchor="middle" class="g" style="font-size:11px">dow4fieldguide.com · player reports, verify in your own session</text>
+</svg>

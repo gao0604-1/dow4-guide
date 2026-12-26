@@ -467,6 +467,11 @@
     "campaign.html",
     "Guides",
     "Campaign order"
+   ],
+   [
+    "achievement-badge-tiers.html",
+    "Troubleshooting",
+    "Achievement badge tiers"
    ]
   ],
   "beginner-tips.html": [
@@ -592,6 +597,11 @@
     "campaign-missions-one-playthrough.html",
     "Campaign",
     "Mission count and branches"
+   ],
+   [
+    "coop-unit-control.html",
+    "Co-op",
+    "Why units ignore orders"
    ]
   ],
   "faction-picker.html": [
@@ -702,6 +712,11 @@
     "insane-ai-opening.html",
     "Skirmish",
     "Survive the Insane AI opening"
+   ],
+   [
+    "coop-unit-control.html",
+    "Co-op",
+    "Co-op unit control"
    ]
   ],
   "pick-your-fight.html": [
@@ -773,6 +788,11 @@
     "last-stand-wave-16-items.html",
     "Last Stand",
     "Wave 16 commander items"
+   ],
+   [
+    "achievement-badge-tiers.html",
+    "Community",
+    "Achievement badge tiers"
    ]
   ],
   "my-corner.html": [
@@ -1524,6 +1544,11 @@
     "unit-costs.html",
     "Units",
     "Unit costs & HP"
+   ],
+   [
+    "coop-unit-control.html",
+    "Co-op",
+    "Co-op unit control"
    ]
   ],
   "build-order-planner.html": [
@@ -2373,6 +2398,11 @@
     "campaign-missions-one-playthrough.html",
     "Campaign",
     "Mission count and branches"
+   ],
+   [
+    "achievement-badge-tiers.html",
+    "Troubleshooting",
+    "Achievement badge tiers"
    ]
   ],
   "last-stand-wave-16-items.html": [
@@ -2422,6 +2452,55 @@
     "coop.html",
     "Campaign",
     "Campaign co-op"
+   ]
+  ],
+  "coop-unit-control.html": [
+   [
+    "coop.html",
+    "Co-op",
+    "Campaign co-op"
+   ],
+   [
+    "melee-retreat.html",
+    "Controls",
+    "Melee & retreat"
+   ],
+   [
+    "troubleshoot.html",
+    "Fixes",
+    "Troubleshooting"
+   ],
+   [
+    "community-watch.html",
+    "Community",
+    "Community Watch"
+   ]
+  ],
+  "achievement-badge-tiers.html": [
+   [
+    "fixes.html",
+    "Fixes",
+    "Crash and error fixes"
+   ],
+   [
+    "campaign-stuck.html",
+    "Troubleshooting",
+    "When a mission will not finish"
+   ],
+   [
+    "read-faction-win-rates.html",
+    "Official data",
+    "Reading official win rates"
+   ],
+   [
+    "community-watch.html",
+    "Community",
+    "Community Watch"
+   ],
+   [
+    "patches.html",
+    "Updates",
+    "Patch tracker"
    ]
   ]
  }

@@ -1,6 +1,22 @@
 {
  "posts": [
   {
+   "slug": "coop-unit-control-guide",
+   "title": "New guide: why won't my units listen to me in campaign co-op?",
+   "tag": "NEW GUIDE",
+   "date": "2026-12-26",
+   "summary": "合作战役里小队不听指挥，多半是队友正控制该单位；先看颜色提示、再按战线分工，别急着重开任务。",
+   "body": "新文章：[Why won't my units listen to me in campaign co-op?](coop-unit-control.html)。\n\n依据 12 月 26 日 Steam 讨论帖 «Why does nothing in the Coop work?»（https://steamcommunity.com/app/2272360/discussions/0/239418052918257709/，3 条回复）：楼主称单位拒绝执行指令；回复者追问是不是选了队友已选中的单位，并说明队友控制某单位时你无法对其下达命令，且单位颜色会变化作为提示。KING Art 未公布共享控制规则，文章把所有交接建议标为 community practice，给出 30 秒颜色/单队对照检查、症状对照表（区分控制冲突、暂停断线、近战锁定和主机存档规则），以及按左/右战线分工、基地事务单人或语音交接的可操作清单。内链 [coop.html](coop.html)、[melee-retreat.html](melee-retreat.html)、[troubleshoot.html](troubleshoot.html)。"
+  },
+  {
+   "slug": "achievement-badge-tiers-guide",
+   "title": "New guide: why didn't \"There Is Only War\" unlock after 100 skirmish wins?",
+   "tag": "NEW GUIDE",
+   "date": "2026-12-26",
+   "summary": "Steam 描述写「赢一场遭遇战或多人对战」，但玩家 100/150 胜仍未解锁；文章梳理徽章阶梯、Badges 屏刷新与未定论的分歧。",
+   "body": "新文章：[Why didn't \"There Is Only War\" unlock after 100 skirmish wins?](achievement-badge-tiers.html)。\n\n依据 Steam 长帖 «There Is Only War achievement not unlocking»（https://steamcommunity.com/app/2272360/discussions/0/573808570136740333/，12 月 7 日起、12 月 24 日仍有回复，共 16 条）：楼主引用 Steam 描述「Win a skirmish or multiplayer match」，称赢了约 20 场遭遇战未解锁；回复提到四档徽章（社区 WikiTactics 引用 10/25/50/150 胜）、Steam 解锁可能绑定最高档，并称打开 Badges 屏曾让部分卡住的成就弹出。但多名玩家表示拿到 150 胜徽章后成就仍锁死，也有人称已解锁，分歧无官方定论。文章用「说法与状态」对照表和五步检查（Badges 屏→看徽章档位→核对计入模式→截图→过顶档后附证据反馈），明确不把社区档位当官方数值、不下已确认 bug 结论。内链 [fixes.html](fixes.html)、[patches.html](patches.html)、[campaign-stuck.html](campaign-stuck.html)。"
+  },
+  {
    "slug": "last-stand-wave-16-items-guide",
    "title": "New guide: do Last Stand commander items buff the enemy after wave 16?",
    "tag": "NEW GUIDE",
