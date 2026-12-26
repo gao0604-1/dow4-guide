@@ -62,15 +62,27 @@
  "quickAnswers": [
   {
    "q": "What order should I play the Dawn of War IV campaigns?",
-   "a": "Prologue first, then Orks, Adeptus Mechanicus, Necrons, and Space Marines last. This preserves the story and makes the Space Marine finale land properly."
+   "a": "Prologue first, then Orks, Adeptus Mechanicus, Necrons, and Space Marines last. This preserves the story and makes the Space Marine finale land properly.",
+   "link": {
+    "text": "Campaign order guide →",
+    "href": "campaign.html"
+   }
   },
   {
    "q": "Which faction is easiest for a beginner?",
-   "a": "Orks. Their units and buildings are the cheapest in the game, and almost any Ork infantry can build. Space Marines are the opposite — fewer, expensive units where every loss hurts."
+   "a": "Orks. Their units and buildings are the cheapest in the game, and almost any Ork infantry can build. Space Marines are the opposite — fewer, expensive units where every loss hurts.",
+   "link": {
+    "text": "Pick a faction →",
+    "href": "faction-picker.html"
+   }
   },
   {
    "q": "How do I fix Dawn of War IV crashing on launch?",
-   "a": "Install the Day 1 Patch first — it fixes an unexpected error in skirmish and multiplayer. Then verify game files, update your GPU driver, and check you meet the 16 GB RAM / 6 GB VRAM / SSD minimum."
+   "a": "Install the Day 1 Patch first — it fixes an unexpected error in skirmish and multiplayer. Then verify game files, update your GPU driver, and check you meet the 16 GB RAM / 6 GB VRAM / SSD minimum.",
+   "link": {
+    "text": "Full fixes checklist →",
+    "href": "fixes.html"
+   }
   },
   {
    "q": "Why does Dawn of War IV run slowly in big battles?",
@@ -82,7 +94,11 @@
   },
   {
    "q": "Is co-op available in the campaign?",
-   "a": "Yes. All four campaigns support two-player online co-op, though campaign progress is saved for the host only."
+   "a": "Yes. All four campaigns support two-player online co-op, though campaign progress is saved for the host only.",
+   "link": {
+    "text": "Campaign co-op guide →",
+    "href": "coop.html"
+   }
   }
  ],
  "faqPage": [
