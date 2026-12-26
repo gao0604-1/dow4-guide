@@ -1,6 +1,22 @@
 {
  "posts": [
   {
+   "slug": "last-stand-wave-16-items-guide",
+   "title": "New guide: do Last Stand commander items buff the enemy after wave 16?",
+   "tag": "NEW GUIDE",
+   "date": "2026-12-26",
+   "summary": "玩家报告第 16 波敌方克隆会继承你的指挥官物品；是彩蛋还是 17–20 波的 bug 尚无官方定论，先做四步自查再换配装。",
+   "body": "新文章：[Do Last Stand commander items buff the enemy after wave 16?](last-stand-wave-16-items.html)。\n\n依据 12 月 26 日 Steam 讨论区活跃帖 «Bulwark Imperative»（https://steamcommunity.com/app/2272360/discussions/0/239417775659181562/）：楼主称在 Technoarchaeologist 上带 Bulwark Imperative 时，第 16 波克隆出现后每个敌人都拿到了同样的免伤（楼主口述为 10% invulnerable save，文章明确标为玩家描述而非官方数值）；楼下回复称敌方克隆会运行你的指挥官物品，并指向社区 WikiTactics 的 Wave 16 物品清单，但两派对「16 波本该如此、17–20 波不该生效」还是「本来就是背水一战的设计」存在分歧，有人援引 DoW II Last Stand 的全局增益先例。KING Art 的补丁说明与开发信均未公布克隆继承物品的规则，文章因此不下 bug 或强度结论。\n\n内容以「帖内说法与状态」对照表、四步自查（16 波前截图记录配装→区分被动光环与主动物品→观察 16 波与 17–20 波是否延续→再决定要不要换装）和「别这么做」清单为主；所有打法标为 community practice，内链 [last-stand](last-stand.html)、[patches](patches.html)、[community-watch](community-watch.html)，配自制图卡 `assets/last-stand-wave-16-items.svg`。"
+  },
+  {
+   "slug": "campaign-missions-one-playthrough-guide",
+   "title": "New guide: how many missions are in each campaign, and can I see them all in one run?",
+   "tag": "NEW GUIDE",
+   "date": "2026-12-26",
+   "summary": "社区统计四战役共 74 关、序章 2 关；分支选择让一周目注定看不到全部，附无剧透的二周目规划。",
+   "body": "新文章：[How many missions are in each campaign, and can I see them all in one run?](campaign-missions-one-playthrough.html)。\n\n依据 12 月 23–25 日 Steam 讨论区 20 楼提问 «Worth it for ONLY the single player campaigns?»（https://steamcommunity.com/app/2272360/discussions/0/239417775659055076/），以及帖内引用的社区 WikiTactics 战役目录：四个战役合计 74 关（Orks 21 / AdMech 23 / Necrons 16 / Space Marines 14），序章另 2 关，合计 76。文章把这份统计明确标为 community-compiled 而非官方数字；通关四战役的玩家称地图分支会锁住部分单位与子阵营任务线，另一玩家则争论分支只是换两张地图，双方对一周目无法全收集的描述一致。20–30 小时、36 小时、40+ 小时、100+ 小时等时长全部标为不同玩家的估算，不做平均值或性价比结论，也不剧透剧情。\n\n内容以「各战役社区统计表」、分支说明、四步无剧透规划（先定难度并记录分支→用 campaign-tracker 本地笔记→任务疑似缺失先查分支→二周目或合作补另一条路线）和「别这么做」清单组成，内链 [campaign](campaign.html)、[campaign-difficulty-check](campaign-difficulty-check.html)、[campaign-tracker](campaign-tracker.html)、[campaign-stuck](campaign-stuck.html)、[coop](coop.html)、[bad-at-rts-should-i-buy](bad-at-rts-should-i-buy.html)，配自制图卡 `assets/campaign-missions-one-playthrough.svg`。"
+  },
+  {
    "slug": "insane-ai-opening-guide",
    "title": "New guide: why Insane AI has twice your army by minute two",
    "tag": "NEW GUIDE",

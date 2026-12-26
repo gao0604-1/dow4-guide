@@ -238,6 +238,11 @@
     "campaign-difficulty-check.html",
     "Campaign",
     "Check your campaign difficulty"
+   ],
+   [
+    "campaign-missions-one-playthrough.html",
+    "Campaign",
+    "Mission count and branches"
    ]
   ],
   "factions.html": [
@@ -582,6 +587,11 @@
     "first-hour.html",
     "Beginners",
     "Your first hour"
+   ],
+   [
+    "campaign-missions-one-playthrough.html",
+    "Campaign",
+    "Mission count and branches"
    ]
   ],
   "faction-picker.html": [
@@ -758,6 +768,11 @@
     "guides.html",
     "Reference",
     "All guides"
+   ],
+   [
+    "last-stand-wave-16-items.html",
+    "Last Stand",
+    "Wave 16 commander items"
    ]
   ],
   "my-corner.html": [
@@ -844,6 +859,11 @@
     "army-comp-check.html",
     "Tools",
     "Army composition check"
+   ],
+   [
+    "campaign-missions-one-playthrough.html",
+    "Campaign",
+    "Mission count and branches"
    ]
   ],
   "learning-path.html": [
@@ -1076,6 +1096,11 @@
     "repair-vs-reinforce.html",
     "Economy",
     "Repair vs reinforce"
+   ],
+   [
+    "last-stand-wave-16-items.html",
+    "Last Stand",
+    "Wave 16 commander items"
    ]
   ],
   "skirmish-setup.html": [
@@ -2282,6 +2307,11 @@
     "campaign-difficulty-check.html",
     "Campaign",
     "Check your campaign difficulty"
+   ],
+   [
+    "campaign-missions-one-playthrough.html",
+    "Campaign",
+    "Mission count and branches"
    ]
   ],
   "campaign-difficulty-check.html": [
@@ -2304,6 +2334,11 @@
     "campaign-stuck.html",
     "Troubleshooting",
     "When an objective will not complete"
+   ],
+   [
+    "campaign-missions-one-playthrough.html",
+    "Campaign",
+    "Mission count and branches"
    ]
   ],
   "insane-ai-opening.html": [
@@ -2333,6 +2368,60 @@
     "campaign-difficulty-check.html",
     "Campaign",
     "Check your campaign difficulty"
+   ],
+   [
+    "campaign-missions-one-playthrough.html",
+    "Campaign",
+    "Mission count and branches"
+   ]
+  ],
+  "last-stand-wave-16-items.html": [
+   [
+    "last-stand.html",
+    "Mode",
+    "Last Stand overview"
+   ],
+   [
+    "patches.html",
+    "Updates",
+    "Patch tracker"
+   ],
+   [
+    "community-watch.html",
+    "Community",
+    "Community Watch"
+   ],
+   [
+    "fixes.html",
+    "Fixes",
+    "Crash and error fixes"
+   ]
+  ],
+  "campaign-missions-one-playthrough.html": [
+   [
+    "campaign.html",
+    "Campaign",
+    "Campaign order and branches"
+   ],
+   [
+    "campaign-difficulty-check.html",
+    "Campaign",
+    "Check campaign difficulty"
+   ],
+   [
+    "campaign-tracker.html",
+    "Tools",
+    "Progress tracker"
+   ],
+   [
+    "campaign-stuck.html",
+    "Troubleshooting",
+    "When a mission will not finish"
+   ],
+   [
+    "coop.html",
+    "Campaign",
+    "Campaign co-op"
    ]
   ]
  }

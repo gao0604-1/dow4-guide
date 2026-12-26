@@ -73,6 +73,8 @@
     ['bad-at-rts-should-i-buy.html', 'Should I buy if I am bad at RTS'],
     ['campaign-difficulty-check.html', 'Check campaign difficulty'],
     ['insane-ai-opening.html', 'Insane AI opening'],
+    ['last-stand-wave-16-items.html', 'Wave 16 commander items'],
+    ['campaign-missions-one-playthrough.html', 'Campaign mission count'],
     ['ork-rush.html', 'Counter the Ork rush'],
     ['beat-orks.html', 'Beating Orks'],
     ['beat-necrons.html', 'Beating Necrons'],
