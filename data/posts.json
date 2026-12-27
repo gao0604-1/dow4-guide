@@ -1,6 +1,22 @@
 {
  "posts": [
   {
+   "slug": "dead-units-keep-fighting-guide",
+   "title": "New guide: why do dead units keep fighting in melee?",
+   "tag": "NEW GUIDE",
+   "date": "2026-12-27",
+   "summary": "0 血近战单位还在挥刀甚至追击撤退小队，Steam 玩家称其为动画锁死；文章区分它与近战缠住，给出可尝试的订单顺序与报错方式。",
+   "body": "新文章：[Why do dead units keep fighting in melee?](dead-units-keep-fighting.html)。\n\n依据 12 月 23 日 Steam 帖 «Bug: Dead Invincible Units»（https://steamcommunity.com/app/2272360/discussions/0/239417775659120152/，4 条回复，24 日仍活跃）与 «forced melee sync needs to go»（https://steamcommunity.com/app/2272360/discussions/0/239417775659078067/，39 条回复）：楼主称近战单位 0 HP 仍继续战斗、切换目标并跟随撤退，截图显示同一模型追出一段距离；回复者把这种现象叫 animation-lock bug，建议按撤退或给移动指令，但楼主实测撤退后仍锁住很久。另有玩家报告战役中两只 0 HP 单模型 Necron Lychguard 拖住远程小队整场。文章明确区分「活单位被近战故意缠住」（玩家说法，教程是否覆盖未官宣）与「0 HP 仍行动」（玩家报告的动画锁死，官方未确认），给出直接移动指令、击退/接应、按血条与模型数核对、带截图走置顶官方支持帖的逐项清单，全部标为 community practice，不引用论坛数值与强度结论。内链 [melee-retreat.html](melee-retreat.html)、[coop-unit-control.html](coop-unit-control.html)、[fixes.html](fixes.html)。"
+  },
+  {
+   "slug": "campaign-spawn-triggers-guide",
+   "title": "New guide: why does the campaign spawn another enemy wave every time I push forward?",
+   "tag": "NEW GUIDE",
+   "date": "2026-12-27",
+   "summary": "Standard 难度被大股敌军反复压垮？Steam 实战帖指向推进过快触发增援波，文章给出先做支线、边缘试探、拉回再打的核查清单。",
+   "body": "新文章：[Why does the campaign spawn another enemy wave every time I push forward?](campaign-spawn-triggers.html)。\n\n依据 12 月 26 日 Steam 帖 «The campaign is too hard and I don't understand what i'm doing wrong»（https://steamcommunity.com/app/2272360/discussions/0/239418052918274986/，6 条回复）：通关过前两代的玩家在 Standard 难度打 Adeptus Mechanicus 战役，开局攒资源与建筑后便被多线大 army 压垮，最后跳过最后两关。回复中有玩家称推进过快会触发额外刷兵事件，建议先在边缘试探、引出一波再撤退，等增援部队散开后重新接战；另有支线顺序、提前布置掩体/炮台/护盾发生器、用破甲手段应付重甲，以及「炮台撑不住」的反面反馈。文章把所有刷兵机制与做法标为玩家经验与 community practice，KING Art 未公布任务脚本或刷兵时间，不复述论坛里的阵营强弱结论，不剧透具体关卡，附症状—核查对照表与难度调整建议。内链 [campaign-tips-admech.html](campaign-tips-admech.html)、[campaign-difficulty-check.html](campaign-difficulty-check.html)、[campaign-stuck.html](campaign-stuck.html)。"
+  },
+  {
    "slug": "coop-unit-control-guide",
    "title": "New guide: why won't my units listen to me in campaign co-op?",
    "tag": "NEW GUIDE",

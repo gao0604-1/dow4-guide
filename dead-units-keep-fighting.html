@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Why do dead units keep fighting in melee? — Dawn of War IV Guides</title>
+<meta name="description" content="Players report 0-HP melee units that keep swinging and even chase a retreating squad. Here is the difference between the animation lock and the intentional melee snare, plus what to try.">
+<meta name="msvalidate.01" content="18F9BA0916F9C0E9BD5FC131BBEE2AE9">
+<link rel="canonical" href="https://dow4fieldguide.com/dead-units-keep-fighting.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Dawn of War IV Guides">
+<meta property="og:url" content="https://dow4fieldguide.com/dead-units-keep-fighting.html">
+<meta property="og:title" content="Why do dead units keep fighting in melee? — Dawn of War IV Guides">
+<meta property="og:description" content="Zero-HP models still swinging, the animation-lock report, and how to tell it apart from the intentional melee snare.">
+<meta property="og:image" content="https://dow4fieldguide.com/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://dow4fieldguide.com/assets/og-image.png">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/style.css?v=25">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Why do dead units keep fighting in melee?","datePublished":"2026-12-27","dateModified":"2026-12-27","author":{"@type":"Organization","name":"DOW IV Guides editors"},"mainEntityOfPage":"https://dow4fieldguide.com/dead-units-keep-fighting.html"}</script>
+</head>
+<body>
+<header class="header"><div class="wrap">
+<div class="logo">DOW <span>IV</span> Guides<small>Explained without the jargon</small></div>
+<nav class="nav">
+<a href="index.html">Home</a>
+<a href="guides.html">All guides</a>
+<a href="blog.html">Updates</a>
+<a href="campaign.html">Campaign</a>
+<a href="factions.html">Factions</a>
+<a href="resources-explained.html">Resources</a>
+<a href="unit-costs.html">Unit costs</a>
+<a href="fixes.html">Fixes</a>
+<a href="faq.html">FAQ</a>
+<a href="my-corner.html">My corner</a></nav>
+</div></header>
+<main class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span class="chev">&rsaquo;</span><a href="guides.html">All guides</a><span class="chev">&rsaquo;</span><span>Troubleshooting</span></nav>
+<article>
+<div class="tag">TROUBLESHOOTING</div>
+<h1>Why do dead units keep fighting in melee?</h1>
+<p class="lede">The squad is at zero health, the models are still standing, and they keep swinging while your ranged unit tries to leave. A Steam bug report calls it the animation lock; here is what players describe, and how it differs from the intentional melee snare.</p>
+
+<img class="diagram" src="assets/dead-units-keep-fighting.svg" alt="Distinguish intentional melee snare from zero-HP animation lock, then try a move order, knockback, and a bug report with screenshots">
+
+<p class="meta">Written by the DOW IV Guides editors · Last checked 27 December 2026</p>
+<div class="note"><strong>Source note:</strong> From the Steam threads <em>Bug: Dead Invincible Units</em> (23 December 2026, 4 replies, active 24 December) and <em>forced melee sync needs to go</em> (23 December 2026, 39 replies). KING Art's Patch 1, Patch 2 and 22 December developer message do not address 0-HP melee behaviour. The animation-lock explanation and every workaround below are player reports, not an official ruling.</div>
+
+<div class="tldr">
+<div class="tldr-label">TL;DR — the short version</div>
+<p>Players report melee models at 0 HP staying in the fight, sometimes switching targets or following a retreating squad. Many call it an animation-lock bug and say a move or retreat order eventually makes the models drop, but that did not work reliably for the reporter. Don't confuse it with the intentional melee snare that catches a living squad trying to leave.</p>
+</div>
+
+<div class="tool-share">
+<p>Saving this for later? Keep a local reading list in My corner — no account, no upload.</p>
+<button type="button" class="btn-ghost" data-save-btn data-save-title="Why do dead units keep fighting in melee?" data-save-href="dead-units-keep-fighting.html">Save for later</button>
+<span class="tool-share-msg" data-save-msg aria-live="polite"></span>
+</div>
+
+<h2 id="report">What the report actually says</h2>
+<p>The original poster said they were "VERY frequently" running into melee units that die but do not die: 0 HP, still fighting, sometimes switching targets. Their screenshots show a dead model following a retreating squad across the field. A later reply described a campaign mission with two 0-HP, one-model Necron Lychguards that tied up a ranged squad for the entire mission.</p>
+<p>One responder called it "the animation-lock bug" and suggested pressing Retreat or giving a move order, after which the models would drop. Here's the catch: the reporter had already tried retreating, and said the locked models stayed engaged for a long time anyway. Treat that as a first thing to try, not a guaranteed fix.</p>
+
+<h2 id="difference">Two different problems get mixed up</h2>
+<p>The melee-sync thread is mostly about a separate behaviour. Several players say melee units are meant to snare whoever they are fighting, and that the campaign tutorial videos cover it. That is a player claim, not an official mechanics document, but the two cases need different responses.</p>
+<table>
+<thead><tr><th>What you see</th><th>Likely category</th><th>What to do</th></tr></thead>
+<tbody>
+<tr><td>Living squad ordered to retreat slows, turns back, or gets body-blocked</td><td>Player-described melee snare / animation sync; intent debated</td><td>Extract before the charge lands, use knockback, or peel with another squad</td></tr>
+<tr><td>Enemy model is at 0 HP, still attacks, switches targets, or follows your retreat</td><td>Player-reported animation lock; no official confirmation</td><td>Issue a move order, then retreat; if it persists, screenshot and report</td></tr>
+<tr><td>Your unit ignores orders while a teammate is holding it in co-op</td><td>Shared-control conflict, not a melee bug</td><td>Check the partner tint and hand the squad back — see our co-op guide</td></tr>
+</tbody>
+</table>
+
+<h2 id="try">What to try, in order</h2>
+<ol>
+<li><strong>Give a direct move order, not just Retreat.</strong> This is the workaround named in the bug thread. If Retreat sends the squad through the enemy, a move order to clear ground is the more deliberate test. Re-issue it once if the models stay upright.</li>
+<li><strong>Break contact with a knockback or a second squad.</strong> In the melee-sync thread, players recommend knockback abilities, jump infantry landings, or sending another squad to peel instead of retreating the whole army at once. That advice targets living snared units, but it also stops you feeding more models into a stuck melee.</li>
+<li><strong>Count models and health bars, not silence.</strong> If a "dead" enemy still ties up your ranged squad, don't assume the fight is over. Move the threatened squad away or send something to finish the contact.</li>
+<li><strong>Don't walk ranged squads into a melee screen unsupported.</strong> Screen your backline with your own melee so one snag does not turn into a wiped squad.</li>
+<li><strong>Report it with proof.</strong> Screenshot the 0-HP bar and the model still fighting, note the unit type and mode, and say which orders you tried. Use the pinned official player support thread on Steam. No patch note has confirmed a fix.</li>
+</ol>
+
+<h2 id="dont">Don't do these</h2>
+<ul>
+<li>Don't state as fact that KING Art has confirmed a bug. The animation-lock label comes from a player reply.</li>
+<li>Don't quote melee DPS, snare duration, or exact reproduction timings from the forum. None of those are verified here.</li>
+<li>Don't treat the co-op colour-change control issue as the same bug; the fix is completely different.</li>
+<li>Don't assume every delayed retreat is a 0-HP lock. Most of the time you are dealing with the living-unit snare described above, or with the general <a href="melee-retreat.html">melee and retreat behaviour</a>.</li>
+</ul>
+
+<h2 id="next">Related reading</h2>
+<p>Start with <a href="melee-retreat.html">melee control and retreat</a> for the broader control picture, and <a href="coop-unit-control.html">co-op unit control</a> if the unresponsive unit belongs to your partner. For other reported bugs and what to include when reporting them, see <a href="fixes.html">fixes and troubleshooting</a> and <a href="community-watch.html">Community Watch</a>.</p>
+</article>
+</main>
+<footer class="footer"><div class="wrap">
+<div>Dawn of War IV Guides · Independent fan resource · Not affiliated with KING Art or Games Workshop.</div>
+<div><a href="about.html">About</a> · <a href="privacy.html">Privacy Policy</a> · <a href="copyright.html">Copyright</a> · <a href="terms.html">Terms</a> · <a href="faq.html">FAQ</a> · <a href="feed.xml">RSS</a> · <a href="guides.html">All guides</a></div>
+</div></footer>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "f8051f443e1441abb2a78e21e8c19d9d"}'></script><!-- End Cloudflare Web Analytics -->
+<script src="assets/site.js?v=25" defer></script>
+</body>
+</html>

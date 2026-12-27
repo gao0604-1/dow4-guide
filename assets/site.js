@@ -77,6 +77,8 @@
     ['campaign-missions-one-playthrough.html', 'Campaign mission count'],
     ['coop-unit-control.html', 'Co-op unit control'],
     ['achievement-badge-tiers.html', 'Achievement badge tiers'],
+    ['dead-units-keep-fighting.html', 'Dead units still fighting'],
+    ['campaign-spawn-triggers.html', 'Campaign spawn waves'],
     ['ork-rush.html', 'Counter the Ork rush'],
     ['beat-orks.html', 'Beating Orks'],
     ['beat-necrons.html', 'Beating Necrons'],

@@ -488,6 +488,11 @@
     "achievement-badge-tiers.html",
     "Troubleshooting",
     "Achievement badge tiers"
+   ],
+   [
+    "dead-units-keep-fighting.html",
+    "Troubleshooting",
+    "Dead units still fighting"
    ]
   ],
   "beginner-tips.html": [
@@ -733,6 +738,11 @@
     "coop-unit-control.html",
     "Co-op",
     "Co-op unit control"
+   ],
+   [
+    "dead-units-keep-fighting.html",
+    "Troubleshooting",
+    "Dead units still fighting"
    ]
   ],
   "pick-your-fight.html": [
@@ -809,6 +819,16 @@
     "achievement-badge-tiers.html",
     "Community",
     "Achievement badge tiers"
+   ],
+   [
+    "dead-units-keep-fighting.html",
+    "Troubleshooting",
+    "Dead units still fighting"
+   ],
+   [
+    "campaign-spawn-triggers.html",
+    "Campaign",
+    "Campaign spawn waves"
    ]
   ],
   "my-corner.html": [
@@ -1339,6 +1359,11 @@
     "campaign-tips-necrons.html",
     "Campaign",
     "Necron campaign"
+   ],
+   [
+    "campaign-spawn-triggers.html",
+    "Campaign",
+    "Campaign spawn waves"
    ]
   ],
   "campaign-tips-necrons.html": [
@@ -2380,6 +2405,11 @@
     "campaign-missions-one-playthrough.html",
     "Campaign",
     "Mission count and branches"
+   ],
+   [
+    "campaign-spawn-triggers.html",
+    "Campaign",
+    "Campaign spawn waves"
    ]
   ],
   "insane-ai-opening.html": [
@@ -2419,6 +2449,11 @@
     "achievement-badge-tiers.html",
     "Troubleshooting",
     "Achievement badge tiers"
+   ],
+   [
+    "campaign-spawn-triggers.html",
+    "Campaign",
+    "Campaign spawn waves"
    ]
   ],
   "last-stand-wave-16-items.html": [
@@ -2468,6 +2503,11 @@
     "coop.html",
     "Campaign",
     "Campaign co-op"
+   ],
+   [
+    "campaign-spawn-triggers.html",
+    "Campaign",
+    "Campaign spawn waves"
    ]
   ],
   "coop-unit-control.html": [
@@ -2490,6 +2530,11 @@
     "community-watch.html",
     "Community",
     "Community Watch"
+   ],
+   [
+    "dead-units-keep-fighting.html",
+    "Troubleshooting",
+    "Dead units still fighting"
    ]
   ],
   "achievement-badge-tiers.html": [
@@ -2517,6 +2562,55 @@
     "patches.html",
     "Updates",
     "Patch tracker"
+   ]
+  ],
+  "dead-units-keep-fighting.html": [
+   [
+    "melee-retreat.html",
+    "Controls",
+    "Melee & retreat"
+   ],
+   [
+    "coop-unit-control.html",
+    "Controls",
+    "Co-op unit control"
+   ],
+   [
+    "fixes.html",
+    "Fixes",
+    "Crash and error fixes"
+   ],
+   [
+    "community-watch.html",
+    "Community",
+    "Community Watch"
+   ]
+  ],
+  "campaign-spawn-triggers.html": [
+   [
+    "campaign-tips-admech.html",
+    "Campaign",
+    "AdMech campaign tips"
+   ],
+   [
+    "campaign-difficulty-check.html",
+    "Campaign",
+    "Check campaign difficulty"
+   ],
+   [
+    "campaign-stuck.html",
+    "Troubleshooting",
+    "When a mission will not finish"
+   ],
+   [
+    "campaign-missions-one-playthrough.html",
+    "Campaign",
+    "Mission count and branches"
+   ],
+   [
+    "community-watch.html",
+    "Community",
+    "Community Watch"
    ]
   ]
  }
