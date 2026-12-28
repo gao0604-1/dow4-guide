@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 405" width="900" height="405" role="img" aria-label="The five Last Stand loadout slots — weaponry, armour, wargear, command items and companion units — followed by the wave 16 clone check before you swap passive items.">
+<style>
+  .t{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;fill:#f0f2f7}
+  .g{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;fill:#9aa5bd}
+  .gold{fill:#e8bf49}
+  .card{fill:#1e2636;stroke:#3a465e;stroke-width:2}
+  .hi{fill:#2a2416;stroke:#e8bf49;stroke-width:2}
+</style>
+  <rect width="900" height="405" fill="#141821"/>
+  <text x="450" y="30" text-anchor="middle" class="gold" style="font-size:11px" font-weight="700">DOW IV FIELD GUIDE</text>
+  <text x="450" y="62" text-anchor="middle" class="t" style="font-size:24px" font-weight="700">Last Stand: read the five slots, then check wave 16</text>
+
+  <rect x="40" y="92" width="164" height="150" rx="10" class="card"/>
+  <text x="122" y="122" text-anchor="middle" class="gold" style="font-size:12px" font-weight="700">WEAPONRY</text>
+  <text x="122" y="152" text-anchor="middle" class="t" style="font-size:14px" font-weight="600">How you hit</text>
+  <text x="122" y="178" text-anchor="middle" class="g" style="font-size:12px">Commander attack</text>
+  <text x="122" y="196" text-anchor="middle" class="g" style="font-size:12px">and its skill</text>
+  <text x="122" y="225" text-anchor="middle" class="g" style="font-size:11px">Solve one target gap</text>
+
+  <rect x="216" y="92" width="164" height="150" rx="10" class="card"/>
+  <text x="298" y="122" text-anchor="middle" class="gold" style="font-size:12px" font-weight="700">ARMOUR</text>
+  <text x="298" y="152" text-anchor="middle" class="t" style="font-size:14px" font-weight="600">How you last</text>
+  <text x="298" y="178" text-anchor="middle" class="g" style="font-size:12px">Survival, sometimes</text>
+  <text x="298" y="196" text-anchor="middle" class="g" style="font-size:12px">deployment style</text>
+  <text x="298" y="225" text-anchor="middle" class="g" style="font-size:11px">Read the full wording</text>
+
+  <rect x="392" y="92" width="164" height="150" rx="10" class="card"/>
+  <text x="474" y="122" text-anchor="middle" class="gold" style="font-size:12px" font-weight="700">WARGEAR</text>
+  <text x="474" y="152" text-anchor="middle" class="t" style="font-size:14px" font-weight="600">What you trigger</text>
+  <text x="474" y="178" text-anchor="middle" class="g" style="font-size:12px">Active skills and</text>
+  <text x="474" y="196" text-anchor="middle" class="g" style="font-size:12px">constructions</text>
+  <text x="474" y="225" text-anchor="middle" class="g" style="font-size:11px">Check cooldowns</text>
+
+  <rect x="568" y="92" width="138" height="150" rx="10" class="card"/>
+  <text x="637" y="122" text-anchor="middle" class="gold" style="font-size:12px" font-weight="700">COMMAND ITEM</text>
+  <text x="637" y="152" text-anchor="middle" class="t" style="font-size:14px" font-weight="600">Run-wide rules</text>
+  <text x="637" y="178" text-anchor="middle" class="g" style="font-size:12px">Passives, often</text>
+  <text x="637" y="196" text-anchor="middle" class="g" style="font-size:12px">shared with allies</text>
+  <text x="637" y="225" text-anchor="middle" class="g" style="font-size:11px">Watch the clone</text>
+
+  <rect x="718" y="92" width="142" height="150" rx="10" class="card"/>
+  <text x="789" y="122" text-anchor="middle" class="gold" style="font-size:12px" font-weight="700">COMPANIONS</text>
+  <text x="789" y="152" text-anchor="middle" class="t" style="font-size:14px" font-weight="600">Bodies you bring</text>
+  <text x="789" y="178" text-anchor="middle" class="g" style="font-size:12px">Squads that scale</text>
+  <text x="789" y="196" text-anchor="middle" class="g" style="font-size:12px">as you level</text>
+  <text x="789" y="225" text-anchor="middle" class="g" style="font-size:11px">Cover missing jobs</text>
+
+  <rect x="40" y="266" width="820" height="100" rx="10" class="hi"/>
+  <text x="60" y="294" class="gold" style="font-size:12px" font-weight="700">BEFORE YOU CALL IT SOLVED: THE WAVE 16 CHECK</text>
+  <text x="60" y="320" class="t" style="font-size:14px">Players report enemy clones at wave 16 inherit your commander items. No developer note settles it.</text>
+  <text x="60" y="344" class="g" style="font-size:13px">Note your loadout, watch the clone, then check wave 17 before swapping passive defensive gear.</text>
+
+  <text x="450" y="392" text-anchor="middle" class="g" style="font-size:11px">dow4fieldguide.com · Slot names from published Dec 2026 loadout screens; decision steps are community practice</text>
+</svg>
