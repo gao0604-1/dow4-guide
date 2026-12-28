@@ -385,6 +385,11 @@
     "repair-vs-reinforce.html",
     "Economy",
     "Repair vs reinforce"
+   ],
+   [
+    "what-is-a-unit-good-against.html",
+    "Units",
+    "Reading unit info"
    ]
   ],
   "beat-necrons.html": [
@@ -589,6 +594,11 @@
     "factions.html",
     "Guides",
     "All four factions"
+   ],
+   [
+    "what-is-a-unit-good-against.html",
+    "Units",
+    "What is a unit good against?"
    ]
   ],
   "first-hour.html": [
@@ -724,6 +734,11 @@
     "unit-costs.html",
     "Data",
     "Unit costs & HP"
+   ],
+   [
+    "what-is-a-unit-good-against.html",
+    "Units",
+    "What is a unit good against?"
    ]
   ],
   "mistakes.html": [
@@ -1546,6 +1561,11 @@
     "unit-costs.html",
     "Units",
     "Unit costs & HP"
+   ],
+   [
+    "what-is-a-unit-good-against.html",
+    "Units",
+    "What is a unit good against?"
    ]
   ],
   "army-comp-check.html": [
@@ -2053,6 +2073,11 @@
     "melee-retreat.html",
     "Guide",
     "Melee and retreat"
+   ],
+   [
+    "what-is-a-unit-good-against.html",
+    "Units",
+    "What is a unit good against?"
    ]
   ],
   "auto-reinforce.html": [
@@ -2274,6 +2299,11 @@
     "replay-review.html",
     "Practice",
     "Replay review"
+   ],
+   [
+    "what-is-a-unit-good-against.html",
+    "Units",
+    "Reading unit info"
    ]
   ],
   "patches.html": [
@@ -2710,6 +2740,43 @@
     "editions.html",
     "Buying",
     "Which edition to buy"
+   ]
+  ],
+  "what-is-a-unit-good-against.html": [
+   [
+    "target-priority.html",
+    "Strategy",
+    "What to target first"
+   ],
+   [
+    "unit-costs.html",
+    "Units",
+    "Unit costs and HP"
+   ],
+   [
+    "unit-finder.html",
+    "Tools",
+    "Unit finder"
+   ],
+   [
+    "reading-the-battle.html",
+    "Strategy",
+    "Reading the battle"
+   ],
+   [
+    "glossary.html",
+    "Reference",
+    "Glossary"
+   ],
+   [
+    "patches.html",
+    "Updates",
+    "Patch tracker"
+   ],
+   [
+    "community-watch.html",
+    "Community",
+    "Community Watch"
    ]
   ]
  }

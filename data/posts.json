@@ -1,6 +1,14 @@
 {
  "posts": [
   {
+   "slug": "what-is-a-unit-good-against-guide",
+   "title": "New guide: what is a unit good against? Reading Dawn of War IV's unit info",
+   "tag": "NEW GUIDE",
+   "date": "2026-12-28",
+   "summary": "Steam 帖列出单位面板没写的战斗数值；官方年产信承认玩家想要更多数字，新年重审补丁说明披露方式；附 5 步自制自测法。",
+   "body": "新文章：[What is a unit good against? Reading the unit info Dawn of War IV gives you](what-is-a-unit-good-against.html)。\n\n依据 12 月 28 日 Steam 讨论帖 «Lack of combat info for units»（https://steamcommunity.com/app/2272360/discussions/0/239418299899752027/，楼主列明面板只给 HP、护甲、武器 AP、对轻/重/载具/建筑的伤害，却没有近战与远程的拆分、精确射程、抗性与无敌豁免的百分比），以及 KING Art 12 月 23 日年终公告 «A Message from the KING Art Team»（原文：很多玩家希望补丁说明写出「actual stats and numerical values」，官方解释单项数值不能说明全部，并称新年会「revisiting our approach」；文章明确指出这只针对补丁说明，不是承诺改提示框）。文章逐条标注哪些是发帖人对界面的描述、哪些是官方补丁说明用词（Patch 2 的 Reduced HP / Reduced Armour / Added an Invulnerable Save / 伤害对载具与建筑等），不给任何百分比，并给出 5 步单人遭遇战自测法（同一小队打三种目标、两种距离、移动射击、每次只改一件事）。内链 [target-priority.html](target-priority.html)、[unit-costs.html](unit-costs.html)、[unit-finder.html](unit-finder.html)、[reading-the-battle.html](reading-the-battle.html)、[glossary.html](glossary.html)、[patches.html](patches.html)、[community-watch.html](community-watch.html)，配自制图卡 assets/what-is-a-unit-good-against.svg。"
+  },
+  {
    "slug": "frame-drops-model-quality-guide",
    "title": "New guide: why does Dawn of War IV drop frames on a good GPU?",
    "tag": "NEW GUIDE",

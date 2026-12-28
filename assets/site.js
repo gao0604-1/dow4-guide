@@ -81,6 +81,7 @@
     ['campaign-spawn-triggers.html', 'Campaign spawn waves'],
     ['frame-drops-model-quality.html', 'Frame drops on a good GPU'],
     ['do-i-need-to-play-dow1-before-dow4.html', 'Do I need earlier DoW games first?'],
+    ['what-is-a-unit-good-against.html', 'What is a unit good against?'],
     ['ork-rush.html', 'Counter the Ork rush'],
     ['beat-orks.html', 'Beating Orks'],
     ['beat-necrons.html', 'Beating Necrons'],

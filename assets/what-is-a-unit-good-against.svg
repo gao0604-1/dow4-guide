@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 405" width="900" height="405" role="img" aria-label="What the unit panel shows against what the thread says is missing: HP, armour, AP and damage by target type are shown; melee-versus-ranged splits, exact ranges and hidden percentages are not. Test a squad in a skirmish instead.">
+<style>
+  .t{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;fill:#f0f2f7}
+  .g{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;fill:#9aa5bd}
+  .gold{fill:#e8bf49}
+  .card{fill:#1e2636;stroke:#3a465e;stroke-width:2}
+  .hi{fill:#2a2416;stroke:#e8bf49;stroke-width:2}
+</style>
+  <rect width="900" height="405" fill="#141821"/>
+  <text x="450" y="30" text-anchor="middle" class="gold" style="font-size:11px" font-weight="700">DOW IV FIELD GUIDE</text>
+  <text x="450" y="62" text-anchor="middle" class="t" style="font-size:24px" font-weight="700">What is this unit good against?</text>
+
+  <rect x="40" y="92" width="392" height="168" rx="10" class="hi"/>
+  <text x="60" y="120" class="gold" style="font-size:12px" font-weight="700">THE PANEL DOES SHOW (PER THE THREAD)</text>
+  <text x="60" y="148" class="t" style="font-size:15px" font-weight="600">Stats for broad target types</text>
+  <text x="60" y="175" class="g" style="font-size:13px">HP, armour value, weapon AP</text>
+  <text x="60" y="194" class="g" style="font-size:13px">Damage vs light / heavy / vehicle / structure</text>
+  <text x="60" y="221" class="g" style="font-size:13px">Role labels: melee specialist, short or long range</text>
+  <text x="60" y="243" class="gold" style="font-size:12px">Enough to stop guessing blindly</text>
+
+  <rect x="468" y="92" width="392" height="168" rx="10" class="card"/>
+  <text x="488" y="120" class="gold" style="font-size:12px" font-weight="700">THE THREAD SAYS THESE ARE MISSING</text>
+  <text x="488" y="148" class="t" style="font-size:15px" font-weight="600">The finer splits</text>
+  <text x="488" y="175" class="g" style="font-size:13px">Melee vs ranged damage and AP</text>
+  <text x="488" y="194" class="g" style="font-size:13px">Exact weapon range for squads</text>
+  <text x="488" y="221" class="g" style="font-size:13px">Percentages behind resistances and saves</text>
+  <text x="488" y="243" class="gold" style="font-size:12px">Poster's list, not an official stat sheet</text>
+
+  <rect x="40" y="286" width="820" height="80" rx="10" class="card"/>
+  <text x="60" y="314" class="gold" style="font-size:12px" font-weight="700">WHAT TO DO UNTIL THEN</text>
+  <text x="60" y="340" class="t" style="font-size:14">Run one squad against one target type in a plain skirmish, note time-to-kill, change one thing, repeat. KING Art says patch-note detail gets revisited in the New Year.</text>
+
+  <text x="450" y="392" text-anchor="middle" class="g" style="font-size:11px">dow4fieldguide.com · UI list from a 28 December 2026 Steam thread; testing steps are community practice</text>
+</svg>

@@ -4,7 +4,14 @@
   <link>https://dow4fieldguide.com/</link>
   <description>Original guides, counters, tools and weekly community watch for Warhammer 40,000: Dawn of War IV.</description>
   <language>en</language>
-  <lastBuildDate>Mon, 28 Dec 2026 09:25:00 +0800</lastBuildDate>
+  <lastBuildDate>Mon, 28 Dec 2026 10:40:00 +0800</lastBuildDate>
+  <item>
+    <title>New guide: what is a unit good against? Reading Dawn of War IV's unit info</title>
+    <link>https://dow4fieldguide.com/what-is-a-unit-good-against.html</link>
+    <guid isPermaLink="false">what-is-a-unit-good-against-guide</guid>
+    <pubDate>Mon, 28 Dec 2026 10:40:00 +0800</pubDate>
+    <description>The stats the unit panel shows, the melee-versus-ranged split a 28 December thread says is missing, what KING Art has said about numeric detail, and a five-step test.</description>
+  </item>
   <item>
     <title>New guide: why does Dawn of War IV drop frames on a good GPU?</title>
     <link>https://dow4fieldguide.com/frame-drops-model-quality.html</link>
