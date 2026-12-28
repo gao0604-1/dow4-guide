@@ -82,6 +82,8 @@
     ['frame-drops-model-quality.html', 'Frame drops on a good GPU'],
     ['do-i-need-to-play-dow1-before-dow4.html', 'Do I need earlier DoW games first?'],
     ['what-is-a-unit-good-against.html', 'What is a unit good against?'],
+    ['hotkeys-and-controls.html', 'Hotkeys and controls'],
+    ['mods-and-workshop.html', 'Mods and Workshop'],
     ['ork-rush.html', 'Counter the Ork rush'],
     ['beat-orks.html', 'Beating Orks'],
     ['beat-necrons.html', 'Beating Necrons'],
@@ -892,6 +894,24 @@
     render();
   }
 
+  // ---------- version + source note on every guide ----------
+  function initVersionNote() {
+    var skip = ['404.html', 'privacy.html', 'copyright.html', 'terms.html', 'about.html', 'admin.html', 'post.html'];
+    var page = location.pathname.split('/').pop() || 'index.html';
+    if (skip.indexOf(page) >= 0) return;
+    var article = document.querySelector('article');
+    if (!article || document.querySelector('.version-note')) return;
+    var note = document.createElement('div');
+    note.className = 'version-note';
+    note.innerHTML = '<strong>Checked against Patch 2 (17 Dec 2026)</strong>' +
+      '<span>Sources: official store page, patch notes and cited community threads.</span>' +
+      '<a href="about.html">How we verify \u2192</a>' +
+      '<a href="patches.html">Patch tracker \u2192</a>';
+    var anchor = article.querySelector('.note') || article.querySelector('.tldr') || article.querySelector('h2');
+    if (anchor) article.insertBefore(note, anchor);
+    else article.appendChild(note);
+  }
+
   // ---------- cookie notice ----------
   function initCookieNotice() {
     var KEY = 'dow4-cookie-notice-v1';
@@ -919,6 +939,7 @@
     try { initSearch(); } catch (e) {}
     try { initShareResult(); } catch (e) {}
     try { initSaveForLater(); } catch (e) {}
+    try { initVersionNote(); } catch (e) {}
     try { initCookieNotice(); } catch (e) {}
   }
 

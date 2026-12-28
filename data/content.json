@@ -513,6 +513,11 @@
     "frame-drops-model-quality.html",
     "Performance",
     "Model quality and frame drops"
+   ],
+   [
+    "mods-and-workshop.html",
+    "Updates",
+    "Mods and Workshop"
    ]
   ],
   "beginner-tips.html": [
@@ -599,6 +604,11 @@
     "what-is-a-unit-good-against.html",
     "Units",
     "What is a unit good against?"
+   ],
+   [
+    "hotkeys-and-controls.html",
+    "Controls",
+    "Hotkeys and controls"
    ]
   ],
   "first-hour.html": [
@@ -869,6 +879,11 @@
     "campaign-spawn-triggers.html",
     "Campaign",
     "Campaign spawn waves"
+   ],
+   [
+    "mods-and-workshop.html",
+    "Updates",
+    "Mods and Workshop"
    ]
   ],
   "my-corner.html": [
@@ -977,6 +992,11 @@
     "economy-habits.html",
     "Economy",
     "Economy habits"
+   ],
+   [
+    "hotkeys-and-controls.html",
+    "Controls",
+    "Hotkeys and controls"
    ]
   ],
   "economy-habits.html": [
@@ -1075,6 +1095,11 @@
     "admech-builder-micro.html",
     "Practice",
     "AdMech builder & network"
+   ],
+   [
+    "hotkeys-and-controls.html",
+    "Controls",
+    "Hotkeys and controls"
    ]
   ],
   "first-multiplayer.html": [
@@ -1229,6 +1254,11 @@
     "insane-ai-opening.html",
     "Opening",
     "Why Insane AI swarms you early"
+   ],
+   [
+    "mods-and-workshop.html",
+    "Updates",
+    "Mods and Workshop"
    ]
   ],
   "units-orks.html": [
@@ -2154,6 +2184,11 @@
     "patches.html",
     "Tracker",
     "Patch tracker"
+   ],
+   [
+    "hotkeys-and-controls.html",
+    "Controls",
+    "Hotkeys and controls"
    ]
   ],
   "team-game-basics.html": [
@@ -2311,6 +2346,11 @@
     "patch-day-checklist.html",
     "Routine",
     "Patch-day checklist"
+   ],
+   [
+    "mods-and-workshop.html",
+    "Updates",
+    "Mods and Workshop"
    ]
   ],
   "is-16gb-ram-enough.html": [
@@ -2605,6 +2645,11 @@
     "dead-units-keep-fighting.html",
     "Troubleshooting",
     "Dead units still fighting"
+   ],
+   [
+    "hotkeys-and-controls.html",
+    "Controls",
+    "Hotkeys and controls"
    ]
   ],
   "achievement-badge-tiers.html": [
@@ -2777,6 +2822,80 @@
     "community-watch.html",
     "Community",
     "Community Watch"
+   ]
+  ],
+  "hotkeys-and-controls.html": [
+   [
+    "army-control.html",
+    "Controls",
+    "Army control"
+   ],
+   [
+    "tactical-pause.html",
+    "Controls",
+    "Pause and orders"
+   ],
+   [
+    "coop-unit-control.html",
+    "Co-op",
+    "Co-op unit control"
+   ],
+   [
+    "fixes.html",
+    "Fixes",
+    "Fixes checklist"
+   ],
+   [
+    "glossary.html",
+    "Reference",
+    "Glossary"
+   ],
+   [
+    "community-watch.html",
+    "Community",
+    "Community Watch"
+   ],
+   [
+    "guides.html",
+    "Hub",
+    "All guides"
+   ]
+  ],
+  "mods-and-workshop.html": [
+   [
+    "patches.html",
+    "Updates",
+    "Patch tracker"
+   ],
+   [
+    "community-watch.html",
+    "Community",
+    "Community Watch"
+   ],
+   [
+    "skirmish-setup.html",
+    "Practice",
+    "Skirmish setup"
+   ],
+   [
+    "fixes.html",
+    "Fixes",
+    "Fixes checklist"
+   ],
+   [
+    "glossary.html",
+    "Reference",
+    "Glossary"
+   ],
+   [
+    "about.html",
+    "About",
+    "How we verify"
+   ],
+   [
+    "guides.html",
+    "Hub",
+    "All guides"
    ]
   ]
  }

@@ -1,6 +1,22 @@
 {
  "posts": [
   {
+   "slug": "hotkeys-and-controls-guide",
+   "title": "New guide: where do I find Dawn of War IV's hotkeys, and can I rebind them?",
+   "tag": "NEW GUIDE",
+   "date": "2026-12-29",
+   "summary": "游戏内 Options → Controls 是绑定真相来源；给首屏速查表、4 步安全改键与冲突排查，不编造默认键位。",
+   "body": "新文章：[Where do I find Dawn of War IV's hotkeys, and can I rebind them?](hotkeys-and-controls.html)。\n\n按 GameRant 式「首屏速查表 + 可执行步骤」写：先给『想做什么 / 去哪查 / 查什么』表格，再说明为什么站内不转载默认键位表（核对过的 Steam 商店页、FAQ 与 Patch 2 说明均未发布逐键默认表），随后给出 4 步安全改键法（记录初始状态 → 按用途分组改 → 查重复绑定 → 遭遇战实测并重启确认）与三类失灵排查。所有菜单路径与改键步骤标注 community practice，未列任何未经核实的具体按键。内链 [army-control.html](army-control.html)、[tactical-pause.html](tactical-pause.html)、[coop-unit-control.html](coop-unit-control.html)、[fixes.html](fixes.html)、[glossary.html](glossary.html)、[community-watch.html](community-watch.html)。"
+  },
+  {
+   "slug": "mods-and-workshop-guide",
+   "title": "New guide: does Dawn of War IV have mods or a Steam Workshop?",
+   "tag": "NEW GUIDE",
+   "date": "2026-12-29",
+   "summary": "逐字核对 12-18 开发更新中的 Mission Editor 与 12-23 年终信，区分官方已确认与 12-22 Steam 帖的社区 mod 说法。",
+   "body": "新文章：[Does Dawn of War IV have mods or a Steam Workshop?](mods-and-workshop.html)。\n\n首屏速查表把「Workshop / SDK / 社区 mod / 赛前调整」分成『官方说到 29 Dec 2026』与『尚未确认』两栏。官方原文逐字引用 12 月 18 日 Development Update 的『Beyond Crusade Mode, there's plenty more free content to look forward to throughout the year, including new playable Commanders for Last Stand and Crusade, additional Map Packs and the Mission Editor』，并核对 12 月 23 日年终信列出的 2027 年初功能（Multiplayer Pings、Replays & Spectator Mode、首个免费 Map Pack）——两者均未宣布 Steam Workshop 或 SDK。12 月 22 日 Steam 讨论帖 «State of modding?»（https://steamcommunity.com/app/2272360/discussions/0/239417775658990198/）中关于 Nexus Mods 与 DLL 加载器的说法全部标为 community report，不推荐具体 mod、不给安装教程；末尾给 4 条核查与备份步骤（community practice）。内链 [patches.html](patches.html)、[community-watch.html](community-watch.html)、[skirmish-setup.html](skirmish-setup.html)、[fixes.html](fixes.html)、[glossary.html](glossary.html)、[about.html](about.html)。"
+  },
+  {
    "slug": "what-is-a-unit-good-against-guide",
    "title": "New guide: what is a unit good against? Reading Dawn of War IV's unit info",
    "tag": "NEW GUIDE",

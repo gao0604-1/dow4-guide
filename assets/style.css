@@ -501,3 +501,35 @@ img[src*="-card.svg"],img[src*="banners.svg"],img[src*="dashboard.svg"],img[src*
 .fresh-links a{display:block;background:#fafbfe;border:1px solid var(--line);border-radius:9px;padding:14px 16px;font-size:14px;font-weight:700;color:var(--ink);line-height:1.4;transition:transform .18s var(--ease),border-color .18s var(--ease)}
 .fresh-links a:hover{transform:translateY(-2px);border-color:var(--brand);color:var(--brand-dark)}
 .fresh-links a span{display:block;font-size:10px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--brand-dark);margin-bottom:5px}
+
+/* ===== Tool strip: surface interactive tools above the fold ===== */
+.tool-strip{background:#f4f6fb;border:1px solid var(--line);border-radius:var(--radius);padding:16px 18px;margin:22px 0}
+.tool-strip-head{display:flex;justify-content:space-between;align-items:baseline;gap:10px 16px;flex-wrap:wrap;margin-bottom:12px}
+.tool-strip-head strong{font-size:12.5px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--ink)}
+.tool-strip-head span{font-size:12.5px;color:var(--ink3)}
+.tool-links{display:flex;flex-wrap:wrap;gap:8px}
+.tool-links a{display:inline-flex;align-items:center;gap:7px;background:var(--card);border:1px solid #dbe1ec;border-bottom:1px solid #dbe1ec;border-radius:99px;padding:8px 14px;font-size:13px;font-weight:700;color:var(--ink);transition:transform .18s var(--ease),border-color .18s var(--ease),color .18s var(--ease)}
+.tool-links a:hover{transform:translateY(-2px);border-color:var(--brand);color:var(--brand-dark)}
+.tool-links a .tool-dot{width:7px;height:7px;border-radius:50%;background:var(--brand);flex:none}
+
+/* ===== Hub navigation, latest updates and site-at-a-glance ===== */
+.hub-jump{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 10px}
+.hub-jump a{background:#f4f6fa;border:1px solid var(--line);border-bottom:1px solid var(--line);border-radius:99px;padding:6px 12px;font-size:12.5px;font-weight:600;color:var(--ink2)}
+.hub-jump a:hover{background:var(--brand-soft);border-color:#e8d69a;color:var(--brand-dark)}
+.hub-latest{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:18px 22px;margin:20px 0}
+.hub-latest h2{font-size:18px;font-weight:800;margin:0 0 8px;letter-spacing:-.01em}
+.hub-latest .hub-sub{font-size:13px;color:var(--ink3);margin:0 0 8px}
+.hub-latest ol{list-style:none;margin:0;padding:0}
+.hub-latest li{display:flex;gap:12px;align-items:baseline;padding:9px 0;border-top:1px solid var(--line);font-size:14px;line-height:1.45;flex-wrap:wrap}
+.hub-latest li:first-child{border-top:0}
+.hub-latest time{font-size:12px;color:var(--ink3);white-space:nowrap;font-variant-numeric:tabular-nums}
+.hub-latest a{font-weight:700}
+.hub-stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(165px,1fr));gap:12px;margin:18px 0 6px}
+.hub-stat{background:#f8f9fc;border:1px solid var(--line);border-radius:9px;padding:13px 16px}
+.hub-stat strong{display:block;font-size:20px;color:var(--ink);letter-spacing:-.02em;line-height:1.2}
+.hub-stat span{font-size:12.5px;color:var(--ink2);display:block;margin-top:4px;line-height:1.4}
+
+/* ===== Version and source note on every guide ===== */
+.version-note{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:center;background:#f5f8fd;border:1px solid #dce5f2;border-radius:8px;padding:10px 14px;margin:0 0 18px;font-size:12.5px;color:#43536e;line-height:1.5}
+.version-note strong{color:var(--ink)}
+.version-note a{font-weight:700}
