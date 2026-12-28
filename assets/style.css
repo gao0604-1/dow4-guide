@@ -533,3 +533,10 @@ img[src*="-card.svg"],img[src*="banners.svg"],img[src*="dashboard.svg"],img[src*
 .version-note{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:center;background:#f5f8fd;border:1px solid #dce5f2;border-radius:8px;padding:10px 14px;margin:0 0 18px;font-size:12.5px;color:#43536e;line-height:1.5}
 .version-note strong{color:var(--ink)}
 .version-note a{font-weight:700}
+
+/* ===== On this page: compact in-article table of contents ===== */
+.toc{background:#fafbfe;border:1px solid var(--line);border-radius:9px;padding:14px 18px;margin:0 0 22px}
+.toc-label{font-size:10.5px;font-weight:800;letter-spacing:.13em;text-transform:uppercase;color:var(--ink3);margin-bottom:9px}
+.toc-links{display:flex;flex-wrap:wrap;gap:7px}
+.toc-links a{background:var(--card);border:1px solid #e2e7f0;border-bottom:1px solid #e2e7f0;border-radius:7px;padding:5px 10px;font-size:12.5px;font-weight:600;color:var(--ink2);line-height:1.35;transition:border-color .18s var(--ease),color .18s var(--ease),background-color .18s var(--ease)}
+.toc-links a:hover{border-color:var(--brand);color:var(--brand-dark);background:#fffcf4}

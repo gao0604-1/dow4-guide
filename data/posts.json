@@ -1,6 +1,14 @@
 {
  "posts": [
   {
+   "slug": "system-requirements-guide",
+   "title": "New guide: what are Dawn of War IV's official system requirements?",
+   "tag": "NEW GUIDE",
+   "date": "2026-12-29",
+   "summary": "逐字照录 Steam 官方最低/推荐配置（16GB vs 32GB、>6GB vs >8GB VRAM、125GB SSD/NVMe），附 4 步自查与性能页分流表，不做帧率承诺。",
+   "body": "新文章：[What are Dawn of War IV's official system requirements?](system-requirements.html)。\n\n首屏速查表逐字照录 Steam 商店 app 2272360 的官方 pc_requirements（核对 2026-12-29）：最低 64-bit Windows 11 / Intel Core i5-10600K 或 AMD Ryzen 5 2600X / 16 GB RAM / GTX 1660 或 RadeonRX 5700 (>6GB VRAM) / 125 GB SSD 可用空间；推荐 i7-12700 或 Ryzen 5 7600X / 32 GB RAM / RTX 3060 Ti 或 Radeon RX 9060 (>8GB VRAM) / 125 GB NVMe SSD。强调 >6GB/>8GB 是「大于」而非「至少」、125GB 是可用空间；4 步自查与性能页分流表均标 community practice，不给任何 FPS 数值。内链 [is-16gb-ram-enough.html](is-16gb-ram-enough.html)、[performance-settings.html](performance-settings.html)、[frame-drops-model-quality.html](frame-drops-model-quality.html)、[fixes.html](fixes.html)、[patches.html](patches.html)。"
+  },
+  {
    "slug": "hotkeys-and-controls-guide",
    "title": "New guide: where do I find Dawn of War IV's hotkeys, and can I rebind them?",
    "tag": "NEW GUIDE",

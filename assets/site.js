@@ -84,6 +84,7 @@
     ['what-is-a-unit-good-against.html', 'What is a unit good against?'],
     ['hotkeys-and-controls.html', 'Hotkeys and controls'],
     ['mods-and-workshop.html', 'Mods and Workshop'],
+    ['system-requirements.html', 'Official system requirements'],
     ['ork-rush.html', 'Counter the Ork rush'],
     ['beat-orks.html', 'Beating Orks'],
     ['beat-necrons.html', 'Beating Necrons'],
@@ -894,6 +895,37 @@
     render();
   }
 
+  // ---------- compact "On this page" TOC for long guides without a sidebar ----------
+  function initToc() {
+    var article = document.querySelector('article');
+    if (!article || document.querySelector('.sidebar') || document.querySelector('.toc')) return;
+    var headings = Array.prototype.slice.call(article.querySelectorAll('h2'));
+    if (headings.length < 3) return;
+    var used = {};
+    var links = headings.map(function (h) {
+      var text = (h.textContent || '').trim();
+      if (!text) return null;
+      var id = h.id;
+      if (!id) {
+        var slug = text.toLowerCase().replace(/&[a-z]+;/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
+        id = slug || ('section-' + headings.indexOf(h));
+        var n = 2;
+        while (used[id] || document.getElementById(id)) { id = slug + '-' + n; n++; }
+        h.id = id;
+      }
+      used[id] = true;
+      return '<a href="#' + id + '">' + text.replace(/&/g, '&amp;').replace(/</g, '&lt;') + '</a>';
+    }).filter(Boolean);
+    if (links.length < 3) return;
+    var toc = document.createElement('nav');
+    toc.className = 'toc';
+    toc.setAttribute('aria-label', 'On this page');
+    toc.innerHTML = '<div class="toc-label">On this page</div><div class="toc-links">' + links.join('') + '</div>';
+    var anchor = document.querySelector('.quick-bar') || document.querySelector('.version-note') || document.querySelector('.tldr');
+    if (anchor) anchor.parentNode.insertBefore(toc, anchor.nextSibling);
+    else article.insertBefore(toc, article.firstChild);
+  }
+
   // ---------- version + source note on every guide ----------
   function initVersionNote() {
     var skip = ['404.html', 'privacy.html', 'copyright.html', 'terms.html', 'about.html', 'admin.html', 'post.html'];
@@ -940,6 +972,7 @@
     try { initShareResult(); } catch (e) {}
     try { initSaveForLater(); } catch (e) {}
     try { initVersionNote(); } catch (e) {}
+    try { initToc(); } catch (e) {}
     try { initCookieNotice(); } catch (e) {}
   }
 
