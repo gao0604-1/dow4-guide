@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Why does Dawn of War IV drop frames on a good GPU? — Dawn of War IV Guides</title>
+<meta name="description" content="A Steam poster on an RTX 5070 Ti says lowering models from Extreme to High helped most. What the thread reports, how to test one setting at a time, and why a strong card still drops.">
+<meta name="msvalidate.01" content="18F9BA0916F9C0E9BD5FC131BBEE2AE9">
+<link rel="canonical" href="https://dow4fieldguide.com/frame-drops-model-quality.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Dawn of War IV Guides">
+<meta property="og:url" content="https://dow4fieldguide.com/frame-drops-model-quality.html">
+<meta property="og:title" content="Why does Dawn of War IV drop frames on a good GPU? — Dawn of War IV Guides">
+<meta property="og:description" content="What a 28 December Steam thread reports about model quality, cinematic models and post processing — and a 15-minute test to see if it works on your PC.">
+<meta property="og:image" content="https://dow4fieldguide.com/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://dow4fieldguide.com/assets/og-image.png">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/style.css?v=26">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Why does Dawn of War IV drop frames on a good GPU?","datePublished":"2026-12-28","dateModified":"2026-12-28","author":{"@type":"Organization","name":"DOW IV Guides editors"},"mainEntityOfPage":"https://dow4fieldguide.com/frame-drops-model-quality.html"}</script>
+</head>
+<body>
+<header class="header"><div class="wrap">
+<div class="logo">DOW <span>IV</span> Guides<small>Explained without the jargon</small></div>
+<nav class="nav">
+<a href="index.html">Home</a>
+<a href="guides.html">All guides</a>
+<a href="blog.html">Updates</a>
+<a href="campaign.html">Campaign</a>
+<a href="factions.html">Factions</a>
+<a href="resources-explained.html">Resources</a>
+<a href="unit-costs.html">Unit costs</a>
+<a href="fixes.html">Fixes</a>
+<a href="faq.html">FAQ</a>
+<a href="my-corner.html">My corner</a></nav>
+</div></header>
+<main class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span class="chev">&rsaquo;</span><a href="guides.html">All guides</a><span class="chev">&rsaquo;</span><span>Performance</span></nav>
+<article>
+<div class="tag">PERFORMANCE</div>
+<h1>Why does Dawn of War IV drop frames on a good GPU?</h1>
+<p class="lede">A short Steam post on 28 December says one graphics option mattered more than the rest for frame-rate drops: turning models from Extreme down to High. The poster tested it on an RTX 5070 Ti. That is one machine and one player's measurement, not a benchmark — but it is a cheap first test.</p>
+
+<img class="diagram" src="assets/frame-drops-model-quality.svg" alt="Try lowering model quality from Extreme to High first, then test Cinematic Quality models and Post Processing one at a time; if dropping resolution to 720p does not help, the limit is CPU">
+
+<p class="meta">Written by the DOW IV Guides editors · Last checked 28 December 2026</p>
+<div class="note"><strong>Source note:</strong> From the Steam thread <em>FYI if you're getting massive frame-rate drops, try this</em> (28 December 2026), plus two same-morning threads, <em>Performance issues</em> and <em>Almost unplayable due to extremely low frames</em>. KING Art's Patch 1, Patch 2 and December development update do not publish per-setting benchmarks. Every gain below is a player report.</div>
+
+<div class="tldr">
+<div class="tldr-label">TL;DR — the short version</div>
+<p>If your frame rate collapses in big fights, test model quality first: one poster on a 5070 Ti found Extreme to High made the biggest difference. Replies add that switching Cinematic Quality models off gave a small gain and Post Processing on Low reduced random freezes. Change one setting at a time and retest the same fight.</p>
+</div>
+
+<div class="tool-share">
+<p>Saving this for later? Keep a local reading list in My corner — no account, no upload.</p>
+<button type="button" class="btn-ghost" data-save-btn data-save-title="Why does Dawn of War IV drop frames on a good GPU?" data-save-href="frame-drops-model-quality.html">Save for later</button>
+<span class="tool-share-msg" data-save-msg aria-live="polite"></span>
+</div>
+
+<h2 id="thread">What the thread actually reports</h2>
+<p>The original post is two sentences: turning models from Extreme down to High "seems to have the biggest impact to framerate from my testing on a 5070Ti." That is a useful clue because it comes from a card above the published recommended spec, and two other threads the same morning complained of severe frame drops. Some replies are jokes about the game, but two carry testing detail:</p>
+<ul>
+<li>One player reports no difference from most graphics options "save 2": switching <strong>"Cinematic Quality models"</strong> off, which they measured at roughly +2–4 FPS, and setting <strong>Post Processing</strong> to Low, which they say reduced how often random freezes happen.</li>
+<li>The same reply argues the bigger limit is the CPU, claiming the game is "locked to only using your first 6 cores". Treat that as a player theory; KING Art has not published a thread-usage figure.</li>
+</ul>
+
+<h2 id="settings">The settings worth testing, in order</h2>
+<p>None of this replaces the basics on our <a href="fixes.html">fixes page</a> — latest patch, verified game files, updated GPU driver. After that, work down this table.</p>
+<table>
+<thead><tr><th>Setting</th><th>What the thread reports</th><th>Try it when</th></tr></thead>
+<tbody>
+<tr><td>Model quality</td><td>Extreme to High gave the biggest frame-rate gain in the original poster's testing on a 5070 Ti.</td><td>First, if drops line up with big fights or crowded screens.</td></tr>
+<tr><td>Cinematic Quality models</td><td>One reply reports switching it off gained about 2–4 FPS and says most other options made no difference to them.</td><td>Second, if the model change helped.</td></tr>
+<tr><td>Post Processing</td><td>The same reply says Low reduced the frequency of random freezing.</td><td>If freezes bother you more than a low average frame rate.</td></tr>
+<tr><td>Upscaling (DLSS / FSR) and an external frame cap</td><td>Not discussed in this thread.</td><td>If lower settings barely move FPS; see our <a href="performance-settings.html">settings guide</a>.</td></tr>
+</tbody>
+</table>
+
+<h2 id="test">A 15-minute test that tells you if it worked</h2>
+<ol>
+<li><strong>Pick a repeatable scene.</strong> The same save or skirmish fight. A quiet base will not show you anything.</li>
+<li><strong>Note the baseline.</strong> Preset, rough frame rate, and where the drop happens.</li>
+<li><strong>Change one setting.</strong> Start with model quality: Extreme to High. Leave everything else alone.</li>
+<li><strong>Replay the same scene.</strong> If it feels the same, revert before trying the next change. Don't stack three "maybe" tweaks.</li>
+<li><strong>Find what limits you.</strong> Drop resolution to 720p or render scale to 50%. If FPS barely moves, the ceiling is CPU or engine; if it jumps, it is GPU or VRAM. Our <a href="fixes.html">fixes page</a> walks through that check.</li>
+<li><strong>Keep a note.</strong> Setting, result, keep or revert — so you don't repeat the test after the next patch.</li>
+</ol>
+
+<h2 id="why">Why a strong card can still drop</h2>
+<p>Our earlier analysis of the published information describes Dawn of War IV as CPU-limited in large battles: it runs on Unity with DirectX 11, and only a few CPU threads get used in heavy fights, so even top-end machines can dip hard when the battlefield fills up. That is why model quality can help one player and do little for another: a faster graphics card does not fix a CPU or engine ceiling.</p>
+<p>So confirm the bottleneck instead of assuming it. If the 720p test changes nothing, keep expectations low for graphics tweaks and check <a href="performance-settings.html">which options target CPU load instead</a>.</p>
+
+<h2 id="dont">Don't do these</h2>
+<ul>
+<li><strong>Don't treat "Extreme to High" as a guaranteed fix.</strong> One player, one machine, no frametime data.</li>
+<li><strong>Don't repeat the "first 6 cores" figure as fact.</strong> It is a forum theory, not an official spec.</li>
+<li><strong>Don't change five settings at once.</strong> You will not know what helped.</li>
+<li><strong>Don't skip the basics.</strong> Patch, file verification and driver come before tuning. See <a href="fixes.html">fixes</a>.</li>
+<li><strong>Don't buy hardware over one thread.</strong> Run the resolution test first.</li>
+</ul>
+
+<h2 id="next">Related reading</h2>
+<p>Start with <a href="fixes.html">fixes and performance</a>, then <a href="performance-settings.html">graphics settings explained</a>. Before upgrading, check <a href="is-16gb-ram-enough.html">whether 16 GB of RAM is enough</a>. After a patch, use the <a href="patch-day-checklist.html">patch-day checklist</a> and see what else players reported in <a href="community-watch.html">Community Watch</a>.</p>
+</article>
+</main>
+<footer class="footer"><div class="wrap">
+<div>Dawn of War IV Guides · Independent fan resource · Not affiliated with KING Art or Games Workshop.</div>
+<div><a href="about.html">About</a> · <a href="privacy.html">Privacy Policy</a> · <a href="copyright.html">Copyright</a> · <a href="terms.html">Terms</a> · <a href="faq.html">FAQ</a> · <a href="feed.xml">RSS</a> · <a href="guides.html">All guides</a></div>
+</div></footer>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "f8051f443e1441abb2a78e21e8c19d9d"}'></script><!-- End Cloudflare Web Analytics -->
+<script src="assets/site.js?v=26" defer></script>
+</body>
+</html>

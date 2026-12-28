@@ -1,6 +1,22 @@
 {
  "posts": [
   {
+   "slug": "frame-drops-model-quality-guide",
+   "title": "New guide: why does Dawn of War IV drop frames on a good GPU?",
+   "tag": "NEW GUIDE",
+   "date": "2026-12-28",
+   "summary": "RTX 5070 Ti 玩家实测：模型质量从 Extreme 降到 High 对帧数帮助最大；附单变量 15 分钟测试法与「6 核」说法的真伪标注。",
+   "body": "新文章：[Why does Dawn of War IV drop frames on a good GPU?](frame-drops-model-quality.html)。\n\n依据 12 月 28 日 Steam 讨论帖 «FYI if you're getting massive frame-rate drops, try this»（https://steamcommunity.com/app/2272360/discussions/0/239418299899749960/，约 2 小时前发布、6 条回复），以及同日同晨两帖 «Performance issues»、«Almost unplayable due to extremely low frames»：楼主在 RTX 5070 Ti 上实测把模型质量从 Extreme 调到 High 对帧数影响最大；回复称关闭「Cinematic Quality models」约多 2–4 FPS、把 Post Processing 调 Low 可减少随机卡顿，并称游戏只用到 CPU 前 6 个核心（该说法文章明确标为玩家推测，官方未公布线程占用数据）。文章按「设置—玩家报告—何时试」对照表列出模型质量、电影级模型质量、后处理、DLSS/FSR 与外置帧率上限，给出 15 分钟单变量测试流程（固定场景→记基线→只改一项→复测→用 720p/50% 渲染比例分辨 CPU 还是 GPU 瓶颈），全部收益均标为玩家单机实测而非官方基准；并说明此前站内分析（Unity+DX11、CPU 受限）与官方补丁未发布逐项设置跑分。内链 [fixes.html](fixes.html)、[performance-settings.html](performance-settings.html)、[is-16gb-ram-enough.html](is-16gb-ram-enough.html)、[patch-day-checklist.html](patch-day-checklist.html)，配自制图卡 assets/frame-drops-model-quality.svg。"
+  },
+  {
+   "slug": "do-i-need-to-play-dow1-before-dow4-guide",
+   "title": "New guide: do I need to play Dawn of War I or II before Dawn of War IV?",
+   "tag": "NEW GUIDE",
+   "date": "2026-12-28",
+   "summary": "Steam 高赞回复：不用补前三作，DoW IV 战役会重讲要点；想补背景首选 DoW II，DoW III 可跳过——全标为玩家观点。",
+   "body": "新文章：[Do I need to play Dawn of War I or II before Dawn of War IV?](do-i-need-to-play-dow1-before-dow4.html)。\n\n依据 12 月 27 日 Steam 讨论帖 «Do I need to play the first Dawn of War before this one?»（https://steamcommunity.com/app/2272360/discussions/0/239418052918363971/，27 日发布、28 日晨仍活跃）：楼主问连续性和剧情会不会跟不上，高赞回复明确说不需要，DoW IV 战役把要点重讲了一遍，另一回复称游戏会给足血鸦与这颗星球的来龙去脉；有玩家认为 DoW I 本身叙事少，有人推荐 DoW II 作为补血鸦角色背景的可选前作；长回复称两代之间血鸦的处境主要写在游戏外的书与百科里。文章把「哪作值得补、DoW III 可跳过」全部标为玩家观点而非 KING Art 官方说法，不做结局剧透、不涉及未官宣内容，给出 20 分钟无剧透补习清单与「别把三作当必修作业」提醒。内链 [veterans-to-dow4.html](veterans-to-dow4.html)、[campaign.html](campaign.html)、[first-hour.html](first-hour.html)、[bad-at-rts-should-i-buy.html](bad-at-rts-should-i-buy.html)、[editions.html](editions.html)，配自制图卡 assets/do-i-need-to-play-dow1-before-dow4.svg。"
+  },
+  {
    "slug": "dead-units-keep-fighting-guide",
    "title": "New guide: why do dead units keep fighting in melee?",
    "tag": "NEW GUIDE",

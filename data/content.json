@@ -259,6 +259,11 @@
     "campaign-missions-one-playthrough.html",
     "Campaign",
     "Mission count and branches"
+   ],
+   [
+    "do-i-need-to-play-dow1-before-dow4.html",
+    "Getting started",
+    "Do I need earlier games first?"
    ]
   ],
   "factions.html": [
@@ -451,6 +456,11 @@
     "beginner-tips.html",
     "Beginners",
     "20 beginner tips"
+   ],
+   [
+    "do-i-need-to-play-dow1-before-dow4.html",
+    "Getting started",
+    "Do I need earlier games first?"
    ]
   ],
   "fixes.html": [
@@ -493,6 +503,11 @@
     "dead-units-keep-fighting.html",
     "Troubleshooting",
     "Dead units still fighting"
+   ],
+   [
+    "frame-drops-model-quality.html",
+    "Performance",
+    "Model quality and frame drops"
    ]
   ],
   "beginner-tips.html": [
@@ -596,6 +611,11 @@
     "faction-picker.html",
     "Factions",
     "Which faction to pick"
+   ],
+   [
+    "do-i-need-to-play-dow1-before-dow4.html",
+    "Before you start",
+    "Do I need DoW I or II first?"
    ]
   ],
   "coop.html": [
@@ -672,6 +692,11 @@
     "faq.html",
     "Help",
     "FAQ"
+   ],
+   [
+    "frame-drops-model-quality.html",
+    "Performance",
+    "Frame drops on a good GPU"
    ]
   ],
   "reading-the-battle.html": [
@@ -2163,6 +2188,11 @@
     "patches.html",
     "Tracker",
     "Patch tracker"
+   ],
+   [
+    "do-i-need-to-play-dow1-before-dow4.html",
+    "Getting started",
+    "Do I need the older games first?"
    ]
   ],
   "replay-review.html": [
@@ -2268,6 +2298,11 @@
     "editions.html",
     "Before you buy",
     "Commander vs Standard Edition"
+   ],
+   [
+    "frame-drops-model-quality.html",
+    "Performance",
+    "Frame drops on a good GPU"
    ]
   ],
   "why-players-leave-match.html": [
@@ -2378,6 +2413,11 @@
     "campaign-missions-one-playthrough.html",
     "Campaign",
     "Mission count and branches"
+   ],
+   [
+    "do-i-need-to-play-dow1-before-dow4.html",
+    "Getting started",
+    "Do I need earlier games first?"
    ]
   ],
   "campaign-difficulty-check.html": [
@@ -2611,6 +2651,65 @@
     "community-watch.html",
     "Community",
     "Community Watch"
+   ]
+  ],
+  "frame-drops-model-quality.html": [
+   [
+    "fixes.html",
+    "Fixes",
+    "Crash and error fixes"
+   ],
+   [
+    "performance-settings.html",
+    "Performance",
+    "Graphics settings explained"
+   ],
+   [
+    "is-16gb-ram-enough.html",
+    "Requirements",
+    "Is 16 GB RAM enough?"
+   ],
+   [
+    "patch-day-checklist.html",
+    "Updates",
+    "Patch-day checklist"
+   ],
+   [
+    "community-watch.html",
+    "Community",
+    "Community Watch"
+   ]
+  ],
+  "do-i-need-to-play-dow1-before-dow4.html": [
+   [
+    "veterans-to-dow4.html",
+    "Veterans",
+    "Coming from DoW I or II"
+   ],
+   [
+    "campaign.html",
+    "Campaign",
+    "Campaign order and branches"
+   ],
+   [
+    "first-hour.html",
+    "Beginners",
+    "Your first hour"
+   ],
+   [
+    "glossary.html",
+    "Reference",
+    "Glossary"
+   ],
+   [
+    "bad-at-rts-should-i-buy.html",
+    "Before you buy",
+    "Is IV right for you?"
+   ],
+   [
+    "editions.html",
+    "Buying",
+    "Which edition to buy"
    ]
   ]
  }

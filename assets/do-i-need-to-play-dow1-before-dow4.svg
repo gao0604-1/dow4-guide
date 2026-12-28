@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 405" width="900" height="405" role="img" aria-label="Do you need to play earlier Dawn of War games first: DoW IV explains what you need, earlier games are optional lore, DoW II is the one fans recommend for Blood Ravens context">
+<style>
+  .t{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;fill:#f0f2f7}
+  .g{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;fill:#9aa5bd}
+  .gold{fill:#e8bf49}
+  .card{fill:#1e2636;stroke:#3a465e;stroke-width:2}
+  .hi{fill:#2a2416;stroke:#e8bf49;stroke-width:2}
+</style>
+  <rect width="900" height="405" fill="#141821"/>
+  <text x="450" y="30" text-anchor="middle" class="gold" style="font-size:11px" font-weight="700">DOW IV FIELD GUIDE</text>
+  <text x="450" y="62" text-anchor="middle" class="t" style="font-size:24px" font-weight="700">Do I need the earlier games first?</text>
+
+  <rect x="40" y="92" width="392" height="168" rx="10" class="hi"/>
+  <text x="60" y="120" class="gold" style="font-size:12px" font-weight="700">START HERE</text>
+  <text x="60" y="148" class="t" style="font-size:15px" font-weight="600">Dawn of War IV itself</text>
+  <text x="60" y="175" class="g" style="font-size:13px">Players say the campaign re-tells</text>
+  <text x="60" y="194" class="g" style="font-size:13px">the Blood Ravens history on Kronus</text>
+  <text x="60" y="221" class="g" style="font-size:13px">Prologue first, then four campaigns</text>
+  <text x="60" y="243" class="gold" style="font-size:12px">No homework required</text>
+
+  <rect x="468" y="92" width="392" height="168" rx="10" class="card"/>
+  <text x="488" y="120" class="gold" style="font-size:12px" font-weight="700">IF YOU WANT THE BACKSTORY</text>
+  <text x="488" y="148" class="t" style="font-size:15px" font-weight="600">DoW II is the thread's pick</text>
+  <text x="488" y="175" class="g" style="font-size:13px">Most Blood Ravens character work;</text>
+  <text x="488" y="194" class="g" style="font-size:13px">DoW I / Dark Crusade = Kronus link</text>
+  <text x="488" y="221" class="g" style="font-size:13px">DoW III: thread says skip for story</text>
+  <text x="488" y="243" class="gold" style="font-size:12px">Optional, player opinion</text>
+
+  <rect x="40" y="286" width="820" height="80" rx="10" class="card"/>
+  <text x="60" y="314" class="gold" style="font-size:12px" font-weight="700">THE SHORT ANSWER</text>
+  <text x="60" y="340" class="t" style="font-size:14">No. Come in blind, play the prologue, and read a five-minute Blood Ravens recap only if the names confuse you.</text>
+
+  <text x="450" y="392" text-anchor="middle" class="g" style="font-size:11px">dow4fieldguide.com · based on a December 2026 Steam thread, player opinions labelled</text>
+</svg>

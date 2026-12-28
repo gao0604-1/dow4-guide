@@ -4,7 +4,21 @@
   <link>https://dow4fieldguide.com/</link>
   <description>Original guides, counters, tools and weekly community watch for Warhammer 40,000: Dawn of War IV.</description>
   <language>en</language>
-  <lastBuildDate>Sun, 27 Dec 2026 09:07:00 +0800</lastBuildDate>
+  <lastBuildDate>Mon, 28 Dec 2026 09:25:00 +0800</lastBuildDate>
+  <item>
+    <title>New guide: why does Dawn of War IV drop frames on a good GPU?</title>
+    <link>https://dow4fieldguide.com/frame-drops-model-quality.html</link>
+    <guid isPermaLink="false">frame-drops-model-quality-guide</guid>
+    <pubDate>Mon, 28 Dec 2026 09:25:00 +0800</pubDate>
+    <description>What a 5070 Ti owner measured about model quality, the two settings replies add, and a 15-minute single-change test.</description>
+  </item>
+  <item>
+    <title>New guide: do I need to play Dawn of War I or II before Dawn of War IV?</title>
+    <link>https://dow4fieldguide.com/do-i-need-to-play-dow1-before-dow4.html</link>
+    <guid isPermaLink="false">do-i-need-to-play-dow1-before-dow4-guide</guid>
+    <pubDate>Mon, 28 Dec 2026 09:25:00 +0800</pubDate>
+    <description>What the Dawn of War IV campaign re-tells, which older game players recommend for backstory, and what to skip.</description>
+  </item>
   <item>
     <title>New guide: why do dead units keep fighting in melee?</title>
     <link>https://dow4fieldguide.com/dead-units-keep-fighting.html</link>
