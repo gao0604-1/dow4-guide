@@ -1193,6 +1193,11 @@
         "factions.html",
         "Guides",
         "All four factions"
+      ],
+      [
+        "muster-the-army-achievement.html",
+        "Achievements",
+        "A Great Dynasty Power Matrix total"
       ]
     ],
     "play-admech.html": [
@@ -1237,21 +1242,6 @@
         "repair-vs-reinforce.html",
         "Economy",
         "Repair vs reinforce"
-      ],
-      [
-        "last-stand-wave-16-items.html",
-        "Last Stand",
-        "Wave 16 commander items"
-      ],
-      [
-        "last-stand-loadout.html",
-        "Loadout",
-        "The five slots explained"
-      ],
-      [
-        "last-stand-commanders.html",
-        "Roster",
-        "Commanders named in reporting"
       ]
     ],
     "skirmish-setup.html": [
@@ -1274,21 +1264,6 @@
         "faction-quiz.html",
         "Interactive",
         "Faction quiz"
-      ],
-      [
-        "learning-path.html",
-        "Start here",
-        "Learning path"
-      ],
-      [
-        "insane-ai-opening.html",
-        "Opening",
-        "Why Insane AI swarms you early"
-      ],
-      [
-        "mods-and-workshop.html",
-        "Updates",
-        "Mods and Workshop"
       ]
     ],
     "units-orks.html": [
@@ -2727,11 +2702,6 @@
         "community-watch.html",
         "Community",
         "Community Watch"
-      ],
-      [
-        "patches.html",
-        "Updates",
-        "Patch tracker"
       ]
     ],
     "dead-units-keep-fighting.html": [
@@ -2941,21 +2911,6 @@
         "fixes.html",
         "Fixes",
         "Fixes checklist"
-      ],
-      [
-        "glossary.html",
-        "Reference",
-        "Glossary"
-      ],
-      [
-        "about.html",
-        "About",
-        "How we verify"
-      ],
-      [
-        "guides.html",
-        "Hub",
-        "All guides"
       ]
     ],
     "about.html": [
@@ -3073,6 +3028,40 @@
         "last-stand-wave-16-items.html",
         "Wave 16",
         "Do clones inherit your items?"
+      ]
+    ],
+    "share-army-scheme.html": [
+      [
+        "mods-and-workshop.html",
+        "Community tools",
+        "Confirmed editor plans vs player projects"
+      ],
+      [
+        "factions.html",
+        "Factions",
+        "Four armies and their colours"
+      ],
+      [
+        "skirmish-setup.html",
+        "Skirmish",
+        "Set up a match with a friend"
+      ]
+    ],
+    "muster-the-army-achievement.html": [
+      [
+        "achievement-badge-tiers.html",
+        "Achievements",
+        "Badge tiers and a stuck unlock"
+      ],
+      [
+        "play-necrons.html",
+        "Necrons",
+        "How the Power Matrix fits into play"
+      ],
+      [
+        "community-watch.html",
+        "Community",
+        "What players asked this week"
       ]
     ]
   }

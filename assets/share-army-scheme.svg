@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 405" width="900" height="405" role="img" aria-label="Share a Dawn of War IV Army Painter scheme: save first, create a six-character scheme code, friend pastes it into Redeem Scheme Code; codes are case-sensitive and do not work in campaign.">
+<style>
+  .t{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;fill:#f0f2f7}
+  .g{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;fill:#9aa5bd}
+  .gold{fill:#e8bf49}
+  .card{fill:#1e2636;stroke:#3a465e;stroke-width:2}
+  .hi{fill:#2a2416;stroke:#e8bf49;stroke-width:2}
+</style>
+  <rect width="900" height="405" fill="#141821"/>
+  <text x="450" y="30" text-anchor="middle" class="gold" style="font-size:11px" font-weight="700">DOW IV FIELD GUIDE</text>
+  <text x="450" y="62" text-anchor="middle" class="t" style="font-size:24px" font-weight="700">Share a paint scheme, not an army list</text>
+
+  <rect x="40" y="92" width="185" height="148" rx="10" class="card"/>
+  <text x="132" y="122" text-anchor="middle" class="gold" style="font-size:12px" font-weight="700">1 · SAVE</text>
+  <text x="132" y="152" text-anchor="middle" class="t" style="font-size:14px" font-weight="600">Army Painter</text>
+  <text x="132" y="178" text-anchor="middle" class="g" style="font-size:12px">Paint, then save</text>
+  <text x="132" y="198" text-anchor="middle" class="g" style="font-size:12px">your scheme</text>
+  <text x="132" y="224" text-anchor="middle" class="g" style="font-size:11px">Unsaved edits block codes</text>
+
+  <rect x="255" y="92" width="185" height="148" rx="10" class="card"/>
+  <text x="347" y="122" text-anchor="middle" class="gold" style="font-size:12px" font-weight="700">2 · CREATE</text>
+  <text x="347" y="152" text-anchor="middle" class="t" style="font-size:14px" font-weight="600">Create Scheme Code</text>
+  <text x="347" y="178" text-anchor="middle" class="g" style="font-size:12px">Copy the six-character</text>
+  <text x="347" y="198" text-anchor="middle" class="g" style="font-size:12px">string and send it</text>
+  <text x="347" y="224" text-anchor="middle" class="g" style="font-size:11px">Update Scheme after edits</text>
+
+  <rect x="470" y="92" width="185" height="148" rx="10" class="card"/>
+  <text x="562" y="122" text-anchor="middle" class="gold" style="font-size:12px" font-weight="700">3 · REDEEM</text>
+  <text x="562" y="152" text-anchor="middle" class="t" style="font-size:14px" font-weight="600">Redeem Scheme Code</text>
+  <text x="562" y="178" text-anchor="middle" class="g" style="font-size:12px">Paste into the + at</text>
+  <text x="562" y="198" text-anchor="middle" class="g" style="font-size:12px">bottom right</text>
+  <text x="562" y="224" text-anchor="middle" class="g" style="font-size:11px">Case-sensitive: copy, don't type</text>
+
+  <rect x="685" y="92" width="175" height="148" rx="10" class="card"/>
+  <text x="772" y="122" text-anchor="middle" class="gold" style="font-size:12px" font-weight="700">WHERE IT WORKS</text>
+  <text x="772" y="152" text-anchor="middle" class="t" style="font-size:14px" font-weight="600">Skirmish · MP</text>
+  <text x="772" y="176" text-anchor="middle" class="t" style="font-size:14px" font-weight="600">Last Stand</text>
+  <text x="772" y="204" text-anchor="middle" class="g" style="font-size:12px">Not campaign colours</text>
+  <text x="772" y="224" text-anchor="middle" class="g" style="font-size:11px">Not a unit roster</text>
+
+  <rect x="40" y="264" width="820" height="100" rx="10" class="hi"/>
+  <text x="60" y="294" class="gold" style="font-size:12px" font-weight="700">BEFORE YOU SEND IT</text>
+  <text x="60" y="320" class="t" style="font-size:14px">Codes are six characters and case-sensitive; copy and paste rather than retyping.</text>
+  <text x="60" y="344" class="g" style="font-size:13px">Save first, add the faction name in your message, and use Update Scheme if you change the colours later.</text>
+
+  <text x="450" y="392" text-anchor="middle" class="g" style="font-size:11px">dow4fieldguide.com · Steps from the 29 Dec 2026 Steam thread and DoW4 Painter FAQ; community practice, not official docs</text>
+</svg>

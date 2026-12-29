@@ -85,6 +85,8 @@
     ['hotkeys-and-controls.html', 'Hotkeys and controls'],
     ['mods-and-workshop.html', 'Mods and Workshop'],
     ['system-requirements.html', 'Official system requirements'],
+    ['share-army-scheme.html', 'Share an army paint scheme'],
+    ['muster-the-army-achievement.html', '5,000-unit achievement'],
     ['ork-rush.html', 'Counter the Ork rush'],
     ['beat-orks.html', 'Beating Orks'],
     ['beat-necrons.html', 'Beating Necrons'],
