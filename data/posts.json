@@ -1,6 +1,22 @@
 {
  "posts": [
   {
+   "slug": "flamers-cover-garrisons-guide",
+   "title": "New guide: why do my flamers feel useless, and when should I bring them?",
+   "tag": "NEW GUIDE",
+   "date": "2026-12-30",
+   "summary": "依据 12-28 Steam 帖《Flamers ; how do they work?》与社区 WikiTactics 掩体机制页：火焰覆盖小队内每个模型、可挖出掩体与驻守建筑内的敌人，但射程短；文中百分比明确标为社区说法，不做官方数值定论。",
+   "body": "新文章：[Why do my flamers feel useless, and when should I bring them?](flamers-cover-garrisons.html) + 自制图卡 [assets/flamers-cover-garrisons.svg](assets/flamers-cover-garrisons.svg)。区分方向性掩体、全向驻守建筑与开阔地三类场景，给开火前四项核查与「别做什么」清单；坦承第三方 Wiki 百分比非官方数据，也不对载具/建筑伤害下定论。内链 beginner-tips.html、target-priority.html、unit-finder.html、what-is-a-unit-good-against.html、community-watch.html。"
+  },
+  {
+   "slug": "replays-and-pings-guide",
+   "title": "New guide: can I watch a replay or ping the map after a match?",
+   "tag": "NEW GUIDE",
+   "date": "2026-12-30",
+   "summary": "依据 12-27 Steam 帖《How to》与 12-28《Pings on the battlefield》，对照 12-18 官方 Development Update 原文：回放、观战与多人信号标记均列为 2027 年开年数月计划，无具体日期；当前无回放查看器与对手等级查询。",
+   "body": "新文章：[Can I watch a replay or ping the map after a Dawn of War IV match?](replays-and-pings.html) + 自制图卡 [assets/replays-and-pings.svg](assets/replays-and-pings.svg)。表格逐项区分「当前状态」与「官方已宣布」，原样引用 18 December 官方措辞与窗口，不臆造上线日期；给出用六问复盘、本地笔记与队伍文字沟通替代的当下做法，不把第三方统计站当官方等级查询。内链 replay-review.html、team-game-basics.html、my-corner.html、fixes.html、patches.html、read-faction-win-rates.html、community-watch.html。"
+  },
+  {
    "slug": "share-army-scheme-guide",
    "title": "New guide: how do I share my custom army paint scheme with a friend?",
    "tag": "NEW GUIDE",

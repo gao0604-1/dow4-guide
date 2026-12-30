@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 405" width="900" height="405" role="img" aria-label="Dawn of War IV late December 2026 status: multiplayer pings, spectator mode and replays were announced in the 18 December official development update for the opening months of 2027, with no exact date; players report no replay viewing or post-game opponent level check now.">
+<style>
+  .t{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;fill:#f0f2f7}
+  .g{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;fill:#9aa5bd}
+  .gold{fill:#e8bf49}
+  .card{fill:#1e2636;stroke:#3a465e;stroke-width:2}
+  .hi{fill:#2a2416;stroke:#e8bf49;stroke-width:2}
+</style>
+  <rect width="900" height="405" fill="#141821"/>
+  <text x="450" y="30" text-anchor="middle" class="gold" style="font-size:11px" font-weight="700">DOW IV FIELD GUIDE</text>
+  <text x="450" y="62" text-anchor="middle" class="t" style="font-size:24px" font-weight="700">No replay viewer or map pings yet — both are on the 2027 list</text>
+
+  <rect x="40" y="92" width="262" height="148" rx="10" class="card"/>
+  <text x="171" y="122" text-anchor="middle" class="gold" style="font-size:12px" font-weight="700">MULTIPLAYER PINGS</text>
+  <text x="171" y="152" text-anchor="middle" class="t" style="font-size:14px" font-weight="600">Announced, not live</text>
+  <text x="171" y="180" text-anchor="middle" class="g" style="font-size:12px">Requested in 28 Dec thread</text>
+  <text x="171" y="204" text-anchor="middle" class="g" style="font-size:11px">Official 18 Dec update lists</text>
+  <text x="171" y="222" text-anchor="middle" class="g" style="font-size:11px">it for early 2027</text>
+
+  <rect x="319" y="92" width="262" height="148" rx="10" class="card"/>
+  <text x="450" y="122" text-anchor="middle" class="gold" style="font-size:12px" font-weight="700">SPECTATOR MODE</text>
+  <text x="450" y="152" text-anchor="middle" class="t" style="font-size:14px" font-weight="600">Announced, not live</text>
+  <text x="450" y="180" text-anchor="middle" class="g" style="font-size:12px">Same official update</text>
+  <text x="450" y="204" text-anchor="middle" class="g" style="font-size:11px">No published date</text>
+  <text x="450" y="222" text-anchor="middle" class="g" style="font-size:11px">Watch patch notes</text>
+
+  <rect x="598" y="92" width="262" height="148" rx="10" class="card"/>
+  <text x="729" y="122" text-anchor="middle" class="gold" style="font-size:12px" font-weight="700">REPLAYS</text>
+  <text x="729" y="152" text-anchor="middle" class="t" style="font-size:14px" font-weight="600">Announced, not live</text>
+  <text x="729" y="180" text-anchor="middle" class="g" style="font-size:12px">"You cant" in 27 Dec thread</text>
+  <text x="729" y="204" text-anchor="middle" class="g" style="font-size:11px">Until then, keep your own</text>
+  <text x="729" y="222" text-anchor="middle" class="g" style="font-size:11px">six-question notes</text>
+
+  <rect x="40" y="264" width="820" height="100" rx="10" class="hi"/>
+  <text x="60" y="294" class="gold" style="font-size:12px" font-weight="700">WHAT TO DO TODAY</text>
+  <text x="60" y="320" class="t" style="font-size:14px">Use the result screen, a short local note, and clear team chat — do not wait on a replay file that does not exist yet.</text>
+  <text x="60" y="344" class="g" style="font-size:13px">Official wording: "opening months of 2027" (Development Update, 18 Dec 2026). No exact release date has been announced.</text>
+
+  <text x="450" y="392" text-anchor="middle" class="g" style="font-size:11px">dow4fieldguide.com · Steam threads "How to" and "Pings on the battlefield" + official Development Update, checked 30 Dec 2026</text>
+</svg>

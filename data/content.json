@@ -523,6 +523,11 @@
         "system-requirements.html",
         "Performance",
         "Official system requirements"
+      ],
+      [
+        "replays-and-pings.html",
+        "Multiplayer",
+        "Replays and pings status"
       ]
     ],
     "beginner-tips.html": [
@@ -560,6 +565,11 @@
         "resources-explained.html",
         "Economy",
         "Resources explained"
+      ],
+      [
+        "flamers-cover-garrisons.html",
+        "Combat",
+        "Why flamers feel useless"
       ]
     ],
     "faq.html": [
@@ -904,6 +914,11 @@
         "mods-and-workshop.html",
         "Updates",
         "Mods and Workshop"
+      ],
+      [
+        "flamers-cover-garrisons.html",
+        "Combat",
+        "Flamers and cover"
       ]
     ],
     "my-corner.html": [
@@ -926,6 +941,11 @@
         "privacy.html",
         "About",
         "Privacy policy"
+      ],
+      [
+        "replays-and-pings.html",
+        "Practice",
+        "Review without a replay file"
       ]
     ],
     "faction-quiz.html": [
@@ -2113,6 +2133,11 @@
         "what-is-a-unit-good-against.html",
         "Units",
         "What is a unit good against?"
+      ],
+      [
+        "flamers-cover-garrisons.html",
+        "Combat",
+        "Flamers vs cover and garrisons"
       ]
     ],
     "auto-reinforce.html": [
@@ -2226,6 +2251,11 @@
         "base-trade-decisions.html",
         "Guide",
         "Base trade decisions"
+      ],
+      [
+        "replays-and-pings.html",
+        "Multiplayer",
+        "No map pings yet"
       ]
     ],
     "veterans-to-dow4.html": [
@@ -2285,6 +2315,11 @@
         "mistakes.html",
         "Beginners",
         "Seven common mistakes"
+      ],
+      [
+        "replays-and-pings.html",
+        "Multiplayer",
+        "No replay viewer yet"
       ]
     ],
     "reading-a-skirmish-map.html": [
@@ -2852,6 +2887,11 @@
         "community-watch.html",
         "Community",
         "Community Watch"
+      ],
+      [
+        "flamers-cover-garrisons.html",
+        "Combat",
+        "Flamers and cover"
       ]
     ],
     "hotkeys-and-controls.html": [
@@ -3062,6 +3102,40 @@
         "community-watch.html",
         "Community",
         "What players asked this week"
+      ]
+    ],
+    "flamers-cover-garrisons.html": [
+      [
+        "beginner-tips.html",
+        "Cover",
+        "Cover and garrison basics"
+      ],
+      [
+        "target-priority.html",
+        "Decisions",
+        "What to target first"
+      ],
+      [
+        "what-is-a-unit-good-against.html",
+        "Units",
+        "What is a unit good against?"
+      ]
+    ],
+    "replays-and-pings.html": [
+      [
+        "replay-review.html",
+        "Practice",
+        "6-question review without a replay"
+      ],
+      [
+        "team-game-basics.html",
+        "Multiplayer",
+        "Team games with strangers"
+      ],
+      [
+        "patches.html",
+        "Updates",
+        "Official patch tracker"
       ]
     ]
   }

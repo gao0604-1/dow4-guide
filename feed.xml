@@ -4,7 +4,21 @@
   <link>https://dow4fieldguide.com/</link>
   <description>Original guides, counters, tools and weekly community watch for Warhammer 40,000: Dawn of War IV.</description>
   <language>en</language>
-  <lastBuildDate>Tue, 29 Dec 2026 09:30:00 +0800</lastBuildDate>
+  <lastBuildDate>Wed, 30 Dec 2026 09:30:00 +0800</lastBuildDate>
+  <item>
+    <title>New guide: why do my flamers feel useless, and when should I bring them?</title>
+    <link>https://dow4fieldguide.com/flamers-cover-garrisons.html</link>
+    <guid isPermaLink="false">flamers-cover-garrisons-guide</guid>
+    <pubDate>Wed, 30 Dec 2026 09:30:00 +0800</pubDate>
+    <description>A short-range answer to cover and garrisons, not a rifle replacement.</description>
+  </item>
+  <item>
+    <title>New guide: can I watch a replay or ping the map after a match?</title>
+    <link>https://dow4fieldguide.com/replays-and-pings.html</link>
+    <guid isPermaLink="false">replays-and-pings-guide</guid>
+    <pubDate>Wed, 30 Dec 2026 09:30:00 +0800</pubDate>
+    <description>No replay viewer or pings yet — what is confirmed for 2027, and what to use today.</description>
+  </item>
   <item>
     <title>New guide: how do I share my custom army paint scheme with a friend?</title>
     <link>https://dow4fieldguide.com/share-army-scheme.html</link>

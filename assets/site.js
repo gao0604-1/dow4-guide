@@ -87,6 +87,8 @@
     ['system-requirements.html', 'Official system requirements'],
     ['share-army-scheme.html', 'Share an army paint scheme'],
     ['muster-the-army-achievement.html', '5,000-unit achievement'],
+    ['flamers-cover-garrisons.html', 'Flamers and cover'],
+    ['replays-and-pings.html', 'Replays and pings'],
     ['ork-rush.html', 'Counter the Ork rush'],
     ['beat-orks.html', 'Beating Orks'],
     ['beat-necrons.html', 'Beating Necrons'],
