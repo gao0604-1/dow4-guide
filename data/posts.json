@@ -1,6 +1,22 @@
 {
  "posts": [
   {
+   "slug": "friendly-ai-power-nodes-guide",
+   "title": "New guide: why does my AI teammate take power nodes and never build them up?",
+   "tag": "NEW GUIDE",
+   "date": "2026-12-31",
+   "summary": "依据 12-31 仍活跃的 Steam 帖《Friendly ai takes power nodes and never builds them up》（4 回复）与《AI Cheating is 1990s level Design》（45 回复）：玩家报告友方 AI 占点后不升级，资源分成导致负收入仅为单人说法；站内已核实占点与升级流程，AI 加成无官方数据。",
+   "body": "新文章：[Why does my AI teammate take power nodes and never build them up?](friendly-ai-power-nodes.html) + 自制图卡 [assets/friendly-ai-power-nodes.svg](assets/friendly-ai-power-nodes.svg)。区分「占点 +15 Power/min 的小额收入」与「造阵营发电机才是真收入」，给六步实操清单与三类抱怨拆分表；Patch 2 修兽人 AI 不招 Mekgun、18 日开发更新列单位行为为重点均注明出处，不把 500% 当事实。内链 resources-explained.html、team-game-basics.html、insane-ai-opening.html、skirmish-setup.html、community-watch.html。"
+  },
+  {
+   "slug": "convergence-of-dominion-last-stand-guide",
+   "title": "New guide: does Convergence of Dominion do anything in Last Stand?",
+   "tag": "NEW GUIDE",
+   "date": "2026-12-31",
+   "summary": "依据 12-31 Steam 帖《What is the point of Convergence of Dominion in Last Stand?》（0 回复）：玩家贴出装备提示「伤害 +0%、治疗 +0%、增援速度 -20%」，并困惑于负号与「快 20%」的说法；全站无官方 Last Stand 道具数据库，不下 bug 或强度定论。",
+   "body": "新文章：[Does Convergence of Dominion do anything in Last Stand?](convergence-of-dominion-last-stand.html) + 自制图卡 [assets/convergence-of-dominion-last-stand.svg](assets/convergence-of-dominion-last-stand.svg)。原样引用玩家提示并指出符号歧义，区分 Last Stand 装备与 resources-explained.html 中同名的死灵矩阵建筑，给四步自查与截图回报流程；不臆造增援秒数、不宣称隐藏倍率。内链 last-stand-loadout.html、last-stand-wave-16-items.html、last-stand.html、resources-explained.html、community-watch.html。"
+  },
+  {
    "slug": "flamers-cover-garrisons-guide",
    "title": "New guide: why do my flamers feel useless, and when should I bring them?",
    "tag": "NEW GUIDE",

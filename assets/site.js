@@ -89,6 +89,8 @@
     ['muster-the-army-achievement.html', '5,000-unit achievement'],
     ['flamers-cover-garrisons.html', 'Flamers and cover'],
     ['replays-and-pings.html', 'Replays and pings'],
+    ['friendly-ai-power-nodes.html', 'AI ally Power Nodes'],
+    ['convergence-of-dominion-last-stand.html', 'Convergence of Dominion tooltip'],
     ['ork-rush.html', 'Counter the Ork rush'],
     ['beat-orks.html', 'Beating Orks'],
     ['beat-necrons.html', 'Beating Necrons'],

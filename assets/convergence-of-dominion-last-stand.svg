@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 405" width="900" height="405" role="img" aria-label="A player's 31 December 2026 Last Stand Convergence of Dominion tooltip reads damage increased 0 percent, healing increased 0 percent, reinforcement rate minus 20 percent; check the full card on your commander, see whether values scale, swap one slot at a time, and report with a screenshot.">
+<style>
+  .t{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;fill:#f0f2f7}
+  .g{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;fill:#9aa5bd}
+  .gold{fill:#e8bf49}
+  .card{fill:#1e2636;stroke:#3a465e;stroke-width:2}
+  .hi{fill:#2a2416;stroke:#e8bf49;stroke-width:2}
+  .warn{fill:#2d1e1e;stroke:#c86b6b;stroke-width:2}
+</style>
+  <rect width="900" height="405" fill="#141821"/>
+  <text x="450" y="30" text-anchor="middle" class="gold" style="font-size:11px" font-weight="700">DOW IV FIELD GUIDE</text>
+  <text x="450" y="62" text-anchor="middle" class="t" style="font-size:22px" font-weight="700">Reading a Last Stand wargear tooltip before you spend a slot</text>
+
+  <rect x="40" y="90" width="290" height="150" rx="10" class="warn"/>
+  <text x="60" y="118" class="gold" style="font-size:12px" font-weight="700">AS REPORTED · 31 DEC 2026</text>
+  <text x="60" y="146" class="t" style="font-size:13px" font-weight="600">Convergence of Dominion</text>
+  <text x="60" y="174" class="g" style="font-size:12px">Damage increased by 0%</text>
+  <text x="60" y="196" class="g" style="font-size:12px">Healing increased by 0%</text>
+  <text x="60" y="218" class="t" style="font-size:12px" font-weight="600">Reinforcement rate -20%</text>
+
+  <rect x="352" y="90" width="240" height="150" rx="10" class="hi"/>
+  <text x="372" y="118" class="gold" style="font-size:12px" font-weight="700">HERE'S THE CATCH</text>
+  <text x="372" y="146" class="t" style="font-size:12px">A minus on a rate is a cost,</text>
+  <text x="372" y="166" class="t" style="font-size:12px">not "20% faster".</text>
+  <text x="372" y="196" class="g" style="font-size:12px">One unconfirmed post, no replies,</text>
+  <text x="372" y="216" class="g" style="font-size:12px">no published item database.</text>
+
+  <rect x="614" y="90" width="246" height="150" rx="10" class="card"/>
+  <text x="634" y="118" class="gold" style="font-size:12px" font-weight="700">DIFFERENT MODE</text>
+  <text x="634" y="146" class="t" style="font-size:12px">Also a Necron structure</text>
+  <text x="634" y="166" class="t" style="font-size:12px">on the Power Matrix.</text>
+  <text x="634" y="196" class="g" style="font-size:12px">Skirmish economy building</text>
+  <text x="634" y="216" class="g" style="font-size:12px">≠ Last Stand wargear card.</text>
+
+  <rect x="40" y="264" width="820" height="110" rx="10" class="card"/>
+  <text x="60" y="292" class="gold" style="font-size:12px" font-weight="700">FOUR-STEP CHECK · COMMUNITY PRACTICE</text>
+  <text x="60" y="318" class="t" style="font-size:12px">1 Read the full card and its slot   2 Check values across commanders or levels</text>
+  <text x="60" y="342" class="t" style="font-size:12px">3 Swap one slot at a time, note the wave   4 If zeros persist, screenshot and report</text>
+  <text x="60" y="364" class="g" style="font-size:11px">No official stat, no confirmed bug, no best-build claim.</text>
+</svg>

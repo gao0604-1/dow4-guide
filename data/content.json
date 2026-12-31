@@ -343,6 +343,11 @@
         "army-upkeep.html",
         "Economy",
         "Army upkeep"
+      ],
+      [
+        "friendly-ai-power-nodes.html",
+        "Team AI",
+        "Why AI allies leave Power Nodes bare"
       ]
     ],
     "unit-costs.html": [
@@ -919,6 +924,16 @@
         "flamers-cover-garrisons.html",
         "Combat",
         "Flamers and cover"
+      ],
+      [
+        "friendly-ai-power-nodes.html",
+        "Community",
+        "AI ally Power Nodes"
+      ],
+      [
+        "convergence-of-dominion-last-stand.html",
+        "Last Stand",
+        "Convergence of Dominion tooltip"
       ]
     ],
     "my-corner.html": [
@@ -1284,6 +1299,11 @@
         "faction-quiz.html",
         "Interactive",
         "Faction quiz"
+      ],
+      [
+        "friendly-ai-power-nodes.html",
+        "Team AI",
+        "AI ally Power Nodes"
       ]
     ],
     "units-orks.html": [
@@ -2256,6 +2276,11 @@
         "replays-and-pings.html",
         "Multiplayer",
         "No map pings yet"
+      ],
+      [
+        "friendly-ai-power-nodes.html",
+        "Team AI",
+        "AI ally Power Nodes"
       ]
     ],
     "veterans-to-dow4.html": [
@@ -2597,6 +2622,11 @@
         "melee-retreat.html",
         "Controls",
         "Melee control and retreat"
+      ],
+      [
+        "friendly-ai-power-nodes.html",
+        "Team AI",
+        "AI ally vs enemy AI"
       ]
     ],
     "campaign-stuck.html": [
@@ -2651,6 +2681,11 @@
         "last-stand-commanders.html",
         "Roster",
         "Commanders named in reporting"
+      ],
+      [
+        "convergence-of-dominion-last-stand.html",
+        "Wargear",
+        "Convergence of Dominion tooltip"
       ]
     ],
     "campaign-missions-one-playthrough.html": [
@@ -3051,6 +3086,11 @@
         "last-stand-wave-16-items.html",
         "Wave 16",
         "Do clones inherit your items?"
+      ],
+      [
+        "convergence-of-dominion-last-stand.html",
+        "Wargear",
+        "Reading a 0% / -20% tooltip"
       ]
     ],
     "last-stand-commanders.html": [
@@ -3136,6 +3176,40 @@
         "patches.html",
         "Updates",
         "Official patch tracker"
+      ]
+    ],
+    "friendly-ai-power-nodes.html": [
+      [
+        "resources-explained.html",
+        "Economy",
+        "Power Node capture and upgrades"
+      ],
+      [
+        "team-game-basics.html",
+        "Multiplayer",
+        "Team games with strangers"
+      ],
+      [
+        "insane-ai-opening.html",
+        "AI",
+        "Insane AI opening"
+      ]
+    ],
+    "convergence-of-dominion-last-stand.html": [
+      [
+        "last-stand-loadout.html",
+        "Last Stand",
+        "The five loadout slots"
+      ],
+      [
+        "last-stand-wave-16-items.html",
+        "Wave 16",
+        "Do clones inherit your items?"
+      ],
+      [
+        "resources-explained.html",
+        "Necrons",
+        "The Power Matrix structure of the same name"
       ]
     ]
   }

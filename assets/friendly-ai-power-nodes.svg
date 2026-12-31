@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 405" width="900" height="405" role="img" aria-label="Dawn of War IV Power Node flow: capture with infantry, click the floating icon above the node, pay for the faction generator upgrade; an AI ally holding a bare node gives only a small trickle, so claim and upgrade nearby nodes yourself.">
+<style>
+  .t{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;fill:#f0f2f7}
+  .g{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;fill:#9aa5bd}
+  .gold{fill:#e8bf49}
+  .card{fill:#1e2636;stroke:#3a465e;stroke-width:2}
+  .hi{fill:#2a2416;stroke:#e8bf49;stroke-width:2}
+  .warn{fill:#2d1e1e;stroke:#c86b6b;stroke-width:2}
+</style>
+  <rect width="900" height="405" fill="#141821"/>
+  <text x="450" y="30" text-anchor="middle" class="gold" style="font-size:11px" font-weight="700">DOW IV FIELD GUIDE</text>
+  <text x="450" y="62" text-anchor="middle" class="t" style="font-size:22px" font-weight="700">A captured Power Node is not an upgraded Power Node</text>
+
+  <rect x="40" y="90" width="252" height="140" rx="10" class="card"/>
+  <text x="166" y="118" text-anchor="middle" class="gold" style="font-size:12px" font-weight="700">1 · CAPTURE</text>
+  <text x="166" y="148" text-anchor="middle" class="t" style="font-size:14px" font-weight="600">Infantry holds the pad</text>
+  <text x="166" y="176" text-anchor="middle" class="g" style="font-size:12px">+15 Power / min (bare)</text>
+  <text x="166" y="202" text-anchor="middle" class="g" style="font-size:11px">A small trickle, not your tech</text>
+
+  <rect x="324" y="90" width="252" height="140" rx="10" class="hi"/>
+  <text x="450" y="118" text-anchor="middle" class="gold" style="font-size:12px" font-weight="700">2 · UPGRADE</text>
+  <text x="450" y="148" text-anchor="middle" class="t" style="font-size:14px" font-weight="600">Click the floating icon</text>
+  <text x="450" y="176" text-anchor="middle" class="g" style="font-size:12px">Not the ground pad</text>
+  <text x="450" y="202" text-anchor="middle" class="g" style="font-size:11px">Pay for the faction generator</text>
+
+  <rect x="608" y="90" width="252" height="140" rx="10" class="card"/>
+  <text x="734" y="118" text-anchor="middle" class="gold" style="font-size:12px" font-weight="700">3 · GENERATOR</text>
+  <text x="734" y="148" text-anchor="middle" class="t" style="font-size:13px" font-weight="600">Power Generator · Generata</text>
+  <text x="734" y="174" text-anchor="middle" class="t" style="font-size:13px" font-weight="600">Thermic Regulator · Crucible</text>
+  <text x="734" y="202" text-anchor="middle" class="g" style="font-size:11px">Upgraded points can be destroyed</text>
+
+  <rect x="40" y="254" width="410" height="118" rx="10" class="warn"/>
+  <text x="60" y="282" class="gold" style="font-size:12px" font-weight="700">PLAYER REPORT · 31 DEC 2026</text>
+  <text x="60" y="308" class="t" style="font-size:13px">AI ally takes the nodes and stops there.</text>
+  <text x="60" y="332" class="g" style="font-size:12px">You cannot select or order allied AI squads,</text>
+  <text x="60" y="352" class="g" style="font-size:12px">so bare nodes stay bare. Cause not confirmed.</text>
+
+  <rect x="470" y="254" width="390" height="118" rx="10" class="card"/>
+  <text x="490" y="282" class="gold" style="font-size:12px" font-weight="700">COMMUNITY PRACTICE</text>
+  <text x="490" y="308" class="t" style="font-size:13px">Take the two nearest Power Nodes yourself.</text>
+  <text x="490" y="332" class="g" style="font-size:12px">Upgrade the one that feeds your tech first;</text>
+  <text x="490" y="352" class="g" style="font-size:12px">read income, not the number of friendly pads.</text>
+</svg>
