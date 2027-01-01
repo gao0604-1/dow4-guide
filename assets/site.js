@@ -91,6 +91,8 @@
     ['replays-and-pings.html', 'Replays and pings'],
     ['friendly-ai-power-nodes.html', 'AI ally Power Nodes'],
     ['convergence-of-dominion-last-stand.html', 'Convergence of Dominion tooltip'],
+    ['which-ork-leaders-can-attach.html', 'Ork squad attachment'],
+    ['passive-stance-hold-position.html', 'Passive stance and Hold Position'],
     ['ork-rush.html', 'Counter the Ork rush'],
     ['beat-orks.html', 'Beating Orks'],
     ['beat-necrons.html', 'Beating Necrons'],

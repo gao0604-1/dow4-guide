@@ -1,6 +1,22 @@
 {
  "posts": [
   {
+   "slug": "which-ork-leaders-can-attach-guide",
+   "title": "New guide: why can't I attach Weirdboys and Mekboys to Ork squads?",
+   "tag": "NEW GUIDE",
+   "date": "2027-01-01",
+   "summary": "依据 Steam 讨论串《Why can't I attach weirdboys and mechboys to squads?》（5 回复）与社区 WikiTactics 附加表：仅队长单位可加入小队，兽人可附加列表为 Warboss、Beastboss、Beastboss on Squigosaur（限 Squighog Boyz）与战役 Buzzsnap，Wurrboy/Mekboy 不可；机械教 Cybersmith 可附加作反例。全部标社区实测，无官方表格。",
+   "body": "新文章：[Why can't I attach Weirdboys and Mekboys to Ork squads?](which-ork-leaders-can-attach.html) + 自制图卡 [assets/which-ork-leaders-can-attach.svg](assets/which-ork-leaders-can-attach.svg)。解释名称混用（Weirdboy/Wurrboy、Mekboy/Mechboy）、战役副官误认、玩家间的 lore 争论不下定论，给五步核查清单与对照表；不编 mechanic、不做强度结论。内链 units-orks.html、play-orks.html、army-control.html、passive-stance-hold-position.html。"
+  },
+  {
+   "slug": "passive-stance-hold-position-guide",
+   "title": "New guide: is there a Hold Position button, and why do units on Passive still chase?",
+   "tag": "NEW GUIDE",
+   "date": "2027-01-01",
+   "summary": "依据 Steam 讨论串《Please add \"Hold Position\" button.》（10 回复）与《A question about infiltrators.》（8 回复）：玩家指出 Passive 位于单位卡右下防御模式处，仍会自动开火、有时仍会追击，无已确认 hold-fire 开关；M 键与 50/70 射程视野数字均标单人玩家报告，不作官方数值。",
+   "body": "新文章：[Is there a Hold Position button, and why do units on Passive still chase?](passive-stance-hold-position.html) + 自制图卡 [assets/passive-stance-hold-position.svg](assets/passive-stance-hold-position.svg)。整理 Passive 与旧作含义差异、Infiltrator 侦察场景、玩家报告对照表与五步实操检查（确认图标、低风险测试、Stop+重定位、撤退线、带回放反馈）；第三方 Mod 明确标为非官方。内链 army-control.html、hotkeys-and-controls.html、melee-retreat.html、retreat-veterancy.html、which-ork-leaders-can-attach.html。"
+  },
+  {
    "slug": "friendly-ai-power-nodes-guide",
    "title": "New guide: why does my AI teammate take power nodes and never build them up?",
    "tag": "NEW GUIDE",

@@ -4,7 +4,21 @@
   <link>https://dow4fieldguide.com/</link>
   <description>Original guides, counters, tools and weekly community watch for Warhammer 40,000: Dawn of War IV.</description>
   <language>en</language>
-  <lastBuildDate>Thu, 31 Dec 2026 09:30:00 +0800</lastBuildDate>
+  <lastBuildDate>Fri, 1 Jan 2027 09:30:00 +0800</lastBuildDate>
+  <item>
+    <title>New guide: why can't I attach Weirdboys and Mekboys to Ork squads?</title>
+    <link>https://dow4fieldguide.com/which-ork-leaders-can-attach.html</link>
+    <guid isPermaLink="false">which-ork-leaders-can-attach-guide</guid>
+    <pubDate>Fri, 1 Jan 2027 09:30:00 +0800</pubDate>
+    <description>The community-tested Ork leader list, the campaign deputy mix-up, and what to do with standalone support units.</description>
+  </item>
+  <item>
+    <title>New guide: is there a Hold Position button, and why do units on Passive still chase?</title>
+    <link>https://dow4fieldguide.com/passive-stance-hold-position.html</link>
+    <guid isPermaLink="false">passive-stance-hold-position-guide</guid>
+    <pubDate>Fri, 1 Jan 2027 09:30:00 +0800</pubDate>
+    <description>Where Passive stance lives in the unit card, why its name misleads, and a five-step check when a position must hold.</description>
+  </item>
   <item>
     <title>New guide: why does my AI teammate take power nodes and never build them up?</title>
     <link>https://dow4fieldguide.com/friendly-ai-power-nodes.html</link>
