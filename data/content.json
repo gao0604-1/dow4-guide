@@ -853,6 +853,11 @@
         "admech-vs-scarabs-early-game.html",
         "Combat",
         "AdMech vs early Scarabs"
+      ],
+      [
+        "cheat-sheet.html",
+        "Cheat sheet",
+        "All four habits on one printable page"
       ]
     ],
     "pick-your-fight.html": [
@@ -875,6 +880,11 @@
         "mistakes.html",
         "Strategy",
         "7 losing mistakes"
+      ],
+      [
+        "cheat-sheet.html",
+        "Cheat sheet",
+        "All four habits on one printable page"
       ]
     ],
     "base-trade-decisions.html": [
@@ -1109,6 +1119,11 @@
         "admech-builder-micro.html",
         "Practice",
         "AdMech builder & network"
+      ],
+      [
+        "cheat-sheet.html",
+        "Cheat sheet",
+        "All four habits on one printable page"
       ]
     ],
     "army-upkeep.html": [
@@ -2005,6 +2020,11 @@
         "economy-habits.html",
         "Guide",
         "Economy habits"
+      ],
+      [
+        "cheat-sheet.html",
+        "Cheat sheet",
+        "All four habits on one printable page"
       ]
     ],
     "myth-more-units.html": [
@@ -3408,6 +3428,28 @@
         "community-watch.html",
         "Community",
         "Community Watch"
+      ]
+    ],
+    "cheat-sheet.html": [
+      [
+        "opening-flow.html",
+        "Opening flow",
+        "The full first-minutes decision"
+      ],
+      [
+        "economy-habits.html",
+        "Economy habits",
+        "Keep builders building"
+      ],
+      [
+        "melee-retreat.html",
+        "Retreat control",
+        "When to leave a fight"
+      ],
+      [
+        "pick-your-fight.html",
+        "Pick your fights",
+        "Walking away from pointless captures"
       ]
     ]
   }

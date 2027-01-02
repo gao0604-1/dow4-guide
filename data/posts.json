@@ -1,508 +1,516 @@
 {
- "posts": [
-  {
-   "slug": "blurry-graphics-sharpness-guide",
-   "title": "New guide: why does Dawn of War IV look blurry with upscaling and AA off?",
-   "tag": "NEW GUIDE",
-   "date": "2027-01-02",
-   "summary": "依据 Steam 讨论串《Game looks blurry》（1–2 日，2 回复）：楼主关闭 upscaling 与 AA 后仍觉得模糊，怀疑强制 TAA；回复指向 Texture Quality（社区 WikiTactics 称中/低画质单位贴图为半尺寸/四分之一）与独立的 Motion Blur 开关，楼主反馈关闭动态模糊与 AA 后画面变清晰。全部标社区报告，未确认强制 TAA，无官方数值。",
-   "body": "新文章：[Why does Dawn of War IV look blurry with upscaling and AA off?](blurry-graphics-sharpness.html) + 自制图卡 [assets/blurry-graphics-sharpness.svg](assets/blurry-graphics-sharpness.svg)。给出分辨率/显示缩放→Texture Quality→Motion Blur 的五步排查，明确区分帧率优化与画质清晰度，不把玩家猜测写成官方 bug。"
-  },
-  {
-   "slug": "admech-vs-scarabs-early-game-guide",
-   "title": "New guide: how do I stop Necron Scarabs from tying up my AdMech squads early?",
-   "tag": "NEW GUIDE",
-   "date": "2027-01-02",
-   "summary": "依据 Steam 讨论串《AdMech vs scarabs in early game?》（1–2 日，3 回复）：vs AI 玩家称 Scarabs 早期缠住 Vanguards/Rangers、来不及出 Ruststalkers 或升科技；回复建议集中 Vanguard 火力，或参考社区 WikiTactics 先出 Kataphron Breachers（约 1:25、对 Scarabs 约 31 秒 squad vs squad）。上述时间/结果均标社区说法，不作官方数值与阵营强弱结论。",
-   "body": "新文章：[How do I stop Necron Scarabs from tying up my AdMech squads early?](admech-vs-scarabs-early-game.html) + 自制图卡 [assets/admech-vs-scarabs-early-game.svg](assets/admech-vs-scarabs-early-game.svg)。把问题拆成被缠住、兵力不足、科技来不及三件事，给出决策表与五步核查，保持阵营中立。"
-  },
-  {
-   "slug": "which-ork-leaders-can-attach-guide",
-   "title": "New guide: why can't I attach Weirdboys and Mekboys to Ork squads?",
-   "tag": "NEW GUIDE",
-   "date": "2027-01-01",
-   "summary": "依据 Steam 讨论串《Why can't I attach weirdboys and mechboys to squads?》（5 回复）与社区 WikiTactics 附加表：仅队长单位可加入小队，兽人可附加列表为 Warboss、Beastboss、Beastboss on Squigosaur（限 Squighog Boyz）与战役 Buzzsnap，Wurrboy/Mekboy 不可；机械教 Cybersmith 可附加作反例。全部标社区实测，无官方表格。",
-   "body": "新文章：[Why can't I attach Weirdboys and Mekboys to Ork squads?](which-ork-leaders-can-attach.html) + 自制图卡 [assets/which-ork-leaders-can-attach.svg](assets/which-ork-leaders-can-attach.svg)。解释名称混用（Weirdboy/Wurrboy、Mekboy/Mechboy）、战役副官误认、玩家间的 lore 争论不下定论，给五步核查清单与对照表；不编 mechanic、不做强度结论。内链 units-orks.html、play-orks.html、army-control.html、passive-stance-hold-position.html。"
-  },
-  {
-   "slug": "passive-stance-hold-position-guide",
-   "title": "New guide: is there a Hold Position button, and why do units on Passive still chase?",
-   "tag": "NEW GUIDE",
-   "date": "2027-01-01",
-   "summary": "依据 Steam 讨论串《Please add \"Hold Position\" button.》（10 回复）与《A question about infiltrators.》（8 回复）：玩家指出 Passive 位于单位卡右下防御模式处，仍会自动开火、有时仍会追击，无已确认 hold-fire 开关；M 键与 50/70 射程视野数字均标单人玩家报告，不作官方数值。",
-   "body": "新文章：[Is there a Hold Position button, and why do units on Passive still chase?](passive-stance-hold-position.html) + 自制图卡 [assets/passive-stance-hold-position.svg](assets/passive-stance-hold-position.svg)。整理 Passive 与旧作含义差异、Infiltrator 侦察场景、玩家报告对照表与五步实操检查（确认图标、低风险测试、Stop+重定位、撤退线、带回放反馈）；第三方 Mod 明确标为非官方。内链 army-control.html、hotkeys-and-controls.html、melee-retreat.html、retreat-veterancy.html、which-ork-leaders-can-attach.html。"
-  },
-  {
-   "slug": "friendly-ai-power-nodes-guide",
-   "title": "New guide: why does my AI teammate take power nodes and never build them up?",
-   "tag": "NEW GUIDE",
-   "date": "2026-12-31",
-   "summary": "依据 12-31 仍活跃的 Steam 帖《Friendly ai takes power nodes and never builds them up》（4 回复）与《AI Cheating is 1990s level Design》（45 回复）：玩家报告友方 AI 占点后不升级，资源分成导致负收入仅为单人说法；站内已核实占点与升级流程，AI 加成无官方数据。",
-   "body": "新文章：[Why does my AI teammate take power nodes and never build them up?](friendly-ai-power-nodes.html) + 自制图卡 [assets/friendly-ai-power-nodes.svg](assets/friendly-ai-power-nodes.svg)。区分「占点 +15 Power/min 的小额收入」与「造阵营发电机才是真收入」，给六步实操清单与三类抱怨拆分表；Patch 2 修兽人 AI 不招 Mekgun、18 日开发更新列单位行为为重点均注明出处，不把 500% 当事实。内链 resources-explained.html、team-game-basics.html、insane-ai-opening.html、skirmish-setup.html、community-watch.html。"
-  },
-  {
-   "slug": "convergence-of-dominion-last-stand-guide",
-   "title": "New guide: does Convergence of Dominion do anything in Last Stand?",
-   "tag": "NEW GUIDE",
-   "date": "2026-12-31",
-   "summary": "依据 12-31 Steam 帖《What is the point of Convergence of Dominion in Last Stand?》（0 回复）：玩家贴出装备提示「伤害 +0%、治疗 +0%、增援速度 -20%」，并困惑于负号与「快 20%」的说法；全站无官方 Last Stand 道具数据库，不下 bug 或强度定论。",
-   "body": "新文章：[Does Convergence of Dominion do anything in Last Stand?](convergence-of-dominion-last-stand.html) + 自制图卡 [assets/convergence-of-dominion-last-stand.svg](assets/convergence-of-dominion-last-stand.svg)。原样引用玩家提示并指出符号歧义，区分 Last Stand 装备与 resources-explained.html 中同名的死灵矩阵建筑，给四步自查与截图回报流程；不臆造增援秒数、不宣称隐藏倍率。内链 last-stand-loadout.html、last-stand-wave-16-items.html、last-stand.html、resources-explained.html、community-watch.html。"
-  },
-  {
-   "slug": "flamers-cover-garrisons-guide",
-   "title": "New guide: why do my flamers feel useless, and when should I bring them?",
-   "tag": "NEW GUIDE",
-   "date": "2026-12-30",
-   "summary": "依据 12-28 Steam 帖《Flamers ; how do they work?》与社区 WikiTactics 掩体机制页：火焰覆盖小队内每个模型、可挖出掩体与驻守建筑内的敌人，但射程短；文中百分比明确标为社区说法，不做官方数值定论。",
-   "body": "新文章：[Why do my flamers feel useless, and when should I bring them?](flamers-cover-garrisons.html) + 自制图卡 [assets/flamers-cover-garrisons.svg](assets/flamers-cover-garrisons.svg)。区分方向性掩体、全向驻守建筑与开阔地三类场景，给开火前四项核查与「别做什么」清单；坦承第三方 Wiki 百分比非官方数据，也不对载具/建筑伤害下定论。内链 beginner-tips.html、target-priority.html、unit-finder.html、what-is-a-unit-good-against.html、community-watch.html。"
-  },
-  {
-   "slug": "replays-and-pings-guide",
-   "title": "New guide: can I watch a replay or ping the map after a match?",
-   "tag": "NEW GUIDE",
-   "date": "2026-12-30",
-   "summary": "依据 12-27 Steam 帖《How to》与 12-28《Pings on the battlefield》，对照 12-18 官方 Development Update 原文：回放、观战与多人信号标记均列为 2027 年开年数月计划，无具体日期；当前无回放查看器与对手等级查询。",
-   "body": "新文章：[Can I watch a replay or ping the map after a Dawn of War IV match?](replays-and-pings.html) + 自制图卡 [assets/replays-and-pings.svg](assets/replays-and-pings.svg)。表格逐项区分「当前状态」与「官方已宣布」，原样引用 18 December 官方措辞与窗口，不臆造上线日期；给出用六问复盘、本地笔记与队伍文字沟通替代的当下做法，不把第三方统计站当官方等级查询。内链 replay-review.html、team-game-basics.html、my-corner.html、fixes.html、patches.html、read-faction-win-rates.html、community-watch.html。"
-  },
-  {
-   "slug": "share-army-scheme-guide",
-   "title": "New guide: how do I share my custom army paint scheme with a friend?",
-   "tag": "NEW GUIDE",
-   "date": "2026-12-29",
-   "summary": "依据 12-29 Steam 帖《How to share custom army so others can use it?》与 DoW4 Painter FAQ：先保存方案→Create Scheme Code→复制六位码→对方 Redeem Scheme Code；区分涂装码与军队编成，注明区分大小写、战役用阵营默认配色。",
-   "body": "新文章：[How do I share my custom army paint scheme with a friend?](share-army-scheme.html) + 自制图卡 [assets/share-army-scheme.svg](assets/share-army-scheme.svg)。四步创建/兑换流程、常见失灵排查表（大小写敏感、未保存、旧版本、战役不生效、Painter Demo 继承）与「别做什么」清单；全部 UI 措辞与六位码格式标注社区来源，不冒充官方手册，也不把涂装码写成军队列表码。内链 factions.html、unit-finder.html、skirmish-setup.html、last-stand.html、mods-and-workshop.html、community-watch.html。"
-  },
-  {
-   "slug": "muster-the-army-achievement-guide",
-   "title": "New guide: does the 5,000-unit achievement count across matches?",
-   "tag": "NEW GUIDE",
-   "date": "2026-12-29",
-   "summary": "依据 12-27 Steam 帖《how long did it take you to get produce 5000 units achievements?》：Muster The Army 与 A Great Dynasty 均为跨局累计（100,000m² 而非 1,000k），与单图 Dominion Reclaimed 区分；阶梯数值标社区整理，耗时全标玩家报告。",
-   "body": "新文章：[Does the 5,000-unit achievement count across matches, and what about the territory one?](muster-the-army-achievement.html) + 自制图卡 [assets/muster-the-army-achievement.svg](assets/muster-the-army-achievement.svg)。逐字引用 Steam 成就描述，社区 WikiTactics / game.wiki 的 400/850/2,000/5,000 与 1,000/5,000/50,000/100,000m² 四阶表明确标为非官方核对点；5 天达成、单局 2–3 小时与约 1% 面积均标玩家说法，不把 0.1% 解锁率当阵营强度结论。内链 achievement-badge-tiers.html、play-necrons.html、community-watch.html。"
-  },
-  {
-   "slug": "last-stand-loadout-guide",
-   "title": "New reference: the five Last Stand loadout slots, explained",
-   "tag": "NEW GUIDE",
-   "date": "2026-12-29",
-   "summary": "首屏五槽速查表（Weaponry / Armour / Wargear / Command Items / Companion Units），按 GameRant 12 月实机截图命名；只教读面板与决策顺序，不抄配装、不编数值、不做强度榜，附 wave 16 克隆检查。",
-   "body": "新文章：[Last Stand loadout slots explained](last-stand-loadout.html) + 自制图卡 [assets/last-stand-loadout.svg](assets/last-stand-loadout.svg)。首屏五槽决策表，逐槽说明职责与游戏内核对项；强调 Command Items 可能是全队共享被动，并提示 12-26 Steam 线程报告的 wave 16 克隆继承装备现象，给出「记配装→看克隆→复查 17 波」四步自查。不列具体装备数值、不做 best build。内链 [last-stand.html](last-stand.html)、[last-stand-commanders.html](last-stand-commanders.html)、[last-stand-wave-16-items.html](last-stand-wave-16-items.html)，并附 3 条带日期的 GameRant 示例出处供读者自行对照。"
-  },
-  {
-   "slug": "last-stand-commanders-roster",
-   "title": "New roster: which commanders appear in Last Stand reporting?",
-   "tag": "NEW GUIDE",
-   "date": "2026-12-29",
-   "summary": "按 A–Z 列出 12 月有日期报道中出现的 5 位 Last Stand 指挥官（Captain / Chaplain / Chronomancer / Technoarcheologist / Warboss），标注出处与待核实项，不复刻任何梯队排名。",
-   "body": "新文章：[Which commanders are playable in Dawn of War IV Last Stand?](last-stand-commanders.html)。名字出自 GameRant 2026-12-03 Last Stand 指挥官报道，Technoarcheologist 另见本站 12-26 Steam 线程；按字母序展示阵营、报道所述职责与游戏内待核实项，明确声明不是官方完整名单、不引用其排名与装备数值，并给「先看队友缺什么→只解决一类失败→读配装面板→查 wave 16」四步选型法。文末固定 3 条同簇互链：[last-stand-loadout.html](last-stand-loadout.html)、[last-stand-wave-16-items.html](last-stand-wave-16-items.html)、[last-stand.html](last-stand.html)。"
-  },
-  {
-   "slug": "system-requirements-guide",
-   "title": "New guide: what are Dawn of War IV's official system requirements?",
-   "tag": "NEW GUIDE",
-   "date": "2026-12-29",
-   "summary": "逐字照录 Steam 官方最低/推荐配置（16GB vs 32GB、>6GB vs >8GB VRAM、125GB SSD/NVMe），附 4 步自查与性能页分流表，不做帧率承诺。",
-   "body": "新文章：[What are Dawn of War IV's official system requirements?](system-requirements.html)。\n\n首屏速查表逐字照录 Steam 商店 app 2272360 的官方 pc_requirements（核对 2026-12-29）：最低 64-bit Windows 11 / Intel Core i5-10600K 或 AMD Ryzen 5 2600X / 16 GB RAM / GTX 1660 或 RadeonRX 5700 (>6GB VRAM) / 125 GB SSD 可用空间；推荐 i7-12700 或 Ryzen 5 7600X / 32 GB RAM / RTX 3060 Ti 或 Radeon RX 9060 (>8GB VRAM) / 125 GB NVMe SSD。强调 >6GB/>8GB 是「大于」而非「至少」、125GB 是可用空间；4 步自查与性能页分流表均标 community practice，不给任何 FPS 数值。内链 [is-16gb-ram-enough.html](is-16gb-ram-enough.html)、[performance-settings.html](performance-settings.html)、[frame-drops-model-quality.html](frame-drops-model-quality.html)、[fixes.html](fixes.html)、[patches.html](patches.html)。"
-  },
-  {
-   "slug": "hotkeys-and-controls-guide",
-   "title": "New guide: where do I find Dawn of War IV's hotkeys, and can I rebind them?",
-   "tag": "NEW GUIDE",
-   "date": "2026-12-29",
-   "summary": "游戏内 Options → Controls 是绑定真相来源；给首屏速查表、4 步安全改键与冲突排查，不编造默认键位。",
-   "body": "新文章：[Where do I find Dawn of War IV's hotkeys, and can I rebind them?](hotkeys-and-controls.html)。\n\n按 GameRant 式「首屏速查表 + 可执行步骤」写：先给『想做什么 / 去哪查 / 查什么』表格，再说明为什么站内不转载默认键位表（核对过的 Steam 商店页、FAQ 与 Patch 2 说明均未发布逐键默认表），随后给出 4 步安全改键法（记录初始状态 → 按用途分组改 → 查重复绑定 → 遭遇战实测并重启确认）与三类失灵排查。所有菜单路径与改键步骤标注 community practice，未列任何未经核实的具体按键。内链 [army-control.html](army-control.html)、[tactical-pause.html](tactical-pause.html)、[coop-unit-control.html](coop-unit-control.html)、[fixes.html](fixes.html)、[glossary.html](glossary.html)、[community-watch.html](community-watch.html)。"
-  },
-  {
-   "slug": "mods-and-workshop-guide",
-   "title": "New guide: does Dawn of War IV have mods or a Steam Workshop?",
-   "tag": "NEW GUIDE",
-   "date": "2026-12-29",
-   "summary": "逐字核对 12-18 开发更新中的 Mission Editor 与 12-23 年终信，区分官方已确认与 12-22 Steam 帖的社区 mod 说法。",
-   "body": "新文章：[Does Dawn of War IV have mods or a Steam Workshop?](mods-and-workshop.html)。\n\n首屏速查表把「Workshop / SDK / 社区 mod / 赛前调整」分成『官方说到 29 Dec 2026』与『尚未确认』两栏。官方原文逐字引用 12 月 18 日 Development Update 的『Beyond Crusade Mode, there's plenty more free content to look forward to throughout the year, including new playable Commanders for Last Stand and Crusade, additional Map Packs and the Mission Editor』，并核对 12 月 23 日年终信列出的 2027 年初功能（Multiplayer Pings、Replays & Spectator Mode、首个免费 Map Pack）——两者均未宣布 Steam Workshop 或 SDK。12 月 22 日 Steam 讨论帖 «State of modding?»（https://steamcommunity.com/app/2272360/discussions/0/239417775658990198/）中关于 Nexus Mods 与 DLL 加载器的说法全部标为 community report，不推荐具体 mod、不给安装教程；末尾给 4 条核查与备份步骤（community practice）。内链 [patches.html](patches.html)、[community-watch.html](community-watch.html)、[skirmish-setup.html](skirmish-setup.html)、[fixes.html](fixes.html)、[glossary.html](glossary.html)、[about.html](about.html)。"
-  },
-  {
-   "slug": "what-is-a-unit-good-against-guide",
-   "title": "New guide: what is a unit good against? Reading Dawn of War IV's unit info",
-   "tag": "NEW GUIDE",
-   "date": "2026-12-28",
-   "summary": "Steam 帖列出单位面板没写的战斗数值；官方年产信承认玩家想要更多数字，新年重审补丁说明披露方式；附 5 步自制自测法。",
-   "body": "新文章：[What is a unit good against? Reading the unit info Dawn of War IV gives you](what-is-a-unit-good-against.html)。\n\n依据 12 月 28 日 Steam 讨论帖 «Lack of combat info for units»（https://steamcommunity.com/app/2272360/discussions/0/239418299899752027/，楼主列明面板只给 HP、护甲、武器 AP、对轻/重/载具/建筑的伤害，却没有近战与远程的拆分、精确射程、抗性与无敌豁免的百分比），以及 KING Art 12 月 23 日年终公告 «A Message from the KING Art Team»（原文：很多玩家希望补丁说明写出「actual stats and numerical values」，官方解释单项数值不能说明全部，并称新年会「revisiting our approach」；文章明确指出这只针对补丁说明，不是承诺改提示框）。文章逐条标注哪些是发帖人对界面的描述、哪些是官方补丁说明用词（Patch 2 的 Reduced HP / Reduced Armour / Added an Invulnerable Save / 伤害对载具与建筑等），不给任何百分比，并给出 5 步单人遭遇战自测法（同一小队打三种目标、两种距离、移动射击、每次只改一件事）。内链 [target-priority.html](target-priority.html)、[unit-costs.html](unit-costs.html)、[unit-finder.html](unit-finder.html)、[reading-the-battle.html](reading-the-battle.html)、[glossary.html](glossary.html)、[patches.html](patches.html)、[community-watch.html](community-watch.html)，配自制图卡 assets/what-is-a-unit-good-against.svg。"
-  },
-  {
-   "slug": "frame-drops-model-quality-guide",
-   "title": "New guide: why does Dawn of War IV drop frames on a good GPU?",
-   "tag": "NEW GUIDE",
-   "date": "2026-12-28",
-   "summary": "RTX 5070 Ti 玩家实测：模型质量从 Extreme 降到 High 对帧数帮助最大；附单变量 15 分钟测试法与「6 核」说法的真伪标注。",
-   "body": "新文章：[Why does Dawn of War IV drop frames on a good GPU?](frame-drops-model-quality.html)。\n\n依据 12 月 28 日 Steam 讨论帖 «FYI if you're getting massive frame-rate drops, try this»（https://steamcommunity.com/app/2272360/discussions/0/239418299899749960/，约 2 小时前发布、6 条回复），以及同日同晨两帖 «Performance issues»、«Almost unplayable due to extremely low frames»：楼主在 RTX 5070 Ti 上实测把模型质量从 Extreme 调到 High 对帧数影响最大；回复称关闭「Cinematic Quality models」约多 2–4 FPS、把 Post Processing 调 Low 可减少随机卡顿，并称游戏只用到 CPU 前 6 个核心（该说法文章明确标为玩家推测，官方未公布线程占用数据）。文章按「设置—玩家报告—何时试」对照表列出模型质量、电影级模型质量、后处理、DLSS/FSR 与外置帧率上限，给出 15 分钟单变量测试流程（固定场景→记基线→只改一项→复测→用 720p/50% 渲染比例分辨 CPU 还是 GPU 瓶颈），全部收益均标为玩家单机实测而非官方基准；并说明此前站内分析（Unity+DX11、CPU 受限）与官方补丁未发布逐项设置跑分。内链 [fixes.html](fixes.html)、[performance-settings.html](performance-settings.html)、[is-16gb-ram-enough.html](is-16gb-ram-enough.html)、[patch-day-checklist.html](patch-day-checklist.html)，配自制图卡 assets/frame-drops-model-quality.svg。"
-  },
-  {
-   "slug": "do-i-need-to-play-dow1-before-dow4-guide",
-   "title": "New guide: do I need to play Dawn of War I or II before Dawn of War IV?",
-   "tag": "NEW GUIDE",
-   "date": "2026-12-28",
-   "summary": "Steam 高赞回复：不用补前三作，DoW IV 战役会重讲要点；想补背景首选 DoW II，DoW III 可跳过——全标为玩家观点。",
-   "body": "新文章：[Do I need to play Dawn of War I or II before Dawn of War IV?](do-i-need-to-play-dow1-before-dow4.html)。\n\n依据 12 月 27 日 Steam 讨论帖 «Do I need to play the first Dawn of War before this one?»（https://steamcommunity.com/app/2272360/discussions/0/239418052918363971/，27 日发布、28 日晨仍活跃）：楼主问连续性和剧情会不会跟不上，高赞回复明确说不需要，DoW IV 战役把要点重讲了一遍，另一回复称游戏会给足血鸦与这颗星球的来龙去脉；有玩家认为 DoW I 本身叙事少，有人推荐 DoW II 作为补血鸦角色背景的可选前作；长回复称两代之间血鸦的处境主要写在游戏外的书与百科里。文章把「哪作值得补、DoW III 可跳过」全部标为玩家观点而非 KING Art 官方说法，不做结局剧透、不涉及未官宣内容，给出 20 分钟无剧透补习清单与「别把三作当必修作业」提醒。内链 [veterans-to-dow4.html](veterans-to-dow4.html)、[campaign.html](campaign.html)、[first-hour.html](first-hour.html)、[bad-at-rts-should-i-buy.html](bad-at-rts-should-i-buy.html)、[editions.html](editions.html)，配自制图卡 assets/do-i-need-to-play-dow1-before-dow4.svg。"
-  },
-  {
-   "slug": "dead-units-keep-fighting-guide",
-   "title": "New guide: why do dead units keep fighting in melee?",
-   "tag": "NEW GUIDE",
-   "date": "2026-12-27",
-   "summary": "0 血近战单位还在挥刀甚至追击撤退小队，Steam 玩家称其为动画锁死；文章区分它与近战缠住，给出可尝试的订单顺序与报错方式。",
-   "body": "新文章：[Why do dead units keep fighting in melee?](dead-units-keep-fighting.html)。\n\n依据 12 月 23 日 Steam 帖 «Bug: Dead Invincible Units»（https://steamcommunity.com/app/2272360/discussions/0/239417775659120152/，4 条回复，24 日仍活跃）与 «forced melee sync needs to go»（https://steamcommunity.com/app/2272360/discussions/0/239417775659078067/，39 条回复）：楼主称近战单位 0 HP 仍继续战斗、切换目标并跟随撤退，截图显示同一模型追出一段距离；回复者把这种现象叫 animation-lock bug，建议按撤退或给移动指令，但楼主实测撤退后仍锁住很久。另有玩家报告战役中两只 0 HP 单模型 Necron Lychguard 拖住远程小队整场。文章明确区分「活单位被近战故意缠住」（玩家说法，教程是否覆盖未官宣）与「0 HP 仍行动」（玩家报告的动画锁死，官方未确认），给出直接移动指令、击退/接应、按血条与模型数核对、带截图走置顶官方支持帖的逐项清单，全部标为 community practice，不引用论坛数值与强度结论。内链 [melee-retreat.html](melee-retreat.html)、[coop-unit-control.html](coop-unit-control.html)、[fixes.html](fixes.html)。"
-  },
-  {
-   "slug": "campaign-spawn-triggers-guide",
-   "title": "New guide: why does the campaign spawn another enemy wave every time I push forward?",
-   "tag": "NEW GUIDE",
-   "date": "2026-12-27",
-   "summary": "Standard 难度被大股敌军反复压垮？Steam 实战帖指向推进过快触发增援波，文章给出先做支线、边缘试探、拉回再打的核查清单。",
-   "body": "新文章：[Why does the campaign spawn another enemy wave every time I push forward?](campaign-spawn-triggers.html)。\n\n依据 12 月 26 日 Steam 帖 «The campaign is too hard and I don't understand what i'm doing wrong»（https://steamcommunity.com/app/2272360/discussions/0/239418052918274986/，6 条回复）：通关过前两代的玩家在 Standard 难度打 Adeptus Mechanicus 战役，开局攒资源与建筑后便被多线大 army 压垮，最后跳过最后两关。回复中有玩家称推进过快会触发额外刷兵事件，建议先在边缘试探、引出一波再撤退，等增援部队散开后重新接战；另有支线顺序、提前布置掩体/炮台/护盾发生器、用破甲手段应付重甲，以及「炮台撑不住」的反面反馈。文章把所有刷兵机制与做法标为玩家经验与 community practice，KING Art 未公布任务脚本或刷兵时间，不复述论坛里的阵营强弱结论，不剧透具体关卡，附症状—核查对照表与难度调整建议。内链 [campaign-tips-admech.html](campaign-tips-admech.html)、[campaign-difficulty-check.html](campaign-difficulty-check.html)、[campaign-stuck.html](campaign-stuck.html)。"
-  },
-  {
-   "slug": "coop-unit-control-guide",
-   "title": "New guide: why won't my units listen to me in campaign co-op?",
-   "tag": "NEW GUIDE",
-   "date": "2026-12-26",
-   "summary": "合作战役里小队不听指挥，多半是队友正控制该单位；先看颜色提示、再按战线分工，别急着重开任务。",
-   "body": "新文章：[Why won't my units listen to me in campaign co-op?](coop-unit-control.html)。\n\n依据 12 月 26 日 Steam 讨论帖 «Why does nothing in the Coop work?»（https://steamcommunity.com/app/2272360/discussions/0/239418052918257709/，3 条回复）：楼主称单位拒绝执行指令；回复者追问是不是选了队友已选中的单位，并说明队友控制某单位时你无法对其下达命令，且单位颜色会变化作为提示。KING Art 未公布共享控制规则，文章把所有交接建议标为 community practice，给出 30 秒颜色/单队对照检查、症状对照表（区分控制冲突、暂停断线、近战锁定和主机存档规则），以及按左/右战线分工、基地事务单人或语音交接的可操作清单。内链 [coop.html](coop.html)、[melee-retreat.html](melee-retreat.html)、[troubleshoot.html](troubleshoot.html)。"
-  },
-  {
-   "slug": "achievement-badge-tiers-guide",
-   "title": "New guide: why didn't \"There Is Only War\" unlock after 100 skirmish wins?",
-   "tag": "NEW GUIDE",
-   "date": "2026-12-26",
-   "summary": "Steam 描述写「赢一场遭遇战或多人对战」，但玩家 100/150 胜仍未解锁；文章梳理徽章阶梯、Badges 屏刷新与未定论的分歧。",
-   "body": "新文章：[Why didn't \"There Is Only War\" unlock after 100 skirmish wins?](achievement-badge-tiers.html)。\n\n依据 Steam 长帖 «There Is Only War achievement not unlocking»（https://steamcommunity.com/app/2272360/discussions/0/573808570136740333/，12 月 7 日起、12 月 24 日仍有回复，共 16 条）：楼主引用 Steam 描述「Win a skirmish or multiplayer match」，称赢了约 20 场遭遇战未解锁；回复提到四档徽章（社区 WikiTactics 引用 10/25/50/150 胜）、Steam 解锁可能绑定最高档，并称打开 Badges 屏曾让部分卡住的成就弹出。但多名玩家表示拿到 150 胜徽章后成就仍锁死，也有人称已解锁，分歧无官方定论。文章用「说法与状态」对照表和五步检查（Badges 屏→看徽章档位→核对计入模式→截图→过顶档后附证据反馈），明确不把社区档位当官方数值、不下已确认 bug 结论。内链 [fixes.html](fixes.html)、[patches.html](patches.html)、[campaign-stuck.html](campaign-stuck.html)。"
-  },
-  {
-   "slug": "last-stand-wave-16-items-guide",
-   "title": "New guide: do Last Stand commander items buff the enemy after wave 16?",
-   "tag": "NEW GUIDE",
-   "date": "2026-12-26",
-   "summary": "玩家报告第 16 波敌方克隆会继承你的指挥官物品；是彩蛋还是 17–20 波的 bug 尚无官方定论，先做四步自查再换配装。",
-   "body": "新文章：[Do Last Stand commander items buff the enemy after wave 16?](last-stand-wave-16-items.html)。\n\n依据 12 月 26 日 Steam 讨论区活跃帖 «Bulwark Imperative»（https://steamcommunity.com/app/2272360/discussions/0/239417775659181562/）：楼主称在 Technoarchaeologist 上带 Bulwark Imperative 时，第 16 波克隆出现后每个敌人都拿到了同样的免伤（楼主口述为 10% invulnerable save，文章明确标为玩家描述而非官方数值）；楼下回复称敌方克隆会运行你的指挥官物品，并指向社区 WikiTactics 的 Wave 16 物品清单，但两派对「16 波本该如此、17–20 波不该生效」还是「本来就是背水一战的设计」存在分歧，有人援引 DoW II Last Stand 的全局增益先例。KING Art 的补丁说明与开发信均未公布克隆继承物品的规则，文章因此不下 bug 或强度结论。\n\n内容以「帖内说法与状态」对照表、四步自查（16 波前截图记录配装→区分被动光环与主动物品→观察 16 波与 17–20 波是否延续→再决定要不要换装）和「别这么做」清单为主；所有打法标为 community practice，内链 [last-stand](last-stand.html)、[patches](patches.html)、[community-watch](community-watch.html)，配自制图卡 `assets/last-stand-wave-16-items.svg`。"
-  },
-  {
-   "slug": "campaign-missions-one-playthrough-guide",
-   "title": "New guide: how many missions are in each campaign, and can I see them all in one run?",
-   "tag": "NEW GUIDE",
-   "date": "2026-12-26",
-   "summary": "社区统计四战役共 74 关、序章 2 关；分支选择让一周目注定看不到全部，附无剧透的二周目规划。",
-   "body": "新文章：[How many missions are in each campaign, and can I see them all in one run?](campaign-missions-one-playthrough.html)。\n\n依据 12 月 23–25 日 Steam 讨论区 20 楼提问 «Worth it for ONLY the single player campaigns?»（https://steamcommunity.com/app/2272360/discussions/0/239417775659055076/），以及帖内引用的社区 WikiTactics 战役目录：四个战役合计 74 关（Orks 21 / AdMech 23 / Necrons 16 / Space Marines 14），序章另 2 关，合计 76。文章把这份统计明确标为 community-compiled 而非官方数字；通关四战役的玩家称地图分支会锁住部分单位与子阵营任务线，另一玩家则争论分支只是换两张地图，双方对一周目无法全收集的描述一致。20–30 小时、36 小时、40+ 小时、100+ 小时等时长全部标为不同玩家的估算，不做平均值或性价比结论，也不剧透剧情。\n\n内容以「各战役社区统计表」、分支说明、四步无剧透规划（先定难度并记录分支→用 campaign-tracker 本地笔记→任务疑似缺失先查分支→二周目或合作补另一条路线）和「别这么做」清单组成，内链 [campaign](campaign.html)、[campaign-difficulty-check](campaign-difficulty-check.html)、[campaign-tracker](campaign-tracker.html)、[campaign-stuck](campaign-stuck.html)、[coop](coop.html)、[bad-at-rts-should-i-buy](bad-at-rts-should-i-buy.html)，配自制图卡 `assets/campaign-missions-one-playthrough.svg`。"
-  },
-  {
-   "slug": "insane-ai-opening-guide",
-   "title": "New guide: why Insane AI has twice your army by minute two",
-   "tag": "NEW GUIDE",
-   "date": "2026-12-25",
-   "summary": "Insane AI 开局压得喘不过气，问题多出在让出地图而非兵种克制；照着开局三步自查，别把社区数字当官方。",
-   "body": "新文章：[Why does Insane AI have twice your army by minute two?](insane-ai-opening.html)。\n\n依据 12 月 25 日仍在活跃的 Steam 讨论区提问 «Orks on insane AI are actually unbeatable?»，帖内有一份玩家自贴的星际战士胜局出兵顺序与截图，也引用了社区 WikiTactics 的 Insane AI 收入倍率（+50% 开局、+85% 后续）；但同一帖里另有玩家反驳「Insane 单位属性更高」，而 KING Art 的 Patch 1/2 与 12-22 开发信都没有公布 AI 收入倍率。文章因此把数字明确标为 community-reported，不下阵营强弱结论、不把社区数值写成官方机制。\n\n内容以「前 3 分钟观察—该做什么」对照表、「这些百分比该怎么看」和「赢下它的玩家改了什么」为主：一边打一边继续占点、把生产建筑前移缩短撤退路线、用近战单位挡住己方远程；最后给 3 个复盘问题与 4 条「别这么做」。所有打法均标为 community practice，内链 [reading-a-skirmish-map](reading-a-skirmish-map.html)、[beat-orks](beat-orks.html)、[skirmish-setup](skirmish-setup.html)、[melee-retreat](melee-retreat.html)，配自制图卡 `assets/insane-ai-opening.svg`。"
-  },
-  {
-   "slug": "campaign-difficulty-check-guide",
-   "title": "New guide: how do I tell what difficulty my campaign is set to?",
-   "tag": "NEW GUIDE",
-   "date": "2026-12-25",
-   "summary": "存档界面不显示战役难度；看刚刷出的敌军小队等级来反推，并把社区说法与官方数据分开。",
-   "body": "新文章：[How do I tell what difficulty my campaign is set to?](campaign-difficulty-check.html)。\n\n依据 12 月 23 日 Steam 讨论区已标记「已回答」的提问 «Difficulty level?»：玩家把战役菜单和读档界面翻遍也找不到当前难度，楼下给出共同 workaround——看刚生成、还没打过仗的敌军小队等级。多位回复与社区 WikiTactics 均提到 Normal 及以下无起始等级加成、Hard 为 3 级，但 Insane 在楼内同时出现「6 级」和「7 级」两种说法。文章如实标出分歧，不替官方拍板，也不混入 skirmish AI 收入数值。\n\n给出「各档位玩家报告对照表」、四步自查（找新刷小队→开战前读等级→对照表格→确认战役/遭遇战模式）、以及玩家报告的「开局选定后不可切换」提醒（建议先 Easy/Normal 通剧情，再重玩 Hard）。另说明等级不是难度全貌，不编任何官方数值或强度结论。内链 [campaign](campaign.html)、[retreat-veterancy](retreat-veterancy.html)、[skirmish-setup](skirmish-setup.html)、[campaign-stuck](campaign-stuck.html)，配自制图卡 `assets/campaign-difficulty-check.svg`。"
-  },
-  {
-   "slug": "bad-at-rts-should-i-buy-guide",
-   "title": "New guide: I'm bad at RTS — should I buy Dawn of War IV?",
-   "tag": "NEW GUIDE",
-   "date": "2026-12-25",
-   "summary": "新手最该先问的不是手速，而是愿不愿意出门抢资源点；附购前 5 分钟自查与诚实的不适合清单。",
-   "body": "新文章：[I'm bad at RTS — should I buy Dawn of War IV?](bad-at-rts-should-i-buy.html)。\n\n依据 12 月 21 日发起、25 日仍在回复的 Steam 讨论 «I suck at RTS - Should I get this?»（app 2272360 / 239417599395548489）：楼主玩过 Warcraft III、StarCraft 2 与一些战役，自认不擅长 RTS，想知道 AI 会不会在自己发展时推平基地、战役值不值全价。楼内正面意见提到序章教程、大量 vs AI 内容与 Defense 守波模式；反面意见指出 AI 活跃、资源点必须出门拿、战役难度曲线不均、没有完整战术暂停与速度设置。\n\n文章把玩家说法明确标注为 player reports，不作官方保证；不评全价值不值、不承诺帧数、不编数值。给出三条主要门槛（出门抢点、撤退不等于免疫近战缠住、暂停与速度选项需按当前客户端核实）、帮助新手的合理做法（低难度、自动施法、先试 Defense），以及购前 5 分钟自查清单和「什么时候该跳过」的诚实判断。配套自制图卡 `assets/bad-at-rts-check.svg`，内链 [first-hour](first-hour.html)、[beginner-tips](beginner-tips.html)、[melee-retreat](melee-retreat.html)、[is-16gb-ram-enough](is-16gb-ram-enough.html)。"
-  },
-  {
-   "slug": "admech-builder-micro-guide",
-   "title": "New guide: expand the Adeptus Mechanicus network without falling behind on troops",
-   "tag": "NEW GUIDE",
-   "date": "2026-12-25",
-   "summary": "机械教基地建造和带兵抢地能同时做；分批排队、只扩到守得住的地方，别满图铺网络。",
-   "body": "新文章：[How do you expand the Adeptus Mechanicus network without falling behind on troops?](admech-builder-micro.html)。\n\n依据 12 月 25 日 Steam 讨论区真实提问 «Love the mechanicus but they have way too much going on to handle»（从星际战士换到机械教后，找建造单位、铺网络与控兵互相打架）。文章把网络机制与玩家实践分开标注：核心「在网络内作战」沿用站内已核实的官方阵营说明；Shift 排队建造、B 键选最近 Datasmith、只扩到前几个资源点与默认防御、别把网络铺满全图等一律标为 community practice，未确认于官方补丁说明，并提醒读者在自己客户端核对按键。\n\n给出可重复的三步循环（选一个方向→排队 2–3 座建筑→回主部队直到队列清空）、时段决策表与三个常见坑（先造前线炮台没兵守、追敌出网、为单栋建筑满图找建造单位）。不编任何造价/属性数值、不做强度结论。配套自制图卡 `assets/admech-builder-queue.svg`，内链 [play-admech](play-admech.html)、[army-control](army-control.html)、[reading-a-skirmish-map](reading-a-skirmish-map.html)、[economy-habits](economy-habits.html)。"
-  },
-  {
-   "slug": "repair-vs-reinforce-guide",
-   "title": "New guide: why can't I repair Kastelan Robots or Canoptek Wraiths?",
-   "tag": "NEW GUIDE",
-   "date": "2026-12-25",
-   "summary": "修理和补员是两套命令；社区整理的名单可供参考，但官方没发布完整可修列表，要在自己版本里试一次。",
-   "body": "新文章：[Why can't I repair Kastelan Robots or Canoptek Wraiths?](repair-vs-reinforce.html)。\n\n依据 12 月 25 日 Steam 讨论区真实提问 «Allow Repair to Kastelan robots? (last stand mostly)»：Datasmith 能修 Dunecrawler，却修不了 Kastelan。核查官方 Patch 1/2 与 12-23 开发信，均未公布完整「可修理」列表；文章引用的单位清单来自社区整理 WikiTactics（12-25 核对）并明确标为 community practice，不作官方规则书，也不把玩家请愿当成已确认的改动。\n\n内容以「修理 vs 补员」对照表、社区名单（可修/只能补员）、Last Stand 与长局中的实际影响，以及 30 秒自查清单为主：先看单位类型→让可修建造单位试一次命令→只能补员就撤退补员或直接重造→检查 auto-reinforce 是否在后台花钱→补丁后重测。不编造价、概率或强度结论。配套自制图卡 `assets/repair-vs-reinforce.svg`，内链 [auto-reinforce](auto-reinforce.html)、[army-upkeep](army-upkeep.html)、[last-stand](last-stand.html)、[unit-costs](unit-costs.html)。"
-  },
-  {
-   "slug": "read-faction-win-rates-guide",
-   "title": "New guide: should you switch factions over the official win rate table?",
-   "tag": "NEW GUIDE",
-   "date": "2026-12-25",
-   "summary": "官方 12 月 23 日公布的阵营胜率是 launch 到 Patch 2 的快照；换阵营前先看时间窗、战斗时长和指挥官差异。",
-   "body": "新文章：[Should you switch factions because Necrons have the highest win rate?](read-faction-win-rates.html)。\n\n依据 KING Art 2026-12-23《A Message from the KING Art Team》公布的官方多人阵营数据（时间窗为 launch 到 Patch 2 发布），原表照录，不加工、不加估算。文章拆开四件事：时间窗在 Patch 2 平衡调整前就结束；官方明确不同战斗时长下阵营表现不同（Space Marines 较稳、Necrons 中局强、Adeptus Mechanicus 长局更强、Orks 随对局拖长下滑）；同阵营不同 Commander 胜率差异明显；Pick Rate 只是选择占比，不是评分。\n\n给读者的替代动作是先复盘自己输在哪个阶段，再改一项习惯，而不是直接换阵营。不评「最强阵营」、不做强度榜、不预测补丁数值。配套自制图卡 `assets/win-rate-read.svg`，内链 [faction picker](faction-picker.html)、[patch-day checklist](patch-day-checklist.html)、[6-question replay review](replay-review.html)。"
-  },
-  {
-   "slug": "why-players-leave-match-guide",
-   "title": "New guide: why players leave a 3v3 vs AI right after joining",
-   "tag": "NEW GUIDE",
-   "date": "2026-12-23",
-   "summary": "进房就退和开局后掉线是两回事；大多数秒退是房间预期不合，不是针对你。",
-   "body": "新文章：[Why do players leave a 3v3 vs AI match right after joining?](why-players-leave-match.html)。\n\n回应本周 Steam 讨论区「自定义房间标题写了 VERSUS AI，还是有人进来就退」的真实提问。先把加载前退出和开局后掉线分开：前者多与模式、难度、队伍人数预期或在等朋友有关，后者可能是连接或同步问题，应去查公开排查步骤。文章列出玩家常见说法（全部标为 community practice），并给出真正能控制的事：把房间信息写清楚、别为了凑人反复重开、想安静练兵就开单人自定义、人少时把一局当练习。\n\n不猜个人动机、不编匹配惩罚或隐藏规则。配套：[Team games with strangers](team-game-basics.html)、[Skirmish setup](skirmish-setup.html)、[Launch fixes](fixes.html)。另附一张可分享自制图卡 `assets/lobby-etiquette.svg`。"
-  },
-  {
-   "slug": "is-16gb-ram-enough-guide",
-   "title": "New guide: is 16 GB RAM enough for Dawn of War IV?",
-   "tag": "NEW GUIDE",
-   "date": "2026-12-23",
-   "summary": "官方最低配置确实是 16 GB 内存，够跑战役；真正影响体验的是可用内存、显存和硬盘空间。",
-   "body": "新文章：[Is 16 GB RAM enough for Dawn of War IV?](is-16gb-ram-enough.html)。\n\n回应本周 Steam 讨论区「买之前 16 GB DDR5 能不能打通战役」的真实提问。按站内已核实的官方配置：16 GB 内存、6 GB 以上显存、125 GB SSD 属于最低要求，32 GB 是推荐值，所以 16 GB 可以满足战役入门；但最低不等于舒适，Windows 和后台程序会先占用一部分，显存是独立上限，系统内存补不了显卡，大型多人混战更吃 CPU。文章给出买前五分钟自查：看官方商店页当前配置、看空闲内存、留足 SSD 空间、别关页面文件、按一项一项调设置。\n\n不承诺任何具体帧数，也不复述论坛里的内存占用测量当事实。配套：[Fixes and system requirements](fixes.html)、[Graphics settings](performance-settings.html)、[Editions](editions.html)。另附一张可分享自制图卡 `assets/ram-check.svg`。"
-  },
-  {
-   "slug": "reading-a-skirmish-map-guide",
-   "title": "New guide: read a skirmish map before your first building",
-   "tag": "NEW GUIDE",
-   "date": "2026-12-23",
-   "summary": "开局第一分钟的四项地图检查：出生点、能守住的资源点、关键路线、撤退线。",
-   "body": "新文章：[How to read a skirmish map before your first building](reading-a-skirmish-map.html)。\n\n建造顺序回答「造什么」，地图回答「在哪打、为什么」。这篇把开局前的观察拆成四步：看出生点哪侧暴露、哪侧有地形掩护；只数自己真能守住的采集点，而不是地图上所有点；辨认决定胜负的一两条主通道；提前找好受伤时能借掩体或建筑撤离的路线。最后把四步压成一句开局意图，并在首次扩张和敌方主力出现时重读一遍。\n\n全部标为 community practice，不写未经核实的地图数值或「最佳地图」。配套：[Skirmish practice](skirmish-setup.html)、[Scouting and the minimap](scouting.html)、[The capture-point tug of war](recovery-tugofwar.html)。文章顶部新增「Save for later」按钮，收藏清单只存在你自己的浏览器 [My corner](my-corner.html)，不登录、不上传。"
-  },
-  {
-   "slug": "patch-day-checklist-guide",
-   "title": "New guide: patch-day checklist",
-   "tag": "NEW GUIDE",
-   "date": "2026-12-23",
-   "summary": "补丁日别被论坛结论带节奏：先看官方说明，再把改动和玩家说法分开，然后只复测自己的开局与一个对局。",
-   "body": "新文章：[Patch-day checklist: what to re-check after every update](patch-day-checklist.html)。\n\n补丁后一小时里最响的往往是玩家的几局感受，不是测量结果。这份清单给六步冷静做法：先读官方补丁说明并记版本日期；把「已确认」和「社区反馈」分成两栏；以客户端内提示为准再核对成本表与红字维护费；用惯常开局打一局遭遇战只做观察；只复测一个最常见的对局，不因一篇帖子当天换阵营；最后写三行带日期的本地记录。\n\n不发布胜率、梯队或未经证实的数值；官方改动记录见 [Patch tracker](patches.html)，技术问题见 [Fixes](fixes.html)。"
-  },
-  {
-   "slug": "veterans-to-dow4-guide",
-   "title": "New guide: Dawn of War IV for DoW I & II veterans",
-   "tag": "NEW GUIDE",
-   "date": "2026-12-23",
-   "summary": "老玩家回归该先重学什么：HUD 读数、战役分支、近战撤退，以及哪些习惯依旧管用。",
-   "body": "新文章：[Dawn of War IV for DoW I & II veterans](veterans-to-dow4.html)。\n\n玩过前两代的玩家回来，最容易把熟悉的界面数字当成同样的意思。这篇不比哪一代更好，也不列跨代数值表，只把本站已核实的机制按「先重学什么」排好：战役是四条分支路线且合作模式只给房主存档；先看 HUD 绿字与括号里的红字维护费，再挑阵营；近战撤退和自动补员别按旧记忆处理。真正能带过来的是保持生产、控地、别一个个送兵这些基本功。\n\n配套阅读：[Resources explained](resources-explained.html)、[Army upkeep](army-upkeep.html)、[Melee control and retreat](melee-retreat.html)、[Patch tracker](patches.html)。"
-  },
-  {
-   "slug": "replay-review-guide",
-   "title": "New guide: a 6-question replay review after every loss",
-   "tag": "NEW GUIDE",
-   "date": "2026-12-23",
-   "summary": "输了别急着排下一把：六个问题把败局变成下一场只改一件事的练习清单。",
-   "body": "新文章：[A 6-question replay review after every loss](replay-review.html)。\n\n很多复盘之所以没用，是因为一上来就想找「最强配装」或争论平衡。这篇给的是一套五分钟能做完的习惯：依次问生产有没有停、红字维护费怎么变、哪个点被反复填兵、撤退是不是下得太晚、开打时自己在看哪、下一场只改哪一件事。答案只写一句，存在自己电脑或 [My corner](my-corner.html) 本地笔记里，不登录、不上传。\n\n如果败局来自崩溃、同步错误或队友掉线，那就不是战术问题，按 [Fixes](fixes.html) 的公开步骤排查并去官方支持帖报告；平衡改动只看 [Patch tracker](patches.html)。"
-  },
-  {
-   "slug": "2026-12-23-king-art-message",
-   "title": "KING Art 圣诞前公开信：上线成绩、平衡思路与反作弊",
-   "tag": "NEWS",
-   "date": "2026-12-23",
-   "summary": "官方回顾上线数据，说明平衡视角、反作弊与补丁说明改进方向，并确认 2027 开年计划。",
-   "body": "KING Art 团队在圣诞休假前发了一封公开信，回顾《Dawn of War IV》上线以来的表现，也交代了下一步方向。\n\n官方先报了成绩：玩家在 Kronus 上已打超过 2200 万场对局，用涂装器改造军队超过 270 万次，人数超出预期。团队说正与 Games Workshop、Deep Silver 一起讨论第一年扩展之后的可能，但还太早，别当成已定内容。\n\n平衡方面，官方贴出了上线至 2 号补丁的多人阵营选择率与胜率统计，同时强调总胜率只说明一部分问题：还会看对局长短、玩家水平和同阵营不同指挥官的差异，希望每个兵种在合适场合都有用，而不是逼大家只玩一套。\n\n两件实在事：一是反作弊，官方已开始在内部保存对局录像用于核查，确认作弊会追溯封禁；二是补丁说明，玩家希望列出具体数值，官方说单项数值未必反映真实表现，但会在新年重新评估，让说明更透明。\n\n2027 开年的重点仍是多人信号标记、观战回放和首个免费地图包，更新版第一年路线图留到新年公布。团队接下来要过圣诞假，这几天别等大更新。\n\n来源：[Steam 官方公告：A Message from the KING Art Team](https://store.steampowered.com/news/app/2272360/view/1852363463751917)"
-  },
-  {
-   "slug": "team-game-basics-guide",
-   "title": "New guide: team games with strangers",
-   "tag": "NEW GUIDE",
-   "date": "2026-12-21",
-   "summary": "Three jobs, short callouts and a calmer way to play random 3v3s — drawn from this week's ranked and team-game threads.",
-   "body": "本周 Steam 上两拨讨论其实在问同一件事：3v3 里队友各打各的、排位大厅里又临时换阵营，到底怎么打才不崩。新文章 [Team games with strangers: roles, pings and expectations](team-game-basics.html) 不谈胜率，也不猜匹配规则，只给一套能照做的办法：开局选一个_job_（前线、占点、辅助）并说清楚；看小地图盯队友和对方主力走向；用短句报事实，不吵“菜就多练”。\n\n文章特别处理了本周最热的两类争论：Necron 数值表和 Ork 维护费。玩家给的数字一律按玩家说法处理，真正能落地的是维护费红字和别把小队一个个送进败局。想接着看，去 [Army upkeep](army-upkeep.html)、[Reading the battle](reading-the-battle.html) 和 [Base trade decisions](base-trade-decisions.html)。官方改动还是以补丁追踪为准。"
-  },
-  {
-   "slug": "2026-12-19-development-update",
-   "title": "官方开发更新：正在改什么，2027 年有哪些免费内容",
-   "tag": "NEWS",
-   "date": "2026-12-19",
-   "summary": "官方发布开发更新，说明当前优化重点，并预告 2027 年的信号标记、观战回放、十字军模式等免费内容。",
-   "body": "官方在 12 月 18 日发了一篇开发更新，正好借 2 号补丁上线，聊聊接下来准备做什么，以及 2027 年会有免费内容。\n\n先说现在在做的事：官方表示会继续处理性能和稳定性，还有战场响应、单位行为、玩法平衡，以及线上对局的公平性。其中性能优化和载入速度不是一次更新就能搞定的，会分好几个版本慢慢推进。同时他们也在做玩家反复提的那些功能。\n\n再说 2027 年：官方明确提到会陆续加入多人信号标记、观战模式和录像回放，还有新地图。开年的重点是“十字军（Crusade）”模式，官方说这是一次免费的大更新，会带来一种全新的玩法，具体细节会在接下来几周公布。全年还会有别的免费内容，比如背水一战和十字军的新指挥官、新地图包，以及任务编辑器。第一年扩展里还包括血鸦故事序章和“AFTERMATH”战役扩展。新年之后官方会放出更新过的全年内容路线图。\n\n要提醒一句：这些都是官方说的方向和计划，具体时间和细节还没定，别当成已经能玩到的功能。\n\n来源：[Steam 官方公告：Development Update](https://store.steampowered.com/news/app/2272360/view/1852363463737887)"
-  },
-  {
-   "slug": "2026-12-18-patch-2",
-   "title": "官方补丁 2：兽人与步行机平衡、体验优化",
-   "tag": "PATCH",
-   "date": "2026-12-18",
-   "summary": "官方发布 2 号补丁，重点调整兽人与步行机单位、修复一批稳定性与体验问题，并新增百余款星际战士贴花。",
-   "body": "官方在 12 月 17 日放出了《战锤 40K：战争黎明 IV》的 2 号补丁，主要调整兽人和步行机单位，顺带修了一批稳定性和体验问题。\n\n平衡方面，兽人改动最多：野兽捕手小子被削弱，史奎格骑手、暴风小子、大块头、恐惧无畏和戈尔卡诺特则普遍加强，战争头目的震荡枪也按技能说明重新对齐。星际战士的救赎者无畏与入侵者战甲获得加强并新增“蔑视装甲”，连长被小幅削弱。死灵的幽灵保命下调、敢死队伤害降低但更准，多张地图的领地收入问题也修好了。\n\n修复和体验方面，官方修掉了部分显卡上死灵传送导致的闪退、技能冷却偏长、能重复招英雄或克坦碎片、兽人“哒哒哒！”战略不生效等问题；设置里新增遮挡单位显示轮廓、镜头加速、点小地图瞬移、锁定小地图旋转、窗口失焦静音等开关，还加了可选对局计时器。“漩涡”模式降低了获胜所需胜利点数，靠占点取胜更可行。涂装另外加了 100 多款星际战士贴花。\n\n以上均为官方公告明确列出的改动方向，具体数值以官方原文为准。\n\n来源：[Steam 官方公告：Patch 2](https://store.steampowered.com/news/app/2272360/view/1852363463730472)"
-  },
-  {
-   "slug": "army-upkeep-guide",
-   "title": "New guide: upkeep and army size",
-   "tag": "NEW GUIDE",
-   "date": "2026-12-17",
-   "summary": "Why the red Supply Cost figure matters more than stored resources when your army looks too small.",
-   "body": "Two of this week's busiest Steam threads asked the same question from different angles: why an opponent on fewer points can field a bigger army, and why adding more squads against Insane AI seems to make things worse. Our new guide answers the part we can answer responsibly.\n\n[Upkeep and army size](army-upkeep.html) starts with the red number in brackets beside your Requisition income — the army's per-minute Supply Cost — and shows why a squad keeps costing you after it is built. It gives four checks to run before you add another squad, and it separates community habits from confirmed rules. Claims about AI income bonuses and faction strength are deliberately left as claims, not printed as facts.\n\nRead it here: [Upkeep and army size](army-upkeep.html)"
-  },
-  {
-   "slug": "community-questions-series",
-   "title": "Four questions players keep asking",
-   "tag": "NEW GUIDES",
-   "date": "2026-12-14",
-   "summary": "Focus fire priority, auto-reinforce, retreat and veterans, and the pause question — answered without invented numbers.",
-   "body": "We spent time reading what players actually ask in forums, and wrote four guides around the questions that come up again and again. [What to target first](target-priority.html) gives a decision order for focus fire. [Auto-reinforce](auto-reinforce.html) explains why the handy setting quietly spends your resources. [Retreat and veteran squads](retreat-veterancy.html) shows why a squad that lives is worth more than one that fights to the end. [Can you pause and give orders?](tactical-pause.html) answers a question people search for constantly.\\n\\nAll four are original decision guidance built on the faction and unit information already on this site. They give no invented statistics and make no official balance claims — where something is player practice, it is labelled. Find them in the Player questions answered section on the [all guides page](guides.html)."
-  },
-  {
-   "slug": "army-building-series",
-   "title": "Build your army by job",
-   "tag": "NEW GUIDES",
-   "date": "2026-12-13",
-   "summary": "Three guides on army composition — the five roles, a four-step build loop, and when to switch.",
-   "body": "A new army-building series explains how to think about composition instead of copying a list. [The five jobs every army needs](army-roles.html) breaks a force down into the roles it has to cover. [How to build a balanced army](army-composition-guide.html) turns that into a four-step loop you can repeat. [When to change your composition](army-transitions.html) covers the signals that say your army has stopped fitting the game — and the reasons players switch too early.\n\nAll three are original decision frameworks built on the faction and unit information already on this site. They give no fixed build orders or exact timings, because those change with patches, and they are designed to work with the [army composition check](army-comp-check.html) tool. Find them in the new Army building section on the [all guides page](guides.html)."
-  },
-  {
-   "slug": "common-myths-series",
-   "title": "Five strategy myths, taken apart",
-   "tag": "NEW GUIDES",
-   "date": "2026-12-13",
-   "summary": "Why more units, more kills, turtling, expensive units and tier lists can all mislead you.",
-   "body": "A new myths series breaks down five things players commonly assume are true: [more units means a stronger army](myth-more-units.html), [more kills means you are winning](myth-kills.html), [turtling is good defence](myth-turtle.html), [expensive units are always better](myth-expensive.html), and [there is a best faction](myth-tier.html).\n\nEach guide takes the claim apart using the faction, unit and strategy information already on this site, and explains the decision that actually matters instead. No invented statistics, and no official balance conclusions — where something is player practice, it is labelled.\n\nStart with whichever one sounds most obviously true to you. That is usually the one worth reading. Find all five in the Common myths section on the [all guides page](guides.html)."
-  },
-  {
-   "slug": "unit-deep-dives-and-opening-flow",
-   "title": "Five new deep-dive guides",
-   "tag": "NEW GUIDES",
-   "date": "2026-12-13",
-   "summary": "Slugga Boyz, Tactical Squad, Immortals, Skitarii deep dives, plus a faction-neutral opening framework.",
-   "body": "Five new original guides are live. We take one flagship unit per faction apart in full — [Slugga Boyz](unit-slugga-boyz-deep-dive.html), [Tactical Squad](unit-tactical-squad-deep-dive.html), [Immortals](unit-immortals-deep-dive.html) and [Skitarii](unit-skitarii-deep-dive.html) — covering what each is for, when to build it, common mistakes and how to beat it.\n\nWe also added [the opening flow](opening-flow.html): four repeatable decisions that work for every faction. It deliberately gives no fixed build order or exact timings, because those change with patches — use the [build order planner](build-order-planner.html) to work out your own.\n\nAll five guides are original writing built on the faction and cost information already on this site. They describe roles and decision-making, not invented statistics. Find them in the Single-unit deep dives section on the [all guides page](guides.html)."
-  },
-  {
-   "slug": "matchup-reviews-series",
-   "title": "Three new matchup reviews",
-   "tag": "NEW GUIDES",
-   "date": "2026-12-13",
-   "summary": "Orks vs Space Marines, Orks vs Necrons and Space Marines vs Adeptus Mechanicus — three head-to-head breakdowns.",
-   "body": "We have added a matchup review series that breaks down the three most common head-to-heads: [Orks vs Space Marines](matchup-orks-vs-sm.html), [Orks vs Necrons](matchup-orks-vs-necrons.html) and [Space Marines vs Adeptus Mechanicus](matchup-sm-vs-admech.html).\n\nEach review explains the shape of the matchup, a plan for both sides, the turning points to watch and the mistakes players make on each faction. They are built on the faction and counter guides already on this site and describe decision-making and timing rather than invented balance numbers.\n\nFind all three in the new Matchup reviews section on the [all guides page](guides.html), or explore pairs interactively with the [matchup matrix](matchup-matrix.html)."
-  },
-  {
-   "slug": "campaign-tracker-live",
-   "title": "Track your campaign progress",
-   "tag": "SITE NEWS",
-   "date": "2026-12-12",
-   "summary": "A new checklist lets you mark each campaign milestone. Progress saves in your browser automatically.",
-   "body": "Our new [campaign progress tracker](campaign-tracker.html) lets you tick off each stage of the prologue and the four faction campaigns as you play. The percentage ring updates as you go, each campaign shows its own progress, and completing one turns it green.\n\nEverything is saved in your own browser — no account, nothing uploaded. Close the tab and come back later; your progress will be waiting. Clearing browser data resets it, and there is no sync because there is no account.\n\nOfficial task names per branch have not been published, so the tracker uses stage milestones rather than invented mission titles. Follow the [recommended campaign order](campaign.html) if you are not sure where to start."
-  },
-  {
-   "slug": "faction-quiz-live",
-   "title": "Find your faction with our new quiz",
-   "tag": "SITE NEWS",
-   "date": "2026-12-12",
-   "summary": "Five quick questions, a straight answer, and the right guide to read next — no sign-up needed.",
-   "body": "Picking a faction should be about how you like to play, not a tier list written for someone else. Our new [faction quiz](faction-quiz.html) asks five short questions about your style — how you open, how you handle losses, how much system complexity you enjoy — and matches you to Orks, Space Marines, Necrons or Adeptus Mechanicus.\n\nEach result comes with a short explanation, the one habit to watch out for, and three guides to read next. It takes about a minute and needs no account. If you want the longer version first, read the [faction picker](faction-picker.html)."
-  },
-  {
-   "slug": "pick-your-fight-guide",
-   "title": "New guide: picking your fights",
-   "tag": "NEW GUIDE",
-   "date": "2026-12-12",
-   "summary": "When to walk away from a capture point, and how to make the other player attack into you.",
-   "body": "This week's busiest Steam discussion was about Beast Snagga Boyz, but the most useful line in it was a question: why are you fighting them on their point? That question is the starting point for a new strategy guide.\n\nThe guide treats every engagement as a spending decision, gives three questions to ask before you commit, and collects the practical ways players make the other side attack into them — leave the point that is already lost, hit somewhere undefended, keep a covering squad, and save mobility for the counterattack. It also says plainly when you should take the bad fight anyway.\n\nAs always, habits and timing are labelled as community practice, and no balance numbers or unconfirmed units are claimed.\n\nRead it here: [Pick your fights](pick-your-fight.html)"
-  },
-  {
-   "slug": "melee-retreat-guide",
-   "title": "Melee control and retreat, explained",
-   "tag": "NEW GUIDE",
-   "date": "2026-12-12",
-   "summary": "A calm look at the most debated mechanic in the first week: why units delay retreat in melee, and what players are doing about it.",
-   "body": "The Combat Director is the most argued-about topic in the community right now. This guide separates what is confirmed from what is still being debated, and collects the practical workarounds players are actually using — retreat earlier, stagger orders and cover the pull-out.\n\nRead it here: [Melee control and retreat](melee-retreat.html)\n\nIf you have a clip that shows a unit ignoring a retreat order, the pinned support thread in the Steam discussions is the place to report it."
-  },
-  {
-   "slug": "six-new-original-guides",
-   "title": "Six new original guides are live",
-   "tag": "SITE NEWS",
-   "date": "2026-12-12",
-   "summary": "We added six practical guides written from verified information, with no invented numbers or copied tier lists.",
-   "body": "We have published six new guides on this site. They are original writing built on the official store pages, patch notes and published previews already referenced across our guides. No invented statistics, no copied tier lists.\n\n- [The Dawn of War IV glossary](glossary.html) translates the terms you hear in matches into plain English.\n- [Your first hour](first-hour.html) gives you a calm plan for the prologue and your first skirmishes.\n- [Campaign co-op explained](coop.html) answers the question people ask most: whose progress is saved?\n- [Which faction should you play?](faction-picker.html) helps you choose by play style instead of a made-up ranking.\n- [Graphics settings explained](performance-settings.html) separates published facts from personal FPS claims.\n- [How to read a battle](reading-the-battle.html) gives you a ten-second scan you can repeat all match.\n\nEvery page states when it was last checked and includes a short editorial note. If you spot something that needs correcting, leave a comment below — this site gets better when readers tell us what is unclear."
-  },
-  {
-   "slug": "comments-are-open",
-   "title": "Comments are open on every guide",
-   "tag": "SITE NEWS",
-   "date": "2026-12-12",
-   "summary": "You can now leave a comment at the bottom of any guide using a free GitHub account.",
-   "body": "Comments are now enabled on every guide page. They are stored as GitHub Issues through utterances, which means no database, no advertising tracker and no account system for us to maintain.\n\nYou need a free GitHub account to post. Sign in at the bottom of any guide, write your comment, and preview it before sending.\n\nA few ground rules: keep it about the guide, do not post spoilers without warning, and if you think a fact is wrong, say which patch or official source you are using. Corrections are welcome — guesses presented as facts are not."
-  },
-  {
-   "slug": "how-we-keep-this-site-accurate",
-   "title": "How we keep this site accurate",
-   "tag": "EDITORIAL",
-   "date": "2026-12-12",
-   "summary": "What counts as a source here, why we mark community practice, and what we do when a patch changes an old guide.",
-   "body": "This is an independent fan site. We do not have access to the game's internal data, so we do not publish numbers we cannot support.\n\n**What we use as sources:** official store pages, published patch notes, developer posts and previews that were available at launch. When a guide relies on one of those, we say so.\n\n**What we label as community practice:** advice about habits, retreat timing and how to read a battle. These are analysis, not official rules. You will see that label on the newer guides.\n\n**What we avoid:** exact damage or income figures presented as permanent facts, and tier lists that claim to be definitive. Patches change balance; a number that was true in December may be wrong next month.\n\n**When something changes:** the patch tracker records official changes, and affected guides are reviewed. If you find an outdated claim, tell us in the comments with the patch number and we will correct it.\n\nThat is the whole policy. It is deliberately boring, because a guide site is only useful when you can trust it."
-  },
-  {
-   "slug": "learning-path-live",
-   "date": "2026-12-12",
-   "tag": "SITE",
-   "title": "Follow the new step-by-step learning path",
-   "summary": "Brand new to Dawn of War IV? Our six-stage path takes you from your first hour to your first multiplayer match, linking the right guide at the right time.",
-   "body": "We added a **learning path** that puts every guide in the order that actually helps. It has six short stages:\n\n1. First steps\n2. Play the campaign\n3. Choose a faction\n4. Build a solid economy\n5. Learn to read the battle\n6. Play against people and fix problems\n\nStart at [the learning path](learning-path.html) or jump to the stage you are stuck on. Every guide is still written in plain English, with no invented numbers."
-  },
-  {
-   "slug": "four-new-strategy-guides",
-   "date": "2026-12-12",
-   "tag": "GUIDES",
-   "title": "Four new guides: economy, scouting, army control and multiplayer",
-   "summary": "Four original guides are now live, covering the habits that quietly decide most matches rather than flashy tricks.",
-   "body": "Four new original guides went live today:\n\n- **Economy habits that win games** — keep production running, spend before you save, expand where you can hold.\n- **Scouting and the minimap** — what to look for, and what each clue means.\n- **Army control and control groups** — multi-tasking without fast hands.\n- **From campaign to multiplayer** — a calm plan for your first matches against people.\n\nAll four focus on habits and decision-making rather than exact numbers, so they stay useful across patches. They are linked from [the learning path](learning-path.html) and the [full index](guides.html)."
-  },
-  {
-   "slug": "six-faction-and-mode-guides",
-   "date": "2026-12-12",
-   "tag": "GUIDES",
-   "title": "Six new guides: every faction, Last Stand and skirmish practice",
-   "summary": "Deep guides for playing Orks, Space Marines, Necrons and Adeptus Mechanicus, plus an honest Last Stand overview and how to practise with skirmish.",
-   "body": "Six new guides are live, covering the questions we get asked most:\n\n- **How to play Orks** — spend less, replace faster, keep the pressure on.\n- **How to play Space Marines** — fewer, expensive units and patient positioning.\n- **How to play Necrons** — build the Power Matrix and let time work for you.\n- **How to play Adeptus Mechanicus** — fight inside your network, not outside it.\n- **Last Stand mode** — what is officially confirmed, what is not, and how to prepare.\n- **Skirmish setup and practice** — one focused job per match, and when you are ready for multiplayer.\n\nWhere official details are not published, we say so rather than guess. All six are linked from the [learning path](learning-path.html) and the [full index](guides.html)."
-  },
-  {
-   "slug": "units-reviews-campaign-tips",
-   "date": "2026-12-12",
-   "tag": "GUIDES",
-   "title": "Unit guides, match reviews and campaign stage tips",
-   "summary": "Twelve new guides: one per faction's units, three common match situations reviewed, and stage-by-stage campaign tips for all five parts of the story.",
-   "body": "Twelve new guides went live today, covering three things players ask about most:\n\n**Unit guides** — what each Ork, Space Marine, Necron and Adeptus Mechanicus unit is actually for, using the relative costs already published on our unit costs page.\n\n**Match reviews** — three common losing situations explained: recovering from an early rush, when time favours your opponent, and the capture-point tug of war. Each is a teaching example, not a real match.\n\n**Campaign stage tips** — guidance for the prologue, the Ork, Mechanicus and Necron campaigns, and the Space Marine finale.\n\nOn the campaign pages we deliberately avoid listing individual mission names: those are not confirmed in the sources we cite, so we give stage-wide guidance instead of inventing a walkthrough. All twelve are linked from the [learning path](learning-path.html) and the [full index](guides.html)."
-  },
-  {
-   "slug": "two-new-counter-guides",
-   "title": "Two new counter guides: Space Marines and Mechanicus",
-   "tag": "NEW GUIDES",
-   "date": "2026-12-12",
-   "summary": "The four-faction counter set is complete. Learn how to beat Space Marines and Adeptus Mechanicus.",
-   "body": "Our counter series now covers all four factions. [How to beat Space Marines](beat-space-marines.html) explains why you should refuse their slow, decisive fight - pressure early, make a small expensive army defend several places, and trade steadily. [How to beat Adeptus Mechanicus](beat-admech.html) is all about position: never fight inside their Noosphere Network, use speed to hit undefended points, and break the connected buildings that make their units strong.\n\nBoth guides are written from verified faction and unit information, with a counter plan for every faction and a short FAQ. Together with [how to beat Necrons](beat-necrons.html) and [how to counter the Ork rush](ork-rush.html), you now have an answer for every matchup."
-  },
-  {
-   "slug": "2026-12-12-youtooz-figurines-giveaway",
-   "title": "官方抽奖：送出 10 套 Youtooz 手办",
-   "tag": "NEWS",
-   "date": "2026-12-12",
-   "summary": "Deep Silver 官方宣布订阅新闻邮件即有机会赢取一套四阵营 Youtooz 手办，共 10 个名额。",
-   "body": "Deep Silver 官方发布了一条抽奖公告：他们和手办品牌 Youtooz 合作，准备送出 10 套《战锤 40K：战争黎明 IV》的完整手办套装，每套包含四个阵营的角色。\n\n参加方式很简单：去官网订阅《战争黎明 IV》的邮件通讯，就有机会被抽中；已经订阅过的玩家会自动参与，不用重复报名。活动截止到 2027 年 1 月 31 日 23:59（格林尼治时间），截止后会从符合条件的订阅者中抽出 10 位中奖者。\n\n有两点要留意：部分地区可能不提供寄送，具体限制以官方条款为准；这只是一次庆祝抽奖，不是补丁，游戏内容和平衡没有任何改动。想看原文和完整条款，请看下面的来源链接。\n\n来源：[Deep Silver 官方公告](https://www.deepsilver.com/games/dawn-of-war-iv/news/win-a-set-of-dawn-of-war-iv-youtooz-figurines)"
-  },
-  {
-   "slug": "beat-orks-guide",
-   "title": "新攻略：怎么打兽人",
-   "tag": "NEW GUIDE",
-   "date": "2026-12-13",
-   "summary": "四阵营克制系列补齐——怎么打兽人：赢交换、别追兵、按阵营给方案。",
-   "body": "四阵营克制攻略补齐了最后一块：[How to beat Orks](beat-orks.html)。\n\n核心不是拼数量——你永远拼不过最便宜的军队。真正的答案是**赢交换**：别追着 Slugga Boyz 满地图跑，用远程和精英惩罚冒进的 cheap infantry，趁 Nobz 还没出来就结束战斗。文章按四个阵营分别给了应对方案，也和其他三篇克制攻略互链。"
-  },
-  {
-   "slug": "base-trade-decisions",
-   "title": "新攻略：基地互拆时怎么选",
-   "tag": "NEW GUIDE",
-   "date": "2026-12-14",
-   "summary": "本周 Steam 最热的基地速攻争论：什么时候守家、什么时候换家、什么时候继续按自己的计划打。",
-   "body": "新文章：[Base trade: when to defend your HQ and when to race theirs](base-trade-decisions.html)。\n\n起点是本周一条 30 多条回复的热帖：玩家抱怨赢了战斗、控了地图，最后却被直捣基地。文章不站队、不编数值，只给一套判断方法——先看对方主力在哪、自己的生产还在不在、打过去到底能换来什么，再决定守、换还是继续打。反复用单个小队救场、边看基地边停产，才是这种局最常见的输法；处理办法接着我们的[早期速攻恢复指南](recovery-rush.html)和[选择交战](pick-your-fight.html)。关于加血、加护甲的提议只是玩家建议，正式改动请看补丁追踪。"
-  },
-  {
-   "slug": "community-watch-launch",
-   "title": "新栏目：Community Watch",
-   "tag": "COMMUNITY WATCH",
-   "date": "2026-12-15",
-   "summary": "每周一档：把 Steam 上真实在吵的事，变成能回答问题的攻略。",
-   "body": "新栏目上线：[Community Watch — week of 14 December 2026](community-watch.html)。\n\n第一期覆盖五个真实话题：基地互拆、Necron 滚雪球的争论、战役存档覆盖、3v3 AI 和更新后崩溃。做法是只写能负责任地说的内容——玩家给的数字当 claims 处理，官方没确认的一律不宣称，每条都配上真正回答问题的站内指南。以后每周一更新，也在首页顶部和 [RSS feed](feed.xml) 里放出。想让我们回答什么，直接在文章评论区留具体问题。"
-  },
-  {
-   "slug": "my-corner",
-   "title": "新工具：My corner",
-   "tag": "NEW TOOL",
-   "date": "2026-12-15",
-   "summary": "把你的阵营选择、战役进度和开局清单收在一页，全部只存在你自己浏览器里。",
-   "body": "新工具：[My corner](my-corner.html)。\n\n它把站点里三个工具留下的本地记录汇总起来：阵营小测的结果、战役追踪的勾选、开局清单的完成项和备注。打开就能看到\"你选了什么、打到哪了、开局练到哪一步\"。不登录、不上传、不跨设备同步——这样才不需要碰你的个人数据。阵营小测现在也会记住你的结果，下次打开就有。想从头开始，去对应的工具页继续改就行。"
-  }
- ]
+  "posts": [
+    {
+      "slug": "printable-cheat-sheet",
+      "title": "New tool page: one printable cheat sheet",
+      "tag": "NEW GUIDE",
+      "date": "2027-01-02",
+      "summary": "把开局、经济、撤退、占点四个习惯做成一张可打印的速查页（Ctrl/Cmd+P 直接出干净版式），每节链到完整指南，尾部串上配装检查、单位查找器等工具。",
+      "body": "新页面：[One printable cheat sheet](cheat-sheet.html) + 自制图卡 [assets/cheat-sheet.svg](assets/cheat-sheet.svg)。四个最常翻车的习惯（开局、经济、撤退、占点）一页打完，打印时自动隐藏导航与屏幕元素；每节链接到 opening-flow、economy-habits、melee-retreat、pick-your-fight 完整指南，并串到 army-comp-check / unit-finder / my-corner 工具。"
+    },
+    {
+      "slug": "blurry-graphics-sharpness-guide",
+      "title": "New guide: why does Dawn of War IV look blurry with upscaling and AA off?",
+      "tag": "NEW GUIDE",
+      "date": "2027-01-02",
+      "summary": "依据 Steam 讨论串《Game looks blurry》（1–2 日，2 回复）：楼主关闭 upscaling 与 AA 后仍觉得模糊，怀疑强制 TAA；回复指向 Texture Quality（社区 WikiTactics 称中/低画质单位贴图为半尺寸/四分之一）与独立的 Motion Blur 开关，楼主反馈关闭动态模糊与 AA 后画面变清晰。全部标社区报告，未确认强制 TAA，无官方数值。",
+      "body": "新文章：[Why does Dawn of War IV look blurry with upscaling and AA off?](blurry-graphics-sharpness.html) + 自制图卡 [assets/blurry-graphics-sharpness.svg](assets/blurry-graphics-sharpness.svg)。给出分辨率/显示缩放→Texture Quality→Motion Blur 的五步排查，明确区分帧率优化与画质清晰度，不把玩家猜测写成官方 bug。"
+    },
+    {
+      "slug": "admech-vs-scarabs-early-game-guide",
+      "title": "New guide: how do I stop Necron Scarabs from tying up my AdMech squads early?",
+      "tag": "NEW GUIDE",
+      "date": "2027-01-02",
+      "summary": "依据 Steam 讨论串《AdMech vs scarabs in early game?》（1–2 日，3 回复）：vs AI 玩家称 Scarabs 早期缠住 Vanguards/Rangers、来不及出 Ruststalkers 或升科技；回复建议集中 Vanguard 火力，或参考社区 WikiTactics 先出 Kataphron Breachers（约 1:25、对 Scarabs 约 31 秒 squad vs squad）。上述时间/结果均标社区说法，不作官方数值与阵营强弱结论。",
+      "body": "新文章：[How do I stop Necron Scarabs from tying up my AdMech squads early?](admech-vs-scarabs-early-game.html) + 自制图卡 [assets/admech-vs-scarabs-early-game.svg](assets/admech-vs-scarabs-early-game.svg)。把问题拆成被缠住、兵力不足、科技来不及三件事，给出决策表与五步核查，保持阵营中立。"
+    },
+    {
+      "slug": "which-ork-leaders-can-attach-guide",
+      "title": "New guide: why can't I attach Weirdboys and Mekboys to Ork squads?",
+      "tag": "NEW GUIDE",
+      "date": "2027-01-01",
+      "summary": "依据 Steam 讨论串《Why can't I attach weirdboys and mechboys to squads?》（5 回复）与社区 WikiTactics 附加表：仅队长单位可加入小队，兽人可附加列表为 Warboss、Beastboss、Beastboss on Squigosaur（限 Squighog Boyz）与战役 Buzzsnap，Wurrboy/Mekboy 不可；机械教 Cybersmith 可附加作反例。全部标社区实测，无官方表格。",
+      "body": "新文章：[Why can't I attach Weirdboys and Mekboys to Ork squads?](which-ork-leaders-can-attach.html) + 自制图卡 [assets/which-ork-leaders-can-attach.svg](assets/which-ork-leaders-can-attach.svg)。解释名称混用（Weirdboy/Wurrboy、Mekboy/Mechboy）、战役副官误认、玩家间的 lore 争论不下定论，给五步核查清单与对照表；不编 mechanic、不做强度结论。内链 units-orks.html、play-orks.html、army-control.html、passive-stance-hold-position.html。"
+    },
+    {
+      "slug": "passive-stance-hold-position-guide",
+      "title": "New guide: is there a Hold Position button, and why do units on Passive still chase?",
+      "tag": "NEW GUIDE",
+      "date": "2027-01-01",
+      "summary": "依据 Steam 讨论串《Please add \"Hold Position\" button.》（10 回复）与《A question about infiltrators.》（8 回复）：玩家指出 Passive 位于单位卡右下防御模式处，仍会自动开火、有时仍会追击，无已确认 hold-fire 开关；M 键与 50/70 射程视野数字均标单人玩家报告，不作官方数值。",
+      "body": "新文章：[Is there a Hold Position button, and why do units on Passive still chase?](passive-stance-hold-position.html) + 自制图卡 [assets/passive-stance-hold-position.svg](assets/passive-stance-hold-position.svg)。整理 Passive 与旧作含义差异、Infiltrator 侦察场景、玩家报告对照表与五步实操检查（确认图标、低风险测试、Stop+重定位、撤退线、带回放反馈）；第三方 Mod 明确标为非官方。内链 army-control.html、hotkeys-and-controls.html、melee-retreat.html、retreat-veterancy.html、which-ork-leaders-can-attach.html。"
+    },
+    {
+      "slug": "friendly-ai-power-nodes-guide",
+      "title": "New guide: why does my AI teammate take power nodes and never build them up?",
+      "tag": "NEW GUIDE",
+      "date": "2026-12-31",
+      "summary": "依据 12-31 仍活跃的 Steam 帖《Friendly ai takes power nodes and never builds them up》（4 回复）与《AI Cheating is 1990s level Design》（45 回复）：玩家报告友方 AI 占点后不升级，资源分成导致负收入仅为单人说法；站内已核实占点与升级流程，AI 加成无官方数据。",
+      "body": "新文章：[Why does my AI teammate take power nodes and never build them up?](friendly-ai-power-nodes.html) + 自制图卡 [assets/friendly-ai-power-nodes.svg](assets/friendly-ai-power-nodes.svg)。区分「占点 +15 Power/min 的小额收入」与「造阵营发电机才是真收入」，给六步实操清单与三类抱怨拆分表；Patch 2 修兽人 AI 不招 Mekgun、18 日开发更新列单位行为为重点均注明出处，不把 500% 当事实。内链 resources-explained.html、team-game-basics.html、insane-ai-opening.html、skirmish-setup.html、community-watch.html。"
+    },
+    {
+      "slug": "convergence-of-dominion-last-stand-guide",
+      "title": "New guide: does Convergence of Dominion do anything in Last Stand?",
+      "tag": "NEW GUIDE",
+      "date": "2026-12-31",
+      "summary": "依据 12-31 Steam 帖《What is the point of Convergence of Dominion in Last Stand?》（0 回复）：玩家贴出装备提示「伤害 +0%、治疗 +0%、增援速度 -20%」，并困惑于负号与「快 20%」的说法；全站无官方 Last Stand 道具数据库，不下 bug 或强度定论。",
+      "body": "新文章：[Does Convergence of Dominion do anything in Last Stand?](convergence-of-dominion-last-stand.html) + 自制图卡 [assets/convergence-of-dominion-last-stand.svg](assets/convergence-of-dominion-last-stand.svg)。原样引用玩家提示并指出符号歧义，区分 Last Stand 装备与 resources-explained.html 中同名的死灵矩阵建筑，给四步自查与截图回报流程；不臆造增援秒数、不宣称隐藏倍率。内链 last-stand-loadout.html、last-stand-wave-16-items.html、last-stand.html、resources-explained.html、community-watch.html。"
+    },
+    {
+      "slug": "flamers-cover-garrisons-guide",
+      "title": "New guide: why do my flamers feel useless, and when should I bring them?",
+      "tag": "NEW GUIDE",
+      "date": "2026-12-30",
+      "summary": "依据 12-28 Steam 帖《Flamers ; how do they work?》与社区 WikiTactics 掩体机制页：火焰覆盖小队内每个模型、可挖出掩体与驻守建筑内的敌人，但射程短；文中百分比明确标为社区说法，不做官方数值定论。",
+      "body": "新文章：[Why do my flamers feel useless, and when should I bring them?](flamers-cover-garrisons.html) + 自制图卡 [assets/flamers-cover-garrisons.svg](assets/flamers-cover-garrisons.svg)。区分方向性掩体、全向驻守建筑与开阔地三类场景，给开火前四项核查与「别做什么」清单；坦承第三方 Wiki 百分比非官方数据，也不对载具/建筑伤害下定论。内链 beginner-tips.html、target-priority.html、unit-finder.html、what-is-a-unit-good-against.html、community-watch.html。"
+    },
+    {
+      "slug": "replays-and-pings-guide",
+      "title": "New guide: can I watch a replay or ping the map after a match?",
+      "tag": "NEW GUIDE",
+      "date": "2026-12-30",
+      "summary": "依据 12-27 Steam 帖《How to》与 12-28《Pings on the battlefield》，对照 12-18 官方 Development Update 原文：回放、观战与多人信号标记均列为 2027 年开年数月计划，无具体日期；当前无回放查看器与对手等级查询。",
+      "body": "新文章：[Can I watch a replay or ping the map after a Dawn of War IV match?](replays-and-pings.html) + 自制图卡 [assets/replays-and-pings.svg](assets/replays-and-pings.svg)。表格逐项区分「当前状态」与「官方已宣布」，原样引用 18 December 官方措辞与窗口，不臆造上线日期；给出用六问复盘、本地笔记与队伍文字沟通替代的当下做法，不把第三方统计站当官方等级查询。内链 replay-review.html、team-game-basics.html、my-corner.html、fixes.html、patches.html、read-faction-win-rates.html、community-watch.html。"
+    },
+    {
+      "slug": "share-army-scheme-guide",
+      "title": "New guide: how do I share my custom army paint scheme with a friend?",
+      "tag": "NEW GUIDE",
+      "date": "2026-12-29",
+      "summary": "依据 12-29 Steam 帖《How to share custom army so others can use it?》与 DoW4 Painter FAQ：先保存方案→Create Scheme Code→复制六位码→对方 Redeem Scheme Code；区分涂装码与军队编成，注明区分大小写、战役用阵营默认配色。",
+      "body": "新文章：[How do I share my custom army paint scheme with a friend?](share-army-scheme.html) + 自制图卡 [assets/share-army-scheme.svg](assets/share-army-scheme.svg)。四步创建/兑换流程、常见失灵排查表（大小写敏感、未保存、旧版本、战役不生效、Painter Demo 继承）与「别做什么」清单；全部 UI 措辞与六位码格式标注社区来源，不冒充官方手册，也不把涂装码写成军队列表码。内链 factions.html、unit-finder.html、skirmish-setup.html、last-stand.html、mods-and-workshop.html、community-watch.html。"
+    },
+    {
+      "slug": "muster-the-army-achievement-guide",
+      "title": "New guide: does the 5,000-unit achievement count across matches?",
+      "tag": "NEW GUIDE",
+      "date": "2026-12-29",
+      "summary": "依据 12-27 Steam 帖《how long did it take you to get produce 5000 units achievements?》：Muster The Army 与 A Great Dynasty 均为跨局累计（100,000m² 而非 1,000k），与单图 Dominion Reclaimed 区分；阶梯数值标社区整理，耗时全标玩家报告。",
+      "body": "新文章：[Does the 5,000-unit achievement count across matches, and what about the territory one?](muster-the-army-achievement.html) + 自制图卡 [assets/muster-the-army-achievement.svg](assets/muster-the-army-achievement.svg)。逐字引用 Steam 成就描述，社区 WikiTactics / game.wiki 的 400/850/2,000/5,000 与 1,000/5,000/50,000/100,000m² 四阶表明确标为非官方核对点；5 天达成、单局 2–3 小时与约 1% 面积均标玩家说法，不把 0.1% 解锁率当阵营强度结论。内链 achievement-badge-tiers.html、play-necrons.html、community-watch.html。"
+    },
+    {
+      "slug": "last-stand-loadout-guide",
+      "title": "New reference: the five Last Stand loadout slots, explained",
+      "tag": "NEW GUIDE",
+      "date": "2026-12-29",
+      "summary": "首屏五槽速查表（Weaponry / Armour / Wargear / Command Items / Companion Units），按 GameRant 12 月实机截图命名；只教读面板与决策顺序，不抄配装、不编数值、不做强度榜，附 wave 16 克隆检查。",
+      "body": "新文章：[Last Stand loadout slots explained](last-stand-loadout.html) + 自制图卡 [assets/last-stand-loadout.svg](assets/last-stand-loadout.svg)。首屏五槽决策表，逐槽说明职责与游戏内核对项；强调 Command Items 可能是全队共享被动，并提示 12-26 Steam 线程报告的 wave 16 克隆继承装备现象，给出「记配装→看克隆→复查 17 波」四步自查。不列具体装备数值、不做 best build。内链 [last-stand.html](last-stand.html)、[last-stand-commanders.html](last-stand-commanders.html)、[last-stand-wave-16-items.html](last-stand-wave-16-items.html)，并附 3 条带日期的 GameRant 示例出处供读者自行对照。"
+    },
+    {
+      "slug": "last-stand-commanders-roster",
+      "title": "New roster: which commanders appear in Last Stand reporting?",
+      "tag": "NEW GUIDE",
+      "date": "2026-12-29",
+      "summary": "按 A–Z 列出 12 月有日期报道中出现的 5 位 Last Stand 指挥官（Captain / Chaplain / Chronomancer / Technoarcheologist / Warboss），标注出处与待核实项，不复刻任何梯队排名。",
+      "body": "新文章：[Which commanders are playable in Dawn of War IV Last Stand?](last-stand-commanders.html)。名字出自 GameRant 2026-12-03 Last Stand 指挥官报道，Technoarcheologist 另见本站 12-26 Steam 线程；按字母序展示阵营、报道所述职责与游戏内待核实项，明确声明不是官方完整名单、不引用其排名与装备数值，并给「先看队友缺什么→只解决一类失败→读配装面板→查 wave 16」四步选型法。文末固定 3 条同簇互链：[last-stand-loadout.html](last-stand-loadout.html)、[last-stand-wave-16-items.html](last-stand-wave-16-items.html)、[last-stand.html](last-stand.html)。"
+    },
+    {
+      "slug": "system-requirements-guide",
+      "title": "New guide: what are Dawn of War IV's official system requirements?",
+      "tag": "NEW GUIDE",
+      "date": "2026-12-29",
+      "summary": "逐字照录 Steam 官方最低/推荐配置（16GB vs 32GB、>6GB vs >8GB VRAM、125GB SSD/NVMe），附 4 步自查与性能页分流表，不做帧率承诺。",
+      "body": "新文章：[What are Dawn of War IV's official system requirements?](system-requirements.html)。\n\n首屏速查表逐字照录 Steam 商店 app 2272360 的官方 pc_requirements（核对 2026-12-29）：最低 64-bit Windows 11 / Intel Core i5-10600K 或 AMD Ryzen 5 2600X / 16 GB RAM / GTX 1660 或 RadeonRX 5700 (>6GB VRAM) / 125 GB SSD 可用空间；推荐 i7-12700 或 Ryzen 5 7600X / 32 GB RAM / RTX 3060 Ti 或 Radeon RX 9060 (>8GB VRAM) / 125 GB NVMe SSD。强调 >6GB/>8GB 是「大于」而非「至少」、125GB 是可用空间；4 步自查与性能页分流表均标 community practice，不给任何 FPS 数值。内链 [is-16gb-ram-enough.html](is-16gb-ram-enough.html)、[performance-settings.html](performance-settings.html)、[frame-drops-model-quality.html](frame-drops-model-quality.html)、[fixes.html](fixes.html)、[patches.html](patches.html)。"
+    },
+    {
+      "slug": "hotkeys-and-controls-guide",
+      "title": "New guide: where do I find Dawn of War IV's hotkeys, and can I rebind them?",
+      "tag": "NEW GUIDE",
+      "date": "2026-12-29",
+      "summary": "游戏内 Options → Controls 是绑定真相来源；给首屏速查表、4 步安全改键与冲突排查，不编造默认键位。",
+      "body": "新文章：[Where do I find Dawn of War IV's hotkeys, and can I rebind them?](hotkeys-and-controls.html)。\n\n按 GameRant 式「首屏速查表 + 可执行步骤」写：先给『想做什么 / 去哪查 / 查什么』表格，再说明为什么站内不转载默认键位表（核对过的 Steam 商店页、FAQ 与 Patch 2 说明均未发布逐键默认表），随后给出 4 步安全改键法（记录初始状态 → 按用途分组改 → 查重复绑定 → 遭遇战实测并重启确认）与三类失灵排查。所有菜单路径与改键步骤标注 community practice，未列任何未经核实的具体按键。内链 [army-control.html](army-control.html)、[tactical-pause.html](tactical-pause.html)、[coop-unit-control.html](coop-unit-control.html)、[fixes.html](fixes.html)、[glossary.html](glossary.html)、[community-watch.html](community-watch.html)。"
+    },
+    {
+      "slug": "mods-and-workshop-guide",
+      "title": "New guide: does Dawn of War IV have mods or a Steam Workshop?",
+      "tag": "NEW GUIDE",
+      "date": "2026-12-29",
+      "summary": "逐字核对 12-18 开发更新中的 Mission Editor 与 12-23 年终信，区分官方已确认与 12-22 Steam 帖的社区 mod 说法。",
+      "body": "新文章：[Does Dawn of War IV have mods or a Steam Workshop?](mods-and-workshop.html)。\n\n首屏速查表把「Workshop / SDK / 社区 mod / 赛前调整」分成『官方说到 29 Dec 2026』与『尚未确认』两栏。官方原文逐字引用 12 月 18 日 Development Update 的『Beyond Crusade Mode, there's plenty more free content to look forward to throughout the year, including new playable Commanders for Last Stand and Crusade, additional Map Packs and the Mission Editor』，并核对 12 月 23 日年终信列出的 2027 年初功能（Multiplayer Pings、Replays & Spectator Mode、首个免费 Map Pack）——两者均未宣布 Steam Workshop 或 SDK。12 月 22 日 Steam 讨论帖 «State of modding?»（https://steamcommunity.com/app/2272360/discussions/0/239417775658990198/）中关于 Nexus Mods 与 DLL 加载器的说法全部标为 community report，不推荐具体 mod、不给安装教程；末尾给 4 条核查与备份步骤（community practice）。内链 [patches.html](patches.html)、[community-watch.html](community-watch.html)、[skirmish-setup.html](skirmish-setup.html)、[fixes.html](fixes.html)、[glossary.html](glossary.html)、[about.html](about.html)。"
+    },
+    {
+      "slug": "what-is-a-unit-good-against-guide",
+      "title": "New guide: what is a unit good against? Reading Dawn of War IV's unit info",
+      "tag": "NEW GUIDE",
+      "date": "2026-12-28",
+      "summary": "Steam 帖列出单位面板没写的战斗数值；官方年产信承认玩家想要更多数字，新年重审补丁说明披露方式；附 5 步自制自测法。",
+      "body": "新文章：[What is a unit good against? Reading the unit info Dawn of War IV gives you](what-is-a-unit-good-against.html)。\n\n依据 12 月 28 日 Steam 讨论帖 «Lack of combat info for units»（https://steamcommunity.com/app/2272360/discussions/0/239418299899752027/，楼主列明面板只给 HP、护甲、武器 AP、对轻/重/载具/建筑的伤害，却没有近战与远程的拆分、精确射程、抗性与无敌豁免的百分比），以及 KING Art 12 月 23 日年终公告 «A Message from the KING Art Team»（原文：很多玩家希望补丁说明写出「actual stats and numerical values」，官方解释单项数值不能说明全部，并称新年会「revisiting our approach」；文章明确指出这只针对补丁说明，不是承诺改提示框）。文章逐条标注哪些是发帖人对界面的描述、哪些是官方补丁说明用词（Patch 2 的 Reduced HP / Reduced Armour / Added an Invulnerable Save / 伤害对载具与建筑等），不给任何百分比，并给出 5 步单人遭遇战自测法（同一小队打三种目标、两种距离、移动射击、每次只改一件事）。内链 [target-priority.html](target-priority.html)、[unit-costs.html](unit-costs.html)、[unit-finder.html](unit-finder.html)、[reading-the-battle.html](reading-the-battle.html)、[glossary.html](glossary.html)、[patches.html](patches.html)、[community-watch.html](community-watch.html)，配自制图卡 assets/what-is-a-unit-good-against.svg。"
+    },
+    {
+      "slug": "frame-drops-model-quality-guide",
+      "title": "New guide: why does Dawn of War IV drop frames on a good GPU?",
+      "tag": "NEW GUIDE",
+      "date": "2026-12-28",
+      "summary": "RTX 5070 Ti 玩家实测：模型质量从 Extreme 降到 High 对帧数帮助最大；附单变量 15 分钟测试法与「6 核」说法的真伪标注。",
+      "body": "新文章：[Why does Dawn of War IV drop frames on a good GPU?](frame-drops-model-quality.html)。\n\n依据 12 月 28 日 Steam 讨论帖 «FYI if you're getting massive frame-rate drops, try this»（https://steamcommunity.com/app/2272360/discussions/0/239418299899749960/，约 2 小时前发布、6 条回复），以及同日同晨两帖 «Performance issues»、«Almost unplayable due to extremely low frames»：楼主在 RTX 5070 Ti 上实测把模型质量从 Extreme 调到 High 对帧数影响最大；回复称关闭「Cinematic Quality models」约多 2–4 FPS、把 Post Processing 调 Low 可减少随机卡顿，并称游戏只用到 CPU 前 6 个核心（该说法文章明确标为玩家推测，官方未公布线程占用数据）。文章按「设置—玩家报告—何时试」对照表列出模型质量、电影级模型质量、后处理、DLSS/FSR 与外置帧率上限，给出 15 分钟单变量测试流程（固定场景→记基线→只改一项→复测→用 720p/50% 渲染比例分辨 CPU 还是 GPU 瓶颈），全部收益均标为玩家单机实测而非官方基准；并说明此前站内分析（Unity+DX11、CPU 受限）与官方补丁未发布逐项设置跑分。内链 [fixes.html](fixes.html)、[performance-settings.html](performance-settings.html)、[is-16gb-ram-enough.html](is-16gb-ram-enough.html)、[patch-day-checklist.html](patch-day-checklist.html)，配自制图卡 assets/frame-drops-model-quality.svg。"
+    },
+    {
+      "slug": "do-i-need-to-play-dow1-before-dow4-guide",
+      "title": "New guide: do I need to play Dawn of War I or II before Dawn of War IV?",
+      "tag": "NEW GUIDE",
+      "date": "2026-12-28",
+      "summary": "Steam 高赞回复：不用补前三作，DoW IV 战役会重讲要点；想补背景首选 DoW II，DoW III 可跳过——全标为玩家观点。",
+      "body": "新文章：[Do I need to play Dawn of War I or II before Dawn of War IV?](do-i-need-to-play-dow1-before-dow4.html)。\n\n依据 12 月 27 日 Steam 讨论帖 «Do I need to play the first Dawn of War before this one?»（https://steamcommunity.com/app/2272360/discussions/0/239418052918363971/，27 日发布、28 日晨仍活跃）：楼主问连续性和剧情会不会跟不上，高赞回复明确说不需要，DoW IV 战役把要点重讲了一遍，另一回复称游戏会给足血鸦与这颗星球的来龙去脉；有玩家认为 DoW I 本身叙事少，有人推荐 DoW II 作为补血鸦角色背景的可选前作；长回复称两代之间血鸦的处境主要写在游戏外的书与百科里。文章把「哪作值得补、DoW III 可跳过」全部标为玩家观点而非 KING Art 官方说法，不做结局剧透、不涉及未官宣内容，给出 20 分钟无剧透补习清单与「别把三作当必修作业」提醒。内链 [veterans-to-dow4.html](veterans-to-dow4.html)、[campaign.html](campaign.html)、[first-hour.html](first-hour.html)、[bad-at-rts-should-i-buy.html](bad-at-rts-should-i-buy.html)、[editions.html](editions.html)，配自制图卡 assets/do-i-need-to-play-dow1-before-dow4.svg。"
+    },
+    {
+      "slug": "dead-units-keep-fighting-guide",
+      "title": "New guide: why do dead units keep fighting in melee?",
+      "tag": "NEW GUIDE",
+      "date": "2026-12-27",
+      "summary": "0 血近战单位还在挥刀甚至追击撤退小队，Steam 玩家称其为动画锁死；文章区分它与近战缠住，给出可尝试的订单顺序与报错方式。",
+      "body": "新文章：[Why do dead units keep fighting in melee?](dead-units-keep-fighting.html)。\n\n依据 12 月 23 日 Steam 帖 «Bug: Dead Invincible Units»（https://steamcommunity.com/app/2272360/discussions/0/239417775659120152/，4 条回复，24 日仍活跃）与 «forced melee sync needs to go»（https://steamcommunity.com/app/2272360/discussions/0/239417775659078067/，39 条回复）：楼主称近战单位 0 HP 仍继续战斗、切换目标并跟随撤退，截图显示同一模型追出一段距离；回复者把这种现象叫 animation-lock bug，建议按撤退或给移动指令，但楼主实测撤退后仍锁住很久。另有玩家报告战役中两只 0 HP 单模型 Necron Lychguard 拖住远程小队整场。文章明确区分「活单位被近战故意缠住」（玩家说法，教程是否覆盖未官宣）与「0 HP 仍行动」（玩家报告的动画锁死，官方未确认），给出直接移动指令、击退/接应、按血条与模型数核对、带截图走置顶官方支持帖的逐项清单，全部标为 community practice，不引用论坛数值与强度结论。内链 [melee-retreat.html](melee-retreat.html)、[coop-unit-control.html](coop-unit-control.html)、[fixes.html](fixes.html)。"
+    },
+    {
+      "slug": "campaign-spawn-triggers-guide",
+      "title": "New guide: why does the campaign spawn another enemy wave every time I push forward?",
+      "tag": "NEW GUIDE",
+      "date": "2026-12-27",
+      "summary": "Standard 难度被大股敌军反复压垮？Steam 实战帖指向推进过快触发增援波，文章给出先做支线、边缘试探、拉回再打的核查清单。",
+      "body": "新文章：[Why does the campaign spawn another enemy wave every time I push forward?](campaign-spawn-triggers.html)。\n\n依据 12 月 26 日 Steam 帖 «The campaign is too hard and I don't understand what i'm doing wrong»（https://steamcommunity.com/app/2272360/discussions/0/239418052918274986/，6 条回复）：通关过前两代的玩家在 Standard 难度打 Adeptus Mechanicus 战役，开局攒资源与建筑后便被多线大 army 压垮，最后跳过最后两关。回复中有玩家称推进过快会触发额外刷兵事件，建议先在边缘试探、引出一波再撤退，等增援部队散开后重新接战；另有支线顺序、提前布置掩体/炮台/护盾发生器、用破甲手段应付重甲，以及「炮台撑不住」的反面反馈。文章把所有刷兵机制与做法标为玩家经验与 community practice，KING Art 未公布任务脚本或刷兵时间，不复述论坛里的阵营强弱结论，不剧透具体关卡，附症状—核查对照表与难度调整建议。内链 [campaign-tips-admech.html](campaign-tips-admech.html)、[campaign-difficulty-check.html](campaign-difficulty-check.html)、[campaign-stuck.html](campaign-stuck.html)。"
+    },
+    {
+      "slug": "coop-unit-control-guide",
+      "title": "New guide: why won't my units listen to me in campaign co-op?",
+      "tag": "NEW GUIDE",
+      "date": "2026-12-26",
+      "summary": "合作战役里小队不听指挥，多半是队友正控制该单位；先看颜色提示、再按战线分工，别急着重开任务。",
+      "body": "新文章：[Why won't my units listen to me in campaign co-op?](coop-unit-control.html)。\n\n依据 12 月 26 日 Steam 讨论帖 «Why does nothing in the Coop work?»（https://steamcommunity.com/app/2272360/discussions/0/239418052918257709/，3 条回复）：楼主称单位拒绝执行指令；回复者追问是不是选了队友已选中的单位，并说明队友控制某单位时你无法对其下达命令，且单位颜色会变化作为提示。KING Art 未公布共享控制规则，文章把所有交接建议标为 community practice，给出 30 秒颜色/单队对照检查、症状对照表（区分控制冲突、暂停断线、近战锁定和主机存档规则），以及按左/右战线分工、基地事务单人或语音交接的可操作清单。内链 [coop.html](coop.html)、[melee-retreat.html](melee-retreat.html)、[troubleshoot.html](troubleshoot.html)。"
+    },
+    {
+      "slug": "achievement-badge-tiers-guide",
+      "title": "New guide: why didn't \"There Is Only War\" unlock after 100 skirmish wins?",
+      "tag": "NEW GUIDE",
+      "date": "2026-12-26",
+      "summary": "Steam 描述写「赢一场遭遇战或多人对战」，但玩家 100/150 胜仍未解锁；文章梳理徽章阶梯、Badges 屏刷新与未定论的分歧。",
+      "body": "新文章：[Why didn't \"There Is Only War\" unlock after 100 skirmish wins?](achievement-badge-tiers.html)。\n\n依据 Steam 长帖 «There Is Only War achievement not unlocking»（https://steamcommunity.com/app/2272360/discussions/0/573808570136740333/，12 月 7 日起、12 月 24 日仍有回复，共 16 条）：楼主引用 Steam 描述「Win a skirmish or multiplayer match」，称赢了约 20 场遭遇战未解锁；回复提到四档徽章（社区 WikiTactics 引用 10/25/50/150 胜）、Steam 解锁可能绑定最高档，并称打开 Badges 屏曾让部分卡住的成就弹出。但多名玩家表示拿到 150 胜徽章后成就仍锁死，也有人称已解锁，分歧无官方定论。文章用「说法与状态」对照表和五步检查（Badges 屏→看徽章档位→核对计入模式→截图→过顶档后附证据反馈），明确不把社区档位当官方数值、不下已确认 bug 结论。内链 [fixes.html](fixes.html)、[patches.html](patches.html)、[campaign-stuck.html](campaign-stuck.html)。"
+    },
+    {
+      "slug": "last-stand-wave-16-items-guide",
+      "title": "New guide: do Last Stand commander items buff the enemy after wave 16?",
+      "tag": "NEW GUIDE",
+      "date": "2026-12-26",
+      "summary": "玩家报告第 16 波敌方克隆会继承你的指挥官物品；是彩蛋还是 17–20 波的 bug 尚无官方定论，先做四步自查再换配装。",
+      "body": "新文章：[Do Last Stand commander items buff the enemy after wave 16?](last-stand-wave-16-items.html)。\n\n依据 12 月 26 日 Steam 讨论区活跃帖 «Bulwark Imperative»（https://steamcommunity.com/app/2272360/discussions/0/239417775659181562/）：楼主称在 Technoarchaeologist 上带 Bulwark Imperative 时，第 16 波克隆出现后每个敌人都拿到了同样的免伤（楼主口述为 10% invulnerable save，文章明确标为玩家描述而非官方数值）；楼下回复称敌方克隆会运行你的指挥官物品，并指向社区 WikiTactics 的 Wave 16 物品清单，但两派对「16 波本该如此、17–20 波不该生效」还是「本来就是背水一战的设计」存在分歧，有人援引 DoW II Last Stand 的全局增益先例。KING Art 的补丁说明与开发信均未公布克隆继承物品的规则，文章因此不下 bug 或强度结论。\n\n内容以「帖内说法与状态」对照表、四步自查（16 波前截图记录配装→区分被动光环与主动物品→观察 16 波与 17–20 波是否延续→再决定要不要换装）和「别这么做」清单为主；所有打法标为 community practice，内链 [last-stand](last-stand.html)、[patches](patches.html)、[community-watch](community-watch.html)，配自制图卡 `assets/last-stand-wave-16-items.svg`。"
+    },
+    {
+      "slug": "campaign-missions-one-playthrough-guide",
+      "title": "New guide: how many missions are in each campaign, and can I see them all in one run?",
+      "tag": "NEW GUIDE",
+      "date": "2026-12-26",
+      "summary": "社区统计四战役共 74 关、序章 2 关；分支选择让一周目注定看不到全部，附无剧透的二周目规划。",
+      "body": "新文章：[How many missions are in each campaign, and can I see them all in one run?](campaign-missions-one-playthrough.html)。\n\n依据 12 月 23–25 日 Steam 讨论区 20 楼提问 «Worth it for ONLY the single player campaigns?»（https://steamcommunity.com/app/2272360/discussions/0/239417775659055076/），以及帖内引用的社区 WikiTactics 战役目录：四个战役合计 74 关（Orks 21 / AdMech 23 / Necrons 16 / Space Marines 14），序章另 2 关，合计 76。文章把这份统计明确标为 community-compiled 而非官方数字；通关四战役的玩家称地图分支会锁住部分单位与子阵营任务线，另一玩家则争论分支只是换两张地图，双方对一周目无法全收集的描述一致。20–30 小时、36 小时、40+ 小时、100+ 小时等时长全部标为不同玩家的估算，不做平均值或性价比结论，也不剧透剧情。\n\n内容以「各战役社区统计表」、分支说明、四步无剧透规划（先定难度并记录分支→用 campaign-tracker 本地笔记→任务疑似缺失先查分支→二周目或合作补另一条路线）和「别这么做」清单组成，内链 [campaign](campaign.html)、[campaign-difficulty-check](campaign-difficulty-check.html)、[campaign-tracker](campaign-tracker.html)、[campaign-stuck](campaign-stuck.html)、[coop](coop.html)、[bad-at-rts-should-i-buy](bad-at-rts-should-i-buy.html)，配自制图卡 `assets/campaign-missions-one-playthrough.svg`。"
+    },
+    {
+      "slug": "insane-ai-opening-guide",
+      "title": "New guide: why Insane AI has twice your army by minute two",
+      "tag": "NEW GUIDE",
+      "date": "2026-12-25",
+      "summary": "Insane AI 开局压得喘不过气，问题多出在让出地图而非兵种克制；照着开局三步自查，别把社区数字当官方。",
+      "body": "新文章：[Why does Insane AI have twice your army by minute two?](insane-ai-opening.html)。\n\n依据 12 月 25 日仍在活跃的 Steam 讨论区提问 «Orks on insane AI are actually unbeatable?»，帖内有一份玩家自贴的星际战士胜局出兵顺序与截图，也引用了社区 WikiTactics 的 Insane AI 收入倍率（+50% 开局、+85% 后续）；但同一帖里另有玩家反驳「Insane 单位属性更高」，而 KING Art 的 Patch 1/2 与 12-22 开发信都没有公布 AI 收入倍率。文章因此把数字明确标为 community-reported，不下阵营强弱结论、不把社区数值写成官方机制。\n\n内容以「前 3 分钟观察—该做什么」对照表、「这些百分比该怎么看」和「赢下它的玩家改了什么」为主：一边打一边继续占点、把生产建筑前移缩短撤退路线、用近战单位挡住己方远程；最后给 3 个复盘问题与 4 条「别这么做」。所有打法均标为 community practice，内链 [reading-a-skirmish-map](reading-a-skirmish-map.html)、[beat-orks](beat-orks.html)、[skirmish-setup](skirmish-setup.html)、[melee-retreat](melee-retreat.html)，配自制图卡 `assets/insane-ai-opening.svg`。"
+    },
+    {
+      "slug": "campaign-difficulty-check-guide",
+      "title": "New guide: how do I tell what difficulty my campaign is set to?",
+      "tag": "NEW GUIDE",
+      "date": "2026-12-25",
+      "summary": "存档界面不显示战役难度；看刚刷出的敌军小队等级来反推，并把社区说法与官方数据分开。",
+      "body": "新文章：[How do I tell what difficulty my campaign is set to?](campaign-difficulty-check.html)。\n\n依据 12 月 23 日 Steam 讨论区已标记「已回答」的提问 «Difficulty level?»：玩家把战役菜单和读档界面翻遍也找不到当前难度，楼下给出共同 workaround——看刚生成、还没打过仗的敌军小队等级。多位回复与社区 WikiTactics 均提到 Normal 及以下无起始等级加成、Hard 为 3 级，但 Insane 在楼内同时出现「6 级」和「7 级」两种说法。文章如实标出分歧，不替官方拍板，也不混入 skirmish AI 收入数值。\n\n给出「各档位玩家报告对照表」、四步自查（找新刷小队→开战前读等级→对照表格→确认战役/遭遇战模式）、以及玩家报告的「开局选定后不可切换」提醒（建议先 Easy/Normal 通剧情，再重玩 Hard）。另说明等级不是难度全貌，不编任何官方数值或强度结论。内链 [campaign](campaign.html)、[retreat-veterancy](retreat-veterancy.html)、[skirmish-setup](skirmish-setup.html)、[campaign-stuck](campaign-stuck.html)，配自制图卡 `assets/campaign-difficulty-check.svg`。"
+    },
+    {
+      "slug": "bad-at-rts-should-i-buy-guide",
+      "title": "New guide: I'm bad at RTS — should I buy Dawn of War IV?",
+      "tag": "NEW GUIDE",
+      "date": "2026-12-25",
+      "summary": "新手最该先问的不是手速，而是愿不愿意出门抢资源点；附购前 5 分钟自查与诚实的不适合清单。",
+      "body": "新文章：[I'm bad at RTS — should I buy Dawn of War IV?](bad-at-rts-should-i-buy.html)。\n\n依据 12 月 21 日发起、25 日仍在回复的 Steam 讨论 «I suck at RTS - Should I get this?»（app 2272360 / 239417599395548489）：楼主玩过 Warcraft III、StarCraft 2 与一些战役，自认不擅长 RTS，想知道 AI 会不会在自己发展时推平基地、战役值不值全价。楼内正面意见提到序章教程、大量 vs AI 内容与 Defense 守波模式；反面意见指出 AI 活跃、资源点必须出门拿、战役难度曲线不均、没有完整战术暂停与速度设置。\n\n文章把玩家说法明确标注为 player reports，不作官方保证；不评全价值不值、不承诺帧数、不编数值。给出三条主要门槛（出门抢点、撤退不等于免疫近战缠住、暂停与速度选项需按当前客户端核实）、帮助新手的合理做法（低难度、自动施法、先试 Defense），以及购前 5 分钟自查清单和「什么时候该跳过」的诚实判断。配套自制图卡 `assets/bad-at-rts-check.svg`，内链 [first-hour](first-hour.html)、[beginner-tips](beginner-tips.html)、[melee-retreat](melee-retreat.html)、[is-16gb-ram-enough](is-16gb-ram-enough.html)。"
+    },
+    {
+      "slug": "admech-builder-micro-guide",
+      "title": "New guide: expand the Adeptus Mechanicus network without falling behind on troops",
+      "tag": "NEW GUIDE",
+      "date": "2026-12-25",
+      "summary": "机械教基地建造和带兵抢地能同时做；分批排队、只扩到守得住的地方，别满图铺网络。",
+      "body": "新文章：[How do you expand the Adeptus Mechanicus network without falling behind on troops?](admech-builder-micro.html)。\n\n依据 12 月 25 日 Steam 讨论区真实提问 «Love the mechanicus but they have way too much going on to handle»（从星际战士换到机械教后，找建造单位、铺网络与控兵互相打架）。文章把网络机制与玩家实践分开标注：核心「在网络内作战」沿用站内已核实的官方阵营说明；Shift 排队建造、B 键选最近 Datasmith、只扩到前几个资源点与默认防御、别把网络铺满全图等一律标为 community practice，未确认于官方补丁说明，并提醒读者在自己客户端核对按键。\n\n给出可重复的三步循环（选一个方向→排队 2–3 座建筑→回主部队直到队列清空）、时段决策表与三个常见坑（先造前线炮台没兵守、追敌出网、为单栋建筑满图找建造单位）。不编任何造价/属性数值、不做强度结论。配套自制图卡 `assets/admech-builder-queue.svg`，内链 [play-admech](play-admech.html)、[army-control](army-control.html)、[reading-a-skirmish-map](reading-a-skirmish-map.html)、[economy-habits](economy-habits.html)。"
+    },
+    {
+      "slug": "repair-vs-reinforce-guide",
+      "title": "New guide: why can't I repair Kastelan Robots or Canoptek Wraiths?",
+      "tag": "NEW GUIDE",
+      "date": "2026-12-25",
+      "summary": "修理和补员是两套命令；社区整理的名单可供参考，但官方没发布完整可修列表，要在自己版本里试一次。",
+      "body": "新文章：[Why can't I repair Kastelan Robots or Canoptek Wraiths?](repair-vs-reinforce.html)。\n\n依据 12 月 25 日 Steam 讨论区真实提问 «Allow Repair to Kastelan robots? (last stand mostly)»：Datasmith 能修 Dunecrawler，却修不了 Kastelan。核查官方 Patch 1/2 与 12-23 开发信，均未公布完整「可修理」列表；文章引用的单位清单来自社区整理 WikiTactics（12-25 核对）并明确标为 community practice，不作官方规则书，也不把玩家请愿当成已确认的改动。\n\n内容以「修理 vs 补员」对照表、社区名单（可修/只能补员）、Last Stand 与长局中的实际影响，以及 30 秒自查清单为主：先看单位类型→让可修建造单位试一次命令→只能补员就撤退补员或直接重造→检查 auto-reinforce 是否在后台花钱→补丁后重测。不编造价、概率或强度结论。配套自制图卡 `assets/repair-vs-reinforce.svg`，内链 [auto-reinforce](auto-reinforce.html)、[army-upkeep](army-upkeep.html)、[last-stand](last-stand.html)、[unit-costs](unit-costs.html)。"
+    },
+    {
+      "slug": "read-faction-win-rates-guide",
+      "title": "New guide: should you switch factions over the official win rate table?",
+      "tag": "NEW GUIDE",
+      "date": "2026-12-25",
+      "summary": "官方 12 月 23 日公布的阵营胜率是 launch 到 Patch 2 的快照；换阵营前先看时间窗、战斗时长和指挥官差异。",
+      "body": "新文章：[Should you switch factions because Necrons have the highest win rate?](read-faction-win-rates.html)。\n\n依据 KING Art 2026-12-23《A Message from the KING Art Team》公布的官方多人阵营数据（时间窗为 launch 到 Patch 2 发布），原表照录，不加工、不加估算。文章拆开四件事：时间窗在 Patch 2 平衡调整前就结束；官方明确不同战斗时长下阵营表现不同（Space Marines 较稳、Necrons 中局强、Adeptus Mechanicus 长局更强、Orks 随对局拖长下滑）；同阵营不同 Commander 胜率差异明显；Pick Rate 只是选择占比，不是评分。\n\n给读者的替代动作是先复盘自己输在哪个阶段，再改一项习惯，而不是直接换阵营。不评「最强阵营」、不做强度榜、不预测补丁数值。配套自制图卡 `assets/win-rate-read.svg`，内链 [faction picker](faction-picker.html)、[patch-day checklist](patch-day-checklist.html)、[6-question replay review](replay-review.html)。"
+    },
+    {
+      "slug": "why-players-leave-match-guide",
+      "title": "New guide: why players leave a 3v3 vs AI right after joining",
+      "tag": "NEW GUIDE",
+      "date": "2026-12-23",
+      "summary": "进房就退和开局后掉线是两回事；大多数秒退是房间预期不合，不是针对你。",
+      "body": "新文章：[Why do players leave a 3v3 vs AI match right after joining?](why-players-leave-match.html)。\n\n回应本周 Steam 讨论区「自定义房间标题写了 VERSUS AI，还是有人进来就退」的真实提问。先把加载前退出和开局后掉线分开：前者多与模式、难度、队伍人数预期或在等朋友有关，后者可能是连接或同步问题，应去查公开排查步骤。文章列出玩家常见说法（全部标为 community practice），并给出真正能控制的事：把房间信息写清楚、别为了凑人反复重开、想安静练兵就开单人自定义、人少时把一局当练习。\n\n不猜个人动机、不编匹配惩罚或隐藏规则。配套：[Team games with strangers](team-game-basics.html)、[Skirmish setup](skirmish-setup.html)、[Launch fixes](fixes.html)。另附一张可分享自制图卡 `assets/lobby-etiquette.svg`。"
+    },
+    {
+      "slug": "is-16gb-ram-enough-guide",
+      "title": "New guide: is 16 GB RAM enough for Dawn of War IV?",
+      "tag": "NEW GUIDE",
+      "date": "2026-12-23",
+      "summary": "官方最低配置确实是 16 GB 内存，够跑战役；真正影响体验的是可用内存、显存和硬盘空间。",
+      "body": "新文章：[Is 16 GB RAM enough for Dawn of War IV?](is-16gb-ram-enough.html)。\n\n回应本周 Steam 讨论区「买之前 16 GB DDR5 能不能打通战役」的真实提问。按站内已核实的官方配置：16 GB 内存、6 GB 以上显存、125 GB SSD 属于最低要求，32 GB 是推荐值，所以 16 GB 可以满足战役入门；但最低不等于舒适，Windows 和后台程序会先占用一部分，显存是独立上限，系统内存补不了显卡，大型多人混战更吃 CPU。文章给出买前五分钟自查：看官方商店页当前配置、看空闲内存、留足 SSD 空间、别关页面文件、按一项一项调设置。\n\n不承诺任何具体帧数，也不复述论坛里的内存占用测量当事实。配套：[Fixes and system requirements](fixes.html)、[Graphics settings](performance-settings.html)、[Editions](editions.html)。另附一张可分享自制图卡 `assets/ram-check.svg`。"
+    },
+    {
+      "slug": "reading-a-skirmish-map-guide",
+      "title": "New guide: read a skirmish map before your first building",
+      "tag": "NEW GUIDE",
+      "date": "2026-12-23",
+      "summary": "开局第一分钟的四项地图检查：出生点、能守住的资源点、关键路线、撤退线。",
+      "body": "新文章：[How to read a skirmish map before your first building](reading-a-skirmish-map.html)。\n\n建造顺序回答「造什么」，地图回答「在哪打、为什么」。这篇把开局前的观察拆成四步：看出生点哪侧暴露、哪侧有地形掩护；只数自己真能守住的采集点，而不是地图上所有点；辨认决定胜负的一两条主通道；提前找好受伤时能借掩体或建筑撤离的路线。最后把四步压成一句开局意图，并在首次扩张和敌方主力出现时重读一遍。\n\n全部标为 community practice，不写未经核实的地图数值或「最佳地图」。配套：[Skirmish practice](skirmish-setup.html)、[Scouting and the minimap](scouting.html)、[The capture-point tug of war](recovery-tugofwar.html)。文章顶部新增「Save for later」按钮，收藏清单只存在你自己的浏览器 [My corner](my-corner.html)，不登录、不上传。"
+    },
+    {
+      "slug": "patch-day-checklist-guide",
+      "title": "New guide: patch-day checklist",
+      "tag": "NEW GUIDE",
+      "date": "2026-12-23",
+      "summary": "补丁日别被论坛结论带节奏：先看官方说明，再把改动和玩家说法分开，然后只复测自己的开局与一个对局。",
+      "body": "新文章：[Patch-day checklist: what to re-check after every update](patch-day-checklist.html)。\n\n补丁后一小时里最响的往往是玩家的几局感受，不是测量结果。这份清单给六步冷静做法：先读官方补丁说明并记版本日期；把「已确认」和「社区反馈」分成两栏；以客户端内提示为准再核对成本表与红字维护费；用惯常开局打一局遭遇战只做观察；只复测一个最常见的对局，不因一篇帖子当天换阵营；最后写三行带日期的本地记录。\n\n不发布胜率、梯队或未经证实的数值；官方改动记录见 [Patch tracker](patches.html)，技术问题见 [Fixes](fixes.html)。"
+    },
+    {
+      "slug": "veterans-to-dow4-guide",
+      "title": "New guide: Dawn of War IV for DoW I & II veterans",
+      "tag": "NEW GUIDE",
+      "date": "2026-12-23",
+      "summary": "老玩家回归该先重学什么：HUD 读数、战役分支、近战撤退，以及哪些习惯依旧管用。",
+      "body": "新文章：[Dawn of War IV for DoW I & II veterans](veterans-to-dow4.html)。\n\n玩过前两代的玩家回来，最容易把熟悉的界面数字当成同样的意思。这篇不比哪一代更好，也不列跨代数值表，只把本站已核实的机制按「先重学什么」排好：战役是四条分支路线且合作模式只给房主存档；先看 HUD 绿字与括号里的红字维护费，再挑阵营；近战撤退和自动补员别按旧记忆处理。真正能带过来的是保持生产、控地、别一个个送兵这些基本功。\n\n配套阅读：[Resources explained](resources-explained.html)、[Army upkeep](army-upkeep.html)、[Melee control and retreat](melee-retreat.html)、[Patch tracker](patches.html)。"
+    },
+    {
+      "slug": "replay-review-guide",
+      "title": "New guide: a 6-question replay review after every loss",
+      "tag": "NEW GUIDE",
+      "date": "2026-12-23",
+      "summary": "输了别急着排下一把：六个问题把败局变成下一场只改一件事的练习清单。",
+      "body": "新文章：[A 6-question replay review after every loss](replay-review.html)。\n\n很多复盘之所以没用，是因为一上来就想找「最强配装」或争论平衡。这篇给的是一套五分钟能做完的习惯：依次问生产有没有停、红字维护费怎么变、哪个点被反复填兵、撤退是不是下得太晚、开打时自己在看哪、下一场只改哪一件事。答案只写一句，存在自己电脑或 [My corner](my-corner.html) 本地笔记里，不登录、不上传。\n\n如果败局来自崩溃、同步错误或队友掉线，那就不是战术问题，按 [Fixes](fixes.html) 的公开步骤排查并去官方支持帖报告；平衡改动只看 [Patch tracker](patches.html)。"
+    },
+    {
+      "slug": "2026-12-23-king-art-message",
+      "title": "KING Art 圣诞前公开信：上线成绩、平衡思路与反作弊",
+      "tag": "NEWS",
+      "date": "2026-12-23",
+      "summary": "官方回顾上线数据，说明平衡视角、反作弊与补丁说明改进方向，并确认 2027 开年计划。",
+      "body": "KING Art 团队在圣诞休假前发了一封公开信，回顾《Dawn of War IV》上线以来的表现，也交代了下一步方向。\n\n官方先报了成绩：玩家在 Kronus 上已打超过 2200 万场对局，用涂装器改造军队超过 270 万次，人数超出预期。团队说正与 Games Workshop、Deep Silver 一起讨论第一年扩展之后的可能，但还太早，别当成已定内容。\n\n平衡方面，官方贴出了上线至 2 号补丁的多人阵营选择率与胜率统计，同时强调总胜率只说明一部分问题：还会看对局长短、玩家水平和同阵营不同指挥官的差异，希望每个兵种在合适场合都有用，而不是逼大家只玩一套。\n\n两件实在事：一是反作弊，官方已开始在内部保存对局录像用于核查，确认作弊会追溯封禁；二是补丁说明，玩家希望列出具体数值，官方说单项数值未必反映真实表现，但会在新年重新评估，让说明更透明。\n\n2027 开年的重点仍是多人信号标记、观战回放和首个免费地图包，更新版第一年路线图留到新年公布。团队接下来要过圣诞假，这几天别等大更新。\n\n来源：[Steam 官方公告：A Message from the KING Art Team](https://store.steampowered.com/news/app/2272360/view/1852363463751917)"
+    },
+    {
+      "slug": "team-game-basics-guide",
+      "title": "New guide: team games with strangers",
+      "tag": "NEW GUIDE",
+      "date": "2026-12-21",
+      "summary": "Three jobs, short callouts and a calmer way to play random 3v3s — drawn from this week's ranked and team-game threads.",
+      "body": "本周 Steam 上两拨讨论其实在问同一件事：3v3 里队友各打各的、排位大厅里又临时换阵营，到底怎么打才不崩。新文章 [Team games with strangers: roles, pings and expectations](team-game-basics.html) 不谈胜率，也不猜匹配规则，只给一套能照做的办法：开局选一个_job_（前线、占点、辅助）并说清楚；看小地图盯队友和对方主力走向；用短句报事实，不吵“菜就多练”。\n\n文章特别处理了本周最热的两类争论：Necron 数值表和 Ork 维护费。玩家给的数字一律按玩家说法处理，真正能落地的是维护费红字和别把小队一个个送进败局。想接着看，去 [Army upkeep](army-upkeep.html)、[Reading the battle](reading-the-battle.html) 和 [Base trade decisions](base-trade-decisions.html)。官方改动还是以补丁追踪为准。"
+    },
+    {
+      "slug": "2026-12-19-development-update",
+      "title": "官方开发更新：正在改什么，2027 年有哪些免费内容",
+      "tag": "NEWS",
+      "date": "2026-12-19",
+      "summary": "官方发布开发更新，说明当前优化重点，并预告 2027 年的信号标记、观战回放、十字军模式等免费内容。",
+      "body": "官方在 12 月 18 日发了一篇开发更新，正好借 2 号补丁上线，聊聊接下来准备做什么，以及 2027 年会有免费内容。\n\n先说现在在做的事：官方表示会继续处理性能和稳定性，还有战场响应、单位行为、玩法平衡，以及线上对局的公平性。其中性能优化和载入速度不是一次更新就能搞定的，会分好几个版本慢慢推进。同时他们也在做玩家反复提的那些功能。\n\n再说 2027 年：官方明确提到会陆续加入多人信号标记、观战模式和录像回放，还有新地图。开年的重点是“十字军（Crusade）”模式，官方说这是一次免费的大更新，会带来一种全新的玩法，具体细节会在接下来几周公布。全年还会有别的免费内容，比如背水一战和十字军的新指挥官、新地图包，以及任务编辑器。第一年扩展里还包括血鸦故事序章和“AFTERMATH”战役扩展。新年之后官方会放出更新过的全年内容路线图。\n\n要提醒一句：这些都是官方说的方向和计划，具体时间和细节还没定，别当成已经能玩到的功能。\n\n来源：[Steam 官方公告：Development Update](https://store.steampowered.com/news/app/2272360/view/1852363463737887)"
+    },
+    {
+      "slug": "2026-12-18-patch-2",
+      "title": "官方补丁 2：兽人与步行机平衡、体验优化",
+      "tag": "PATCH",
+      "date": "2026-12-18",
+      "summary": "官方发布 2 号补丁，重点调整兽人与步行机单位、修复一批稳定性与体验问题，并新增百余款星际战士贴花。",
+      "body": "官方在 12 月 17 日放出了《战锤 40K：战争黎明 IV》的 2 号补丁，主要调整兽人和步行机单位，顺带修了一批稳定性和体验问题。\n\n平衡方面，兽人改动最多：野兽捕手小子被削弱，史奎格骑手、暴风小子、大块头、恐惧无畏和戈尔卡诺特则普遍加强，战争头目的震荡枪也按技能说明重新对齐。星际战士的救赎者无畏与入侵者战甲获得加强并新增“蔑视装甲”，连长被小幅削弱。死灵的幽灵保命下调、敢死队伤害降低但更准，多张地图的领地收入问题也修好了。\n\n修复和体验方面，官方修掉了部分显卡上死灵传送导致的闪退、技能冷却偏长、能重复招英雄或克坦碎片、兽人“哒哒哒！”战略不生效等问题；设置里新增遮挡单位显示轮廓、镜头加速、点小地图瞬移、锁定小地图旋转、窗口失焦静音等开关，还加了可选对局计时器。“漩涡”模式降低了获胜所需胜利点数，靠占点取胜更可行。涂装另外加了 100 多款星际战士贴花。\n\n以上均为官方公告明确列出的改动方向，具体数值以官方原文为准。\n\n来源：[Steam 官方公告：Patch 2](https://store.steampowered.com/news/app/2272360/view/1852363463730472)"
+    },
+    {
+      "slug": "army-upkeep-guide",
+      "title": "New guide: upkeep and army size",
+      "tag": "NEW GUIDE",
+      "date": "2026-12-17",
+      "summary": "Why the red Supply Cost figure matters more than stored resources when your army looks too small.",
+      "body": "Two of this week's busiest Steam threads asked the same question from different angles: why an opponent on fewer points can field a bigger army, and why adding more squads against Insane AI seems to make things worse. Our new guide answers the part we can answer responsibly.\n\n[Upkeep and army size](army-upkeep.html) starts with the red number in brackets beside your Requisition income — the army's per-minute Supply Cost — and shows why a squad keeps costing you after it is built. It gives four checks to run before you add another squad, and it separates community habits from confirmed rules. Claims about AI income bonuses and faction strength are deliberately left as claims, not printed as facts.\n\nRead it here: [Upkeep and army size](army-upkeep.html)"
+    },
+    {
+      "slug": "community-questions-series",
+      "title": "Four questions players keep asking",
+      "tag": "NEW GUIDES",
+      "date": "2026-12-14",
+      "summary": "Focus fire priority, auto-reinforce, retreat and veterans, and the pause question — answered without invented numbers.",
+      "body": "We spent time reading what players actually ask in forums, and wrote four guides around the questions that come up again and again. [What to target first](target-priority.html) gives a decision order for focus fire. [Auto-reinforce](auto-reinforce.html) explains why the handy setting quietly spends your resources. [Retreat and veteran squads](retreat-veterancy.html) shows why a squad that lives is worth more than one that fights to the end. [Can you pause and give orders?](tactical-pause.html) answers a question people search for constantly.\\n\\nAll four are original decision guidance built on the faction and unit information already on this site. They give no invented statistics and make no official balance claims — where something is player practice, it is labelled. Find them in the Player questions answered section on the [all guides page](guides.html)."
+    },
+    {
+      "slug": "army-building-series",
+      "title": "Build your army by job",
+      "tag": "NEW GUIDES",
+      "date": "2026-12-13",
+      "summary": "Three guides on army composition — the five roles, a four-step build loop, and when to switch.",
+      "body": "A new army-building series explains how to think about composition instead of copying a list. [The five jobs every army needs](army-roles.html) breaks a force down into the roles it has to cover. [How to build a balanced army](army-composition-guide.html) turns that into a four-step loop you can repeat. [When to change your composition](army-transitions.html) covers the signals that say your army has stopped fitting the game — and the reasons players switch too early.\n\nAll three are original decision frameworks built on the faction and unit information already on this site. They give no fixed build orders or exact timings, because those change with patches, and they are designed to work with the [army composition check](army-comp-check.html) tool. Find them in the new Army building section on the [all guides page](guides.html)."
+    },
+    {
+      "slug": "common-myths-series",
+      "title": "Five strategy myths, taken apart",
+      "tag": "NEW GUIDES",
+      "date": "2026-12-13",
+      "summary": "Why more units, more kills, turtling, expensive units and tier lists can all mislead you.",
+      "body": "A new myths series breaks down five things players commonly assume are true: [more units means a stronger army](myth-more-units.html), [more kills means you are winning](myth-kills.html), [turtling is good defence](myth-turtle.html), [expensive units are always better](myth-expensive.html), and [there is a best faction](myth-tier.html).\n\nEach guide takes the claim apart using the faction, unit and strategy information already on this site, and explains the decision that actually matters instead. No invented statistics, and no official balance conclusions — where something is player practice, it is labelled.\n\nStart with whichever one sounds most obviously true to you. That is usually the one worth reading. Find all five in the Common myths section on the [all guides page](guides.html)."
+    },
+    {
+      "slug": "unit-deep-dives-and-opening-flow",
+      "title": "Five new deep-dive guides",
+      "tag": "NEW GUIDES",
+      "date": "2026-12-13",
+      "summary": "Slugga Boyz, Tactical Squad, Immortals, Skitarii deep dives, plus a faction-neutral opening framework.",
+      "body": "Five new original guides are live. We take one flagship unit per faction apart in full — [Slugga Boyz](unit-slugga-boyz-deep-dive.html), [Tactical Squad](unit-tactical-squad-deep-dive.html), [Immortals](unit-immortals-deep-dive.html) and [Skitarii](unit-skitarii-deep-dive.html) — covering what each is for, when to build it, common mistakes and how to beat it.\n\nWe also added [the opening flow](opening-flow.html): four repeatable decisions that work for every faction. It deliberately gives no fixed build order or exact timings, because those change with patches — use the [build order planner](build-order-planner.html) to work out your own.\n\nAll five guides are original writing built on the faction and cost information already on this site. They describe roles and decision-making, not invented statistics. Find them in the Single-unit deep dives section on the [all guides page](guides.html)."
+    },
+    {
+      "slug": "matchup-reviews-series",
+      "title": "Three new matchup reviews",
+      "tag": "NEW GUIDES",
+      "date": "2026-12-13",
+      "summary": "Orks vs Space Marines, Orks vs Necrons and Space Marines vs Adeptus Mechanicus — three head-to-head breakdowns.",
+      "body": "We have added a matchup review series that breaks down the three most common head-to-heads: [Orks vs Space Marines](matchup-orks-vs-sm.html), [Orks vs Necrons](matchup-orks-vs-necrons.html) and [Space Marines vs Adeptus Mechanicus](matchup-sm-vs-admech.html).\n\nEach review explains the shape of the matchup, a plan for both sides, the turning points to watch and the mistakes players make on each faction. They are built on the faction and counter guides already on this site and describe decision-making and timing rather than invented balance numbers.\n\nFind all three in the new Matchup reviews section on the [all guides page](guides.html), or explore pairs interactively with the [matchup matrix](matchup-matrix.html)."
+    },
+    {
+      "slug": "campaign-tracker-live",
+      "title": "Track your campaign progress",
+      "tag": "SITE NEWS",
+      "date": "2026-12-12",
+      "summary": "A new checklist lets you mark each campaign milestone. Progress saves in your browser automatically.",
+      "body": "Our new [campaign progress tracker](campaign-tracker.html) lets you tick off each stage of the prologue and the four faction campaigns as you play. The percentage ring updates as you go, each campaign shows its own progress, and completing one turns it green.\n\nEverything is saved in your own browser — no account, nothing uploaded. Close the tab and come back later; your progress will be waiting. Clearing browser data resets it, and there is no sync because there is no account.\n\nOfficial task names per branch have not been published, so the tracker uses stage milestones rather than invented mission titles. Follow the [recommended campaign order](campaign.html) if you are not sure where to start."
+    },
+    {
+      "slug": "faction-quiz-live",
+      "title": "Find your faction with our new quiz",
+      "tag": "SITE NEWS",
+      "date": "2026-12-12",
+      "summary": "Five quick questions, a straight answer, and the right guide to read next — no sign-up needed.",
+      "body": "Picking a faction should be about how you like to play, not a tier list written for someone else. Our new [faction quiz](faction-quiz.html) asks five short questions about your style — how you open, how you handle losses, how much system complexity you enjoy — and matches you to Orks, Space Marines, Necrons or Adeptus Mechanicus.\n\nEach result comes with a short explanation, the one habit to watch out for, and three guides to read next. It takes about a minute and needs no account. If you want the longer version first, read the [faction picker](faction-picker.html)."
+    },
+    {
+      "slug": "pick-your-fight-guide",
+      "title": "New guide: picking your fights",
+      "tag": "NEW GUIDE",
+      "date": "2026-12-12",
+      "summary": "When to walk away from a capture point, and how to make the other player attack into you.",
+      "body": "This week's busiest Steam discussion was about Beast Snagga Boyz, but the most useful line in it was a question: why are you fighting them on their point? That question is the starting point for a new strategy guide.\n\nThe guide treats every engagement as a spending decision, gives three questions to ask before you commit, and collects the practical ways players make the other side attack into them — leave the point that is already lost, hit somewhere undefended, keep a covering squad, and save mobility for the counterattack. It also says plainly when you should take the bad fight anyway.\n\nAs always, habits and timing are labelled as community practice, and no balance numbers or unconfirmed units are claimed.\n\nRead it here: [Pick your fights](pick-your-fight.html)"
+    },
+    {
+      "slug": "melee-retreat-guide",
+      "title": "Melee control and retreat, explained",
+      "tag": "NEW GUIDE",
+      "date": "2026-12-12",
+      "summary": "A calm look at the most debated mechanic in the first week: why units delay retreat in melee, and what players are doing about it.",
+      "body": "The Combat Director is the most argued-about topic in the community right now. This guide separates what is confirmed from what is still being debated, and collects the practical workarounds players are actually using — retreat earlier, stagger orders and cover the pull-out.\n\nRead it here: [Melee control and retreat](melee-retreat.html)\n\nIf you have a clip that shows a unit ignoring a retreat order, the pinned support thread in the Steam discussions is the place to report it."
+    },
+    {
+      "slug": "six-new-original-guides",
+      "title": "Six new original guides are live",
+      "tag": "SITE NEWS",
+      "date": "2026-12-12",
+      "summary": "We added six practical guides written from verified information, with no invented numbers or copied tier lists.",
+      "body": "We have published six new guides on this site. They are original writing built on the official store pages, patch notes and published previews already referenced across our guides. No invented statistics, no copied tier lists.\n\n- [The Dawn of War IV glossary](glossary.html) translates the terms you hear in matches into plain English.\n- [Your first hour](first-hour.html) gives you a calm plan for the prologue and your first skirmishes.\n- [Campaign co-op explained](coop.html) answers the question people ask most: whose progress is saved?\n- [Which faction should you play?](faction-picker.html) helps you choose by play style instead of a made-up ranking.\n- [Graphics settings explained](performance-settings.html) separates published facts from personal FPS claims.\n- [How to read a battle](reading-the-battle.html) gives you a ten-second scan you can repeat all match.\n\nEvery page states when it was last checked and includes a short editorial note. If you spot something that needs correcting, leave a comment below — this site gets better when readers tell us what is unclear."
+    },
+    {
+      "slug": "comments-are-open",
+      "title": "Comments are open on every guide",
+      "tag": "SITE NEWS",
+      "date": "2026-12-12",
+      "summary": "You can now leave a comment at the bottom of any guide using a free GitHub account.",
+      "body": "Comments are now enabled on every guide page. They are stored as GitHub Issues through utterances, which means no database, no advertising tracker and no account system for us to maintain.\n\nYou need a free GitHub account to post. Sign in at the bottom of any guide, write your comment, and preview it before sending.\n\nA few ground rules: keep it about the guide, do not post spoilers without warning, and if you think a fact is wrong, say which patch or official source you are using. Corrections are welcome — guesses presented as facts are not."
+    },
+    {
+      "slug": "how-we-keep-this-site-accurate",
+      "title": "How we keep this site accurate",
+      "tag": "EDITORIAL",
+      "date": "2026-12-12",
+      "summary": "What counts as a source here, why we mark community practice, and what we do when a patch changes an old guide.",
+      "body": "This is an independent fan site. We do not have access to the game's internal data, so we do not publish numbers we cannot support.\n\n**What we use as sources:** official store pages, published patch notes, developer posts and previews that were available at launch. When a guide relies on one of those, we say so.\n\n**What we label as community practice:** advice about habits, retreat timing and how to read a battle. These are analysis, not official rules. You will see that label on the newer guides.\n\n**What we avoid:** exact damage or income figures presented as permanent facts, and tier lists that claim to be definitive. Patches change balance; a number that was true in December may be wrong next month.\n\n**When something changes:** the patch tracker records official changes, and affected guides are reviewed. If you find an outdated claim, tell us in the comments with the patch number and we will correct it.\n\nThat is the whole policy. It is deliberately boring, because a guide site is only useful when you can trust it."
+    },
+    {
+      "slug": "learning-path-live",
+      "date": "2026-12-12",
+      "tag": "SITE",
+      "title": "Follow the new step-by-step learning path",
+      "summary": "Brand new to Dawn of War IV? Our six-stage path takes you from your first hour to your first multiplayer match, linking the right guide at the right time.",
+      "body": "We added a **learning path** that puts every guide in the order that actually helps. It has six short stages:\n\n1. First steps\n2. Play the campaign\n3. Choose a faction\n4. Build a solid economy\n5. Learn to read the battle\n6. Play against people and fix problems\n\nStart at [the learning path](learning-path.html) or jump to the stage you are stuck on. Every guide is still written in plain English, with no invented numbers."
+    },
+    {
+      "slug": "four-new-strategy-guides",
+      "date": "2026-12-12",
+      "tag": "GUIDES",
+      "title": "Four new guides: economy, scouting, army control and multiplayer",
+      "summary": "Four original guides are now live, covering the habits that quietly decide most matches rather than flashy tricks.",
+      "body": "Four new original guides went live today:\n\n- **Economy habits that win games** — keep production running, spend before you save, expand where you can hold.\n- **Scouting and the minimap** — what to look for, and what each clue means.\n- **Army control and control groups** — multi-tasking without fast hands.\n- **From campaign to multiplayer** — a calm plan for your first matches against people.\n\nAll four focus on habits and decision-making rather than exact numbers, so they stay useful across patches. They are linked from [the learning path](learning-path.html) and the [full index](guides.html)."
+    },
+    {
+      "slug": "six-faction-and-mode-guides",
+      "date": "2026-12-12",
+      "tag": "GUIDES",
+      "title": "Six new guides: every faction, Last Stand and skirmish practice",
+      "summary": "Deep guides for playing Orks, Space Marines, Necrons and Adeptus Mechanicus, plus an honest Last Stand overview and how to practise with skirmish.",
+      "body": "Six new guides are live, covering the questions we get asked most:\n\n- **How to play Orks** — spend less, replace faster, keep the pressure on.\n- **How to play Space Marines** — fewer, expensive units and patient positioning.\n- **How to play Necrons** — build the Power Matrix and let time work for you.\n- **How to play Adeptus Mechanicus** — fight inside your network, not outside it.\n- **Last Stand mode** — what is officially confirmed, what is not, and how to prepare.\n- **Skirmish setup and practice** — one focused job per match, and when you are ready for multiplayer.\n\nWhere official details are not published, we say so rather than guess. All six are linked from the [learning path](learning-path.html) and the [full index](guides.html)."
+    },
+    {
+      "slug": "units-reviews-campaign-tips",
+      "date": "2026-12-12",
+      "tag": "GUIDES",
+      "title": "Unit guides, match reviews and campaign stage tips",
+      "summary": "Twelve new guides: one per faction's units, three common match situations reviewed, and stage-by-stage campaign tips for all five parts of the story.",
+      "body": "Twelve new guides went live today, covering three things players ask about most:\n\n**Unit guides** — what each Ork, Space Marine, Necron and Adeptus Mechanicus unit is actually for, using the relative costs already published on our unit costs page.\n\n**Match reviews** — three common losing situations explained: recovering from an early rush, when time favours your opponent, and the capture-point tug of war. Each is a teaching example, not a real match.\n\n**Campaign stage tips** — guidance for the prologue, the Ork, Mechanicus and Necron campaigns, and the Space Marine finale.\n\nOn the campaign pages we deliberately avoid listing individual mission names: those are not confirmed in the sources we cite, so we give stage-wide guidance instead of inventing a walkthrough. All twelve are linked from the [learning path](learning-path.html) and the [full index](guides.html)."
+    },
+    {
+      "slug": "two-new-counter-guides",
+      "title": "Two new counter guides: Space Marines and Mechanicus",
+      "tag": "NEW GUIDES",
+      "date": "2026-12-12",
+      "summary": "The four-faction counter set is complete. Learn how to beat Space Marines and Adeptus Mechanicus.",
+      "body": "Our counter series now covers all four factions. [How to beat Space Marines](beat-space-marines.html) explains why you should refuse their slow, decisive fight - pressure early, make a small expensive army defend several places, and trade steadily. [How to beat Adeptus Mechanicus](beat-admech.html) is all about position: never fight inside their Noosphere Network, use speed to hit undefended points, and break the connected buildings that make their units strong.\n\nBoth guides are written from verified faction and unit information, with a counter plan for every faction and a short FAQ. Together with [how to beat Necrons](beat-necrons.html) and [how to counter the Ork rush](ork-rush.html), you now have an answer for every matchup."
+    },
+    {
+      "slug": "2026-12-12-youtooz-figurines-giveaway",
+      "title": "官方抽奖：送出 10 套 Youtooz 手办",
+      "tag": "NEWS",
+      "date": "2026-12-12",
+      "summary": "Deep Silver 官方宣布订阅新闻邮件即有机会赢取一套四阵营 Youtooz 手办，共 10 个名额。",
+      "body": "Deep Silver 官方发布了一条抽奖公告：他们和手办品牌 Youtooz 合作，准备送出 10 套《战锤 40K：战争黎明 IV》的完整手办套装，每套包含四个阵营的角色。\n\n参加方式很简单：去官网订阅《战争黎明 IV》的邮件通讯，就有机会被抽中；已经订阅过的玩家会自动参与，不用重复报名。活动截止到 2027 年 1 月 31 日 23:59（格林尼治时间），截止后会从符合条件的订阅者中抽出 10 位中奖者。\n\n有两点要留意：部分地区可能不提供寄送，具体限制以官方条款为准；这只是一次庆祝抽奖，不是补丁，游戏内容和平衡没有任何改动。想看原文和完整条款，请看下面的来源链接。\n\n来源：[Deep Silver 官方公告](https://www.deepsilver.com/games/dawn-of-war-iv/news/win-a-set-of-dawn-of-war-iv-youtooz-figurines)"
+    },
+    {
+      "slug": "beat-orks-guide",
+      "title": "新攻略：怎么打兽人",
+      "tag": "NEW GUIDE",
+      "date": "2026-12-13",
+      "summary": "四阵营克制系列补齐——怎么打兽人：赢交换、别追兵、按阵营给方案。",
+      "body": "四阵营克制攻略补齐了最后一块：[How to beat Orks](beat-orks.html)。\n\n核心不是拼数量——你永远拼不过最便宜的军队。真正的答案是**赢交换**：别追着 Slugga Boyz 满地图跑，用远程和精英惩罚冒进的 cheap infantry，趁 Nobz 还没出来就结束战斗。文章按四个阵营分别给了应对方案，也和其他三篇克制攻略互链。"
+    },
+    {
+      "slug": "base-trade-decisions",
+      "title": "新攻略：基地互拆时怎么选",
+      "tag": "NEW GUIDE",
+      "date": "2026-12-14",
+      "summary": "本周 Steam 最热的基地速攻争论：什么时候守家、什么时候换家、什么时候继续按自己的计划打。",
+      "body": "新文章：[Base trade: when to defend your HQ and when to race theirs](base-trade-decisions.html)。\n\n起点是本周一条 30 多条回复的热帖：玩家抱怨赢了战斗、控了地图，最后却被直捣基地。文章不站队、不编数值，只给一套判断方法——先看对方主力在哪、自己的生产还在不在、打过去到底能换来什么，再决定守、换还是继续打。反复用单个小队救场、边看基地边停产，才是这种局最常见的输法；处理办法接着我们的[早期速攻恢复指南](recovery-rush.html)和[选择交战](pick-your-fight.html)。关于加血、加护甲的提议只是玩家建议，正式改动请看补丁追踪。"
+    },
+    {
+      "slug": "community-watch-launch",
+      "title": "新栏目：Community Watch",
+      "tag": "COMMUNITY WATCH",
+      "date": "2026-12-15",
+      "summary": "每周一档：把 Steam 上真实在吵的事，变成能回答问题的攻略。",
+      "body": "新栏目上线：[Community Watch — week of 14 December 2026](community-watch.html)。\n\n第一期覆盖五个真实话题：基地互拆、Necron 滚雪球的争论、战役存档覆盖、3v3 AI 和更新后崩溃。做法是只写能负责任地说的内容——玩家给的数字当 claims 处理，官方没确认的一律不宣称，每条都配上真正回答问题的站内指南。以后每周一更新，也在首页顶部和 [RSS feed](feed.xml) 里放出。想让我们回答什么，直接在文章评论区留具体问题。"
+    },
+    {
+      "slug": "my-corner",
+      "title": "新工具：My corner",
+      "tag": "NEW TOOL",
+      "date": "2026-12-15",
+      "summary": "把你的阵营选择、战役进度和开局清单收在一页，全部只存在你自己浏览器里。",
+      "body": "新工具：[My corner](my-corner.html)。\n\n它把站点里三个工具留下的本地记录汇总起来：阵营小测的结果、战役追踪的勾选、开局清单的完成项和备注。打开就能看到\"你选了什么、打到哪了、开局练到哪一步\"。不登录、不上传、不跨设备同步——这样才不需要碰你的个人数据。阵营小测现在也会记住你的结果，下次打开就有。想从头开始，去对应的工具页继续改就行。"
+    }
+  ]
 }

@@ -25,6 +25,7 @@
   // battle skills, then multiplayer and support.
   var ARTICLE_ORDER = [
     ['first-hour.html', 'Your first hour'],
+    ['cheat-sheet.html', 'Printable cheat sheet'],
     ['about.html', 'About this site'],
     ['veterans-to-dow4.html', 'Coming from DoW I or II'],
     ['glossary.html', 'The glossary'],
