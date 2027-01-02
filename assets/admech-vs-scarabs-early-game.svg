@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 405" width="900" height="405" role="img" aria-label="Early-game AdMech versus Necron Scarabs community checklist: don't feed lone Vanguard or Ranger squads into melee, mass fire or screen with an earlier melee-capable option, keep reinforcements close, treat 1:25 and 31 seconds as community reports">
+<style>
+  .t{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;fill:#f0f2f7}
+  .g{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;fill:#9aa5bd}
+  .gold{fill:#e8bf49}
+  .card{fill:#1e2636;stroke:#3a465e;stroke-width:2}
+  .hi{fill:#2a2416;stroke:#e8bf49;stroke-width:2}
+  .warn{fill:#2d1e1e;stroke:#c86b6b;stroke-width:2}
+</style>
+  <rect width="900" height="405" fill="#141821"/>
+  <text x="450" y="30" text-anchor="middle" class="gold" style="font-size:11px" font-weight="700">DOW IV FIELD GUIDE</text>
+  <text x="450" y="62" text-anchor="middle" class="t" style="font-size:22px" font-weight="700">Early AdMech vs Scarabs: don't feed one squad</text>
+
+  <rect x="40" y="90" width="290" height="165" rx="10" class="warn"/>
+  <text x="60" y="118" class="gold" style="font-size:12px" font-weight="700">WHAT WENT WRONG</text>
+  <text x="60" y="146" class="t" style="font-size:12px">Scarabs tie up Vanguards</text>
+  <text x="60" y="174" class="t" style="font-size:12px">and Rangers in melee</text>
+  <text x="60" y="206" class="g" style="font-size:12px">Ruststalkers / tech arrive</text>
+  <text x="60" y="226" class="g" style="font-size:12px">after the first contact;</text>
+  <text x="60" y="246" class="g" style="font-size:12px">reinforcements come 1 by 1</text>
+
+  <rect x="352" y="90" width="240" height="165" rx="10" class="hi"/>
+  <text x="372" y="118" class="gold" style="font-size:12px" font-weight="700">TWO REPLY ANSWERS</text>
+  <text x="372" y="146" class="t" style="font-size:12px">Concentrated Vanguard fire</text>
+  <text x="372" y="174" class="t" style="font-size:12px">or Kataphron Breachers</text>
+  <text x="372" y="206" class="g" style="font-size:12px">~1:25 ready, ~31s squad win</text>
+  <text x="372" y="226" class="g" style="font-size:12px">quoted from WikiTactics —</text>
+  <text x="372" y="246" class="g" style="font-size:12px">community claim, not official</text>
+
+  <rect x="614" y="90" width="246" height="165" rx="10" class="card"/>
+  <text x="634" y="118" class="gold" style="font-size:12px" font-weight="700">WHAT IT IS NOT</text>
+  <text x="634" y="146" class="t" style="font-size:12px">Not a faction tier verdict</text>
+  <text x="634" y="174" class="t" style="font-size:12px">Not an official stat table</text>
+  <text x="634" y="206" class="g" style="font-size:12px">Thread is one player's</text>
+  <text x="634" y="226" class="g" style="font-size:12px">vs-AI skirmish experience</text>
+
+  <rect x="40" y="279" width="820" height="95" rx="10" class="card"/>
+  <text x="60" y="306" class="gold" style="font-size:12px" font-weight="700">FIVE-STEP CHECK · COMMUNITY PRACTICE</text>
+  <text x="60" y="332" class="t" style="font-size:12px">1 Check spawn distance   2 Bring two ranged squads   3 Screen before contact   4 Keep Passive / Stop handy</text>
+  <text x="60" y="356" class="t" style="font-size:12px">5 Review the first contact: how many squads were fighting when the Scarabs arrived?</text>
+</svg>

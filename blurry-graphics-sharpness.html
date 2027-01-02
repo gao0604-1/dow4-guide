@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Why does Dawn of War IV look blurry with upscaling and AA off? — Dawn of War IV Guides</title>
+<meta name="description" content="A Steam player turned off upscaling and anti-aliasing and the game still looked blurry. Here are the two separate Video-tab switches to check, and what is only a community report.">
+<meta name="msvalidate.01" content="18F9BA0916F9C0E9BD5FC131BBEE2AE9">
+<link rel="canonical" href="https://dow4fieldguide.com/blurry-graphics-sharpness.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Dawn of War IV Guides">
+<meta property="og:url" content="https://dow4fieldguide.com/blurry-graphics-sharpness.html">
+<meta property="og:title" content="Why does Dawn of War IV look blurry with upscaling and AA off? — Dawn of War IV Guides">
+<meta property="og:description" content="Texture Quality and Motion Blur are separate settings from upscaling and AA. A short checklist for a sharper picture without guessing at a forced TAA bug.">
+<meta property="og:image" content="https://dow4fieldguide.com/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://dow4fieldguide.com/assets/og-image.png">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/style.css?v=34">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Why does Dawn of War IV look blurry with upscaling and AA off?","datePublished":"2027-01-02","dateModified":"2027-01-02","author":{"@type":"Organization","name":"DOW IV Guides editors"},"mainEntityOfPage":"https://dow4fieldguide.com/blurry-graphics-sharpness.html"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Why is Dawn of War IV blurry when upscaling and anti-aliasing are off?","acceptedAnswer":{"@type":"Answer","text":"In a 1 January Steam thread, a player reported exactly this and a reply pointed to Texture Quality: unit textures are said to be smaller on Medium and Low, so raising Texture Quality to High was the suggested first test. Motion Blur is also a separate switch in the Video tab. Both are community reports, not official documentation, and the thread never confirms forced TAA."}},{"@type":"Question","name":"Is TAA forced on in Dawn of War IV?","acceptedAnswer":{"@type":"Answer","text":"The player who started the thread guessed that TAA might be forced on, but no reply or official note in the sources we checked confirms that. Check the confirmed Video-tab switches one at a time before treating it as a bug."}},{"@type":"Question","name":"Does lowering graphics settings for FPS also make the game sharper?","acceptedAnswer":{"@type":"Answer","text":"No. The common FPS advice — lowering model quality or post processing — targets frame rate, not texture clarity. Lowering texture quality to save VRAM can make the opposite problem worse."}}]}</script>
+</head>
+<body>
+<header class="header"><div class="wrap">
+<div class="logo">DOW <span>IV</span> Guides<small>Explained without the jargon</small></div>
+<nav class="nav">
+<a href="index.html">Home</a>
+<a href="guides.html">All guides</a>
+<a href="campaign.html">Campaign</a>
+<a href="factions.html">Factions</a>
+<a href="fixes.html">Fixes</a>
+<a href="patches.html">Patches</a>
+<a href="faq.html">FAQ</a>
+<a href="my-corner.html">My corner</a></nav>
+</div></header>
+<main class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span class="chev">&rsaquo;</span><a href="guides.html">All guides</a><span class="chev">&rsaquo;</span><a href="performance-settings.html">Performance</a><span class="chev">&rsaquo;</span><span>Blurry visuals</span></nav>
+<article>
+<div class="tag">GRAPHICS · SHARPNESS</div>
+<h1>Why does Dawn of War IV look blurry with upscaling and AA off?</h1>
+<p class="lede">You switched upscaling off, switched anti-aliasing off, and the squads still look smeared. Before you go hunting for a hidden forced TAA setting, check two switches that are not part of that pair: Texture Quality and Motion Blur.</p>
+
+<img class="diagram" src="assets/blurry-graphics-sharpness.svg" alt="Community check for blurry Dawn of War IV visuals: upscaling and anti-aliasing are not the only switches, try Texture Quality on High and turn Motion Blur off separately, verify display scaling and retest one change at a time">
+
+<p class="meta">Written by the DOW IV Guides editors · Last checked 2 January 2027</p>
+<div class="note"><strong>Source note:</strong> Steam General Discussions thread <em><a href="https://steamcommunity.com/app/2272360/discussions/0/239418580829122751/" rel="nofollow">Game looks blurry</a></em> (2 replies, active 1–2 January 2027). The reply about half-size and quarter-size textures cites the community WikiTactics settings page; those ratios are a <em>community report</em>, not an official specification. No patch note we checked confirms forced TAA or publishes per-setting image-quality measurements.</div>
+
+<div class="tldr">
+<div class="tldr-label">TL;DR — the short version</div>
+<p><strong>Try Texture Quality on High, then switch Motion Blur off separately.</strong> A Steam player with upscaling and AA both off got a sharp picture by turning off motion blur and anti-aliasing, while a reply pointed at low texture resolution as the other likely culprit. Neither is a confirmed official fix — change one setting at a time and compare the same camera angle.</p>
+</div>
+
+<div class="tool-share">
+<p>Saving this for later? Keep a local reading list in My corner — no account, no upload.</p>
+<button type="button" class="btn-ghost" data-save-btn data-save-title="Why does Dawn of War IV look blurry with upscaling and AA off?" data-save-href="blurry-graphics-sharpness.html">Save for later</button>
+<span class="tool-share-msg" data-save-msg aria-live="polite"></span>
+</div>
+
+<h2 id="the-thread">What the player actually asked</h2>
+<p>The post is short and specific: "I have upscaling off and AA off but things still look really blurry, as though TAA is being forced on. Is it just the textures that are low res or is something else going on?" That "as though" matters. It is a guess about the cause, not a confirmed diagnosis, and no one in the thread proved it.</p>
+<p>The first reply splits the problem in two. It suggests the textures themselves — reporting that on Medium unit textures are half size and on Low a quarter — and recommends Texture Quality on High. It also points out that Motion Blur is its own switch in the Video tab, so turning off AA and upscaling never touches it. The original poster came back with the result: "I switched off blur motion and anti aliasing. The visuals are very sharp."</p>
+<p>Here's the catch: two people with two different machines can get a sharp result from different switches. Take this as a short list of suspects, not a universal fix.</p>
+
+<h2 id="separate">Three switches people mix up</h2>
+<div class="table-scroll">
+<table>
+<thead><tr><th>Setting</th><th>What the thread says</th><th>How to test it</th></tr></thead>
+<tbody>
+<tr><td>Texture Quality</td><td>Community reply says Medium and Low shrink unit textures (half / quarter size); High is the suggested test</td><td>Park a camera over the same squad, raise to High, restart if the game asks, and compare</td></tr>
+<tr><td>Motion Blur</td><td>A separate Video-tab switch; the poster credits turning it off with the sharp result</td><td>Toggle off, then pan the camera — blur during movement is easy to spot</td></tr>
+<tr><td>Upscaling / AA</td><td>Already off for the player who asked; not the whole answer</td><td>Keep them off while testing the two above so you can isolate the change</td></tr>
+</tbody>
+</table>
+</div>
+<p>Notice what is absent from that table: an official statement that temporal anti-aliasing is forced on. We are not printing that as a fact just because a player wondered about it.</p>
+
+<h2 id="checklist">A five-step check before you blame a bug</h2>
+<ol>
+<li><strong>Confirm your desktop resolution and display scaling first.</strong> A game running below your monitor's native resolution, or a display scaled by Windows or your TV, can look soft no matter what the Video tab says. This step costs nothing and rules out the easiest mistake.</li>
+<li><strong>Raise Texture Quality to High and take the same screenshot or camera view before and after.</strong> The half / quarter figures come from one community reply, so judge with your own eyes rather than trusting the ratio. If VRAM is tight, our <a href="system-requirements.html">published system requirements</a> are the place to check the minimum before committing.</li>
+<li><strong>Turn Motion Blur off separately.</strong> It does not behave like anti-aliasing, and the original poster credited it explicitly. Test a camera pan, not just a still frame, because that is where motion blur shows up.</li>
+<li><strong>Do not apply FPS guides blindly.</strong> Lowering model quality or post processing is advice for frame drops, as written up in <a href="frame-drops-model-quality.html">our model-quality check</a> and <a href="performance-settings.html">graphics settings guide</a>. Reducing texture quality to chase FPS can make the exact blur you are complaining about worse.</li>
+<li><strong>Report the combination, not a vague "blurry".</strong> If nothing helps, the pinned official support thread needs your resolution, scaling, Video-tab values and whether the softness is on units, terrain or during camera movement only. That detail is what separates a settings answer from a reproducible rendering problem.</li>
+</ol>
+
+<h2 id="bottom">A small thread, a narrow conclusion</h2>
+<p>One forum question does not settle how Dawn of War IV handles anti-aliasing internally. What it does give you is a cheap, ordered test: resolution and scaling, Texture Quality, then Motion Blur. Try them in that order before assuming a hidden setting is overriding your choices.</p>
+
+<h2 id="next">Related reading</h2>
+<p><a href="performance-settings.html">Graphics settings, explained without guesswork</a> separates published information from player observations, <a href="frame-drops-model-quality.html">why frames drop on a good GPU</a> covers the related but different FPS problem, and <a href="fixes.html">fixes</a> collects crash and rendering checks with published status.</p>
+</article>
+</main>
+<footer class="footer"><div class="wrap">
+<div>Dawn of War IV Guides · Independent fan resource · Not affiliated with KING Art or Games Workshop.</div>
+<div><a href="about.html">About</a> · <a href="privacy.html">Privacy Policy</a> · <a href="copyright.html">Copyright</a> · <a href="terms.html">Terms</a> · <a href="faq.html">FAQ</a> · <a href="feed.xml">RSS</a></div>
+</div></footer>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "f8051f443e1441abb2a78e21e8c19d9d"}'></script><!-- End Cloudflare Web Analytics -->
+<script src="assets/site.js?v=34" defer></script>
+</body>
+</html>

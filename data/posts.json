@@ -1,6 +1,22 @@
 {
  "posts": [
   {
+   "slug": "blurry-graphics-sharpness-guide",
+   "title": "New guide: why does Dawn of War IV look blurry with upscaling and AA off?",
+   "tag": "NEW GUIDE",
+   "date": "2027-01-02",
+   "summary": "依据 Steam 讨论串《Game looks blurry》（1–2 日，2 回复）：楼主关闭 upscaling 与 AA 后仍觉得模糊，怀疑强制 TAA；回复指向 Texture Quality（社区 WikiTactics 称中/低画质单位贴图为半尺寸/四分之一）与独立的 Motion Blur 开关，楼主反馈关闭动态模糊与 AA 后画面变清晰。全部标社区报告，未确认强制 TAA，无官方数值。",
+   "body": "新文章：[Why does Dawn of War IV look blurry with upscaling and AA off?](blurry-graphics-sharpness.html) + 自制图卡 [assets/blurry-graphics-sharpness.svg](assets/blurry-graphics-sharpness.svg)。给出分辨率/显示缩放→Texture Quality→Motion Blur 的五步排查，明确区分帧率优化与画质清晰度，不把玩家猜测写成官方 bug。"
+  },
+  {
+   "slug": "admech-vs-scarabs-early-game-guide",
+   "title": "New guide: how do I stop Necron Scarabs from tying up my AdMech squads early?",
+   "tag": "NEW GUIDE",
+   "date": "2027-01-02",
+   "summary": "依据 Steam 讨论串《AdMech vs scarabs in early game?》（1–2 日，3 回复）：vs AI 玩家称 Scarabs 早期缠住 Vanguards/Rangers、来不及出 Ruststalkers 或升科技；回复建议集中 Vanguard 火力，或参考社区 WikiTactics 先出 Kataphron Breachers（约 1:25、对 Scarabs 约 31 秒 squad vs squad）。上述时间/结果均标社区说法，不作官方数值与阵营强弱结论。",
+   "body": "新文章：[How do I stop Necron Scarabs from tying up my AdMech squads early?](admech-vs-scarabs-early-game.html) + 自制图卡 [assets/admech-vs-scarabs-early-game.svg](assets/admech-vs-scarabs-early-game.svg)。把问题拆成被缠住、兵力不足、科技来不及三件事，给出决策表与五步核查，保持阵营中立。"
+  },
+  {
    "slug": "which-ork-leaders-can-attach-guide",
    "title": "New guide: why can't I attach Weirdboys and Mekboys to Ork squads?",
    "tag": "NEW GUIDE",

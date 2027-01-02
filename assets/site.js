@@ -93,6 +93,8 @@
     ['convergence-of-dominion-last-stand.html', 'Convergence of Dominion tooltip'],
     ['which-ork-leaders-can-attach.html', 'Ork squad attachment'],
     ['passive-stance-hold-position.html', 'Passive stance and Hold Position'],
+    ['blurry-graphics-sharpness.html', 'Blurry visuals and sharpness'],
+    ['admech-vs-scarabs-early-game.html', 'AdMech vs early Scarabs'],
     ['ork-rush.html', 'Counter the Ork rush'],
     ['beat-orks.html', 'Beating Orks'],
     ['beat-necrons.html', 'Beating Necrons'],

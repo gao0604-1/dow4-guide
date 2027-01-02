@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 405" width="900" height="405" role="img" aria-label="Community check for blurry Dawn of War IV visuals: upscaling and AA off is not the whole story; try Texture Quality on High and switch Motion Blur off separately, verify display resolution and scaling first">
+<style>
+  .t{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;fill:#f0f2f7}
+  .g{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;fill:#9aa5bd}
+  .gold{fill:#e8bf49}
+  .card{fill:#1e2636;stroke:#3a465e;stroke-width:2}
+  .hi{fill:#2a2416;stroke:#e8bf49;stroke-width:2}
+  .warn{fill:#2d1e1e;stroke:#c86b6b;stroke-width:2}
+</style>
+  <rect width="900" height="405" fill="#141821"/>
+  <text x="450" y="30" text-anchor="middle" class="gold" style="font-size:11px" font-weight="700">DOW IV FIELD GUIDE</text>
+  <text x="450" y="62" text-anchor="middle" class="t" style="font-size:22px" font-weight="700">Upscaling and AA off, still blurry?</text>
+
+  <rect x="40" y="90" width="290" height="165" rx="10" class="hi"/>
+  <text x="60" y="118" class="gold" style="font-size:12px" font-weight="700">SUSPECT 1 · TEXTURES</text>
+  <text x="60" y="146" class="t" style="font-size:12px">Try Texture Quality: High</text>
+  <text x="60" y="174" class="t" style="font-size:12px">Compare the same squad</text>
+  <text x="60" y="206" class="g" style="font-size:12px">Reply cites half / quarter</text>
+  <text x="60" y="226" class="g" style="font-size:12px">texture sizes on Med / Low</text>
+  <text x="60" y="246" class="g" style="font-size:11px">Community report, not official</text>
+
+  <rect x="352" y="90" width="240" height="165" rx="10" class="warn"/>
+  <text x="372" y="118" class="gold" style="font-size:12px" font-weight="700">SUSPECT 2 · MOTION BLUR</text>
+  <text x="372" y="146" class="t" style="font-size:12px">Separate Video-tab switch</text>
+  <text x="372" y="174" class="t" style="font-size:12px">Turn it off, pan camera</text>
+  <text x="372" y="206" class="g" style="font-size:12px">Poster credits AA + blur</text>
+  <text x="372" y="226" class="g" style="font-size:12px">off with a sharp picture.</text>
+
+  <rect x="614" y="90" width="246" height="165" rx="10" class="card"/>
+  <text x="634" y="118" class="gold" style="font-size:12px" font-weight="700">DO NOT GUESS A BUG</text>
+  <text x="634" y="146" class="t" style="font-size:12px">No confirmed forced TAA</text>
+  <text x="634" y="174" class="t" style="font-size:12px">in the thread or patch notes</text>
+  <text x="634" y="206" class="g" style="font-size:12px">FPS tweaks lower models</text>
+  <text x="634" y="226" class="g" style="font-size:12px">and post, not texture clarity</text>
+
+  <rect x="40" y="279" width="820" height="95" rx="10" class="card"/>
+  <text x="60" y="306" class="gold" style="font-size:12px" font-weight="700">FIVE-STEP CHECK · COMMUNITY PRACTICE</text>
+  <text x="60" y="332" class="t" style="font-size:12px">1 Native resolution + display scaling   2 Texture Quality to High   3 Motion Blur off separately</text>
+  <text x="60" y="356" class="t" style="font-size:12px">4 Don't apply FPS fixes blindly   5 Report resolution, scaling and Video-tab values to support</text>
+</svg>

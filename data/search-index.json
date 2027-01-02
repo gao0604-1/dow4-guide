@@ -730,5 +730,17 @@
   "u": "passive-stance-hold-position.html",
   "d": "Steam players asked for a Hold Position button and learned about Passive stance in the unit card. Here is where it is, what it does and does not do, and what to use when it fails.",
   "k": "hold position button passive stance hold fire stop unit card defensive mode m key infiltrators scouting chase auto fire 50 70 range community report nexus mods"
+ },
+ {
+  "t": "Why does Dawn of War IV look blurry with upscaling and AA off? — Dawn of War IV Guides",
+  "u": "blurry-graphics-sharpness.html",
+  "d": "A Steam player turned off upscaling and anti-aliasing and the game still looked blurry. Check Texture Quality and Motion Blur separately, and rule out display scaling first.",
+  "k": "blurry visuals sharpness upscaling anti aliasing aa forced taa texture quality high medium low motion blur video tab resolution display scaling community report wikitactics"
+ },
+ {
+  "t": "How do I stop Necron Scarabs from tying up my AdMech squads early? — Dawn of War IV Guides",
+  "u": "admech-vs-scarabs-early-game.html",
+  "d": "An early-game vs-AI AdMech player asked how to stop Scarabs locking down Vanguards and Rangers. A timing and spacing checklist built on the Steam replies.",
+  "k": "admech necron scarabs early game vanguards Rangers tied up melee ruststalkers kataphron breachers 1:25 31 seconds wikitactics community report screen mass fire passive stance"
  }
 ]
